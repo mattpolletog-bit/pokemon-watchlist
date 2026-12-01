@@ -391,8 +391,14 @@
   },
   "fr-smp-SM210-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "smp-SM210",
+        "name": "Sulfura, Électhor et Artikodin GX",
+        "set": "Promo SM"
+      }
+    ]
   },
   "fr-swshp-SWSH262-standard": {
     "file": "images/fr-swshp-SWSH262-standard.webp",
@@ -636,8 +642,14 @@
   },
   "fr-sm3.5-56-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "sm3.5-56",
+        "name": "Rayquaza Brillant",
+        "set": "Légendes Brillantes"
+      }
+    ]
   },
   "fr-swshp-SWSH230-standard": {
     "file": "images/fr-swshp-SWSH230-standard.webp",
@@ -673,8 +685,14 @@
   },
   "fr-swshp-SWSH283-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swshp-SWSH283",
+        "name": "Électhor de Galar",
+        "set": "Promo SWSH"
+      }
+    ]
   },
   "fr-mep-088-standard": {
     "file": "images/fr-mep-088-standard.webp",
@@ -701,24 +719,39 @@
     "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh4.5-021-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh4.5-021-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh4.5/21/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-cel25-15-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-2024sv-14-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "2024sv-14",
+        "name": "Rayquaza",
+        "set": "Collection McDonald's 2024"
+      }
+    ]
   },
   "fr-sm3.5-57-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "sm3.5-57",
+        "name": "Arceus Brillant",
+        "set": "Légendes Brillantes"
+      }
+    ]
   },
   "fr-swsh4-119-standard": {
     "file": "images/fr-swsh4-119-standard.webp",
@@ -730,7 +763,7 @@
   },
   "fr-cel25-8-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv04.5-174-standard": {
@@ -911,7 +944,7 @@
   },
   "fr-sv10-112-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me03-012-standard": {
@@ -924,7 +957,7 @@
   },
   "fr-inventory-pkm-0009-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv08.5-059-standard": {
@@ -1001,18 +1034,24 @@
   },
   "fr-me05-044-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0020-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0020-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh11/140/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0021-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0021-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh11/127/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-me04-010-standard": {
     "file": "images/fr-me04-010-standard.webp",
@@ -1024,7 +1063,7 @@
   },
   "fr-inventory-pkm-0023-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me04-031-standard": {
@@ -1108,9 +1147,12 @@
     "identity_check": "api_id_and_name"
   },
   "fr-inventory-pkm-0035-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0035-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/095/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv08-019-standard": {
     "file": "images/fr-sv08-019-standard.webp",
@@ -1162,18 +1204,33 @@
   },
   "fr-inventory-pkm-0043-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "2021swsh-17",
+        "name": "Carapuce",
+        "set": "Collection McDonald's 2021"
+      }
+    ]
   },
   "fr-sv10-059-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv10-059-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04/059/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0045-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "2021swsh-1",
+        "name": "Bulbizarre",
+        "set": "Collection McDonald's 2021"
+      }
+    ]
   },
   "fr-me02.5-020-standard": {
     "file": "images/fr-me02.5-020-standard.webp",
@@ -1193,7 +1250,7 @@
   },
   "fr-inventory-pkm-0048-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me04-020-standard": {
@@ -1205,14 +1262,20 @@
     "identity_check": "api_id_and_name"
   },
   "fr-inventory-pkm-0050-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0050-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/025/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0051-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0051-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04.5/019/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-me03-004-standard": {
     "file": "images/fr-me03-004-standard.webp",
@@ -1256,102 +1319,105 @@
   },
   "fr-inventory-pkm-0058-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0059-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0060-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0061-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0062-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0063-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0064-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0065-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0066-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0067-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0068-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0069-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0069-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/hgss/hgss2/67/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0070-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0071-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0072-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0073-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0074-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0075-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0076-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0077-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-swsh12-129-standard": {
@@ -1363,128 +1429,137 @@
     "identity_check": "api_id_and_name"
   },
   "fr-inventory-pkm-0079-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0079-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/pl/pl3/69/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0080-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-swsh12-118-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0082-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0083-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0084-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0085-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0086-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0087-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0087-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/xy/xy1/31/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0088-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-swsh8-147-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-swsh8-050-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-swsh8-001-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0092-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0093-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0095-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0096-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0096-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/bw/bw2/25/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0097-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0098-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0099-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0100-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sm5-98-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0102-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0103-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv06-128-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv08.5-072-standard": {
@@ -1497,97 +1572,106 @@
   },
   "fr-sm5-69-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0107-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0108-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0109-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0110-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0111-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0111-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/064/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv10-093-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv10-093-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04/093/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv09-116-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0115-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0116-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0116-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/101/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv10-073-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv09-142-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv09-159-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv09-015-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me02.5-154-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me02.5-155-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me02-026-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0124-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv10-051-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv10-070-standard": {
@@ -1600,157 +1684,175 @@
   },
   "fr-sv09-032-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0128-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0129-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0130-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0131-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0132-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0133-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0133-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/088/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0134-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0135-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0136-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0137-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv09-080-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv09-081-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0140-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0141-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0142-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0143-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv06-080-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0145-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv06-082-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0147-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0147-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/043/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0148-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0148-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/074/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0149-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0149-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/038/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-inventory-pkm-0150-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0150-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/me01/073/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv10-155-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv10-155-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04/155/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv09-181-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv09-111-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0154-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0155-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv06-029-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-inventory-pkm-0157-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me03-094-standard": {
@@ -1762,9 +1864,12 @@
     "identity_check": "api_id_and_name"
   },
   "fr-me04-158-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-me04-158-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv10.5b/158/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv06-198-standard": {
     "file": "images/fr-sv06-198-standard.webp",
@@ -1856,7 +1961,7 @@
   },
   "fr-inventory-pkm-0194-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-sv08.5-060-standard": {
@@ -1892,9 +1997,12 @@
     "identity_check": "api_id_and_name"
   },
   "fr-me04-159-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-me04-159-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv10.5w/159/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-me03-101-standard": {
     "file": "images/fr-me03-101-standard.webp",
@@ -1906,7 +2014,7 @@
   },
   "fr-inventory-pkm-0201-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me03-096-standard": {
@@ -1943,7 +2051,7 @@
   },
   "fr-me03-111-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-me01-003-standard": {
@@ -1987,9 +2095,12 @@
     "identity_check": "api_id_and_name"
   },
   "fr-me04-030-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-me04-030-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv10.5w/030/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-sv08.5-073-standard": {
     "file": "images/fr-sv08.5-073-standard.webp",
@@ -2057,18 +2168,36 @@
   },
   "fr-basep-22-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "basep-22",
+        "name": "Artikodin",
+        "set": "Wizards Black Star Promos"
+      }
+    ]
   },
   "fr-basep-23-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "basep-23",
+        "name": "Électhor",
+        "set": "Wizards Black Star Promos"
+      }
+    ]
   },
   "fr-basep-21-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "basep-21",
+        "name": "Sulfura",
+        "set": "Wizards Black Star Promos"
+      }
+    ]
   },
   "fr-base1-44-standard": {
     "file": "images/fr-base1-44-standard.webp",
@@ -2095,24 +2224,36 @@
     "identity_check": "api_id_and_name"
   },
   "fr-cel-010-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-cel-010-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/cel25/10/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-cel-002-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-cel-002-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/cel25/2/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-base2-51-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-base2-51-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/base/base2/51/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-cel-001-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-cel-001-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/cel25/1/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   },
   "fr-swsh12-143-standard": {
     "file": "images/fr-swsh12-143-standard.webp",
@@ -2140,13 +2281,25 @@
   },
   "fr-xy2-4-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "dp4-4",
+        "name": "Darkrai",
+        "set": "Duels au Sommets"
+      }
+    ]
   },
   "fr-sm3.5-7-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "sm3.5-7",
+        "name": "Shaymin",
+        "set": "Légendes Brillantes"
+      }
+    ]
   },
   "fr-bw9-90-standard": {
     "file": "images/fr-bw9-90-standard.webp",
@@ -2158,7 +2311,7 @@
   },
   "fr-xy3-59-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "no_matching_reference",
     "candidates": []
   },
   "fr-base1-18-standard": {
@@ -2171,8 +2324,14 @@
   },
   "fr-inventory-pkm-0253-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "2013bw-8",
+        "name": "Charpenti",
+        "set": "Collection McDonald's 2013"
+      }
+    ]
   },
   "fr-me02.5-247-standard": {
     "file": "images/fr-me02.5-247-standard.webp",
@@ -2208,8 +2367,14 @@
   },
   "fr-svp-203-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "svp-203",
+        "name": "Qulbutoké de la Team Rocket",
+        "set": "SVP Black Star Promos"
+      }
+    ]
   },
   "fr-me04-088-standard": {
     "file": "images/fr-me04-088-standard.webp",
@@ -2220,8 +2385,1103 @@
     "identity_check": "api_id_and_name"
   },
   "fr-inventory-pkm-0268-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-inventory-pkm-0268-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/me/30th/132/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH204-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH204-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH204/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-smp-SM82-standard": {
     "status": "missing_or_unverified",
-    "cached_file_exists": false,
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "smp-SM82",
+        "name": "Lugia Brillant",
+        "set": "Promo SM"
+      }
+    ]
+  },
+  "fr-smp-SM70-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "smp-SM70",
+        "name": "Ho-Oh Brillant",
+        "set": "Promo SM"
+      }
+    ]
+  },
+  "fr-swshp-SWSH229-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH229-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH229/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-174-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-174-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/174/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-176-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-176-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/176/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-201-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-201-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/201/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh6-185-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh6-185-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh6/185/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh10-161-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh10-161-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh10/161/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG50-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG50",
+        "name": "Darkrai VSTAR",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swshp-SWSH260-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH260-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH260/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH261-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH261-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH261/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-198-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-198-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/198/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG40-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG40",
+        "name": "Givrali VSTAR",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-smp-SM240-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "smp-SM240",
+        "name": "Mentali et Deoxys GX",
+        "set": "Promo SM"
+      }
+    ]
+  },
+  "fr-svp-053-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-053-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/053/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03-202-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03-202-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03/202/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv06-186-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv06-186-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv06/186/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG35-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG35",
+        "name": "Phyllali VSTAR",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-sv02-211-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-211-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/211/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh4-138-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh4-138-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh4/138/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-051-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-051-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/051/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-178-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-178-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/178/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-200-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-200-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/200/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv02-222-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-222-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/222/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG48-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG48",
+        "name": "Zacian V",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-sv03.5-202-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-202-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/202/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-180-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-180-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/180/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH144-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH144-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH144/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH282-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swshp-SWSH282",
+        "name": "Artikodin de Galar",
+        "set": "Promo SWSH"
+      }
+    ]
+  },
+  "fr-sv03.5-166-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-166-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/166/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-171-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-171-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/171/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG25-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG25",
+        "name": "Castorno",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-sv03.5-172-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-172-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/172/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG46-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG46",
+        "name": "Deoxys VSTAR",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swsh12.5-GG13-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG13",
+        "name": "Diancie",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swsh12.5-020-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh12.5-020-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh12.5/020/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH050-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH050-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH050/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv02-208-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-208-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/208/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv02-210-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-210-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/210/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-167-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-167-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/167/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG05-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG05",
+        "name": "Lokhlass",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swshp-SWSH291-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH291-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH291/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG39-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG39",
+        "name": "Luminéon V",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-sv03.5-179-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-179-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/179/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv03.5-177-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv03.5-177-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/177/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG18-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG18",
+        "name": "Magnézone",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swsh12.5-GG06-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG06",
+        "name": "Manaphy",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-sv02-204-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-204-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/204/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH174-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH174-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH174/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh7-180-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh7-180-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh7/180/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh8-251-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh8-251-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh8/251/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-052-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-052-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/052/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG22-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG22",
+        "name": "Métamorph",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swshp-SWSH129-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH129-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH129/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-088-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-088-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/088/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG30-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG30",
+        "name": "Pikachu",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swsh11-180-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh11-180-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh11/180/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG55-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG55",
+        "name": "Regigigas VSTAR",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swsh12.5-GG26-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG26",
+        "name": "Riolu",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swsh12.5-GG17-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG17",
+        "name": "Roublenard",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-sv02-219-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-219-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/219/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH284-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swshp-SWSH284",
+        "name": "Sulfura de Galar",
+        "set": "Promo SWSH"
+      }
+    ]
+  },
+  "fr-swsh6-203-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh6-203-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh6/203/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh5-155-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh5-155-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh5/155/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12.5-GG54-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG54",
+        "name": "Zamazenta V",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swsh12.5-GG56-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "swsh12.5gg-GG56",
+        "name": "Zoroark de Hisui VSTAR",
+        "set": "Zénith Suprême Galerie Galaroise"
+      }
+    ]
+  },
+  "fr-swshp-SWSH087-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH087-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH087/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv02-214-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-214-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/214/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh6-201-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh6-201-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh6/201/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh7-192-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh7-192-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh7/192/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh12-186-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh12-186-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh12/186/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-sv02-203-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv02-203-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv02/203/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH223-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH223-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH223/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-smp-SM241-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "smp-SM241",
+        "name": "Noctali et Darkrai GX",
+        "set": "Promo SM"
+      }
+    ]
+  },
+  "fr-sv04-203-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv04-203-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04/203/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh6-177-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh6-177-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh6/177/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swsh4-102-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swsh4-102-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh4/102/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-164-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-164-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/164/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-163-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-163-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/163/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-165-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-165-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/165/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-pdf-amphinobi-upc-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
     "candidates": []
+  },
+  "fr-sv06-106-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-sv06-106-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/sv06/106/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-pdf-mega-dracaufeu-upc-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-mep-024-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-024-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/0/0b/Carte_Promo_ME_024.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH145-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH145-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH145/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH146-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH146-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH146/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-mep-107-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-107-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/6/65/Carte_Promo_ME_107.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-pdf-mentali-30-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-mep-109-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-109-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/ad/Carte_Promo_ME_109.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-pdf-noctali-30-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-svp-131-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-131-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/131/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-pdf-amphinobi-fable-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-svp-161-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-161-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/161/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-pdf-evoli-premium-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-004-holo": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-005-holo": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-008-holo": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-012-holo": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-006-holo": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-002-holo": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-003-holo": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-013-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-014-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-009-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-001-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-007-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-010-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-011-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-m26-015-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-mep-105-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-105-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/1/11/Carte_Promo_ME_105.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-mep-104-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-104-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/0/06/Carte_Promo_ME_104.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-mep-101-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-101-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/aa/Carte_Promo_ME_101.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-mep-106-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-106-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/9/9a/Carte_Promo_ME_106.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-mep-099-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-099-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/a0/Carte_Promo_ME_099.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-pdf-mimiqui-097-stamp-à-confirmer": {
+    "status": "invalid_key"
+  },
+  "fr-mep-103-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-mep-103-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/8/8c/Carte_Promo_ME_103.png",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-004-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-004-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/004/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-043-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-043-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/043/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-054-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-054-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/054/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-122-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-122-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/122/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-139-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-139-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/139/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-178-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-178-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/178/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-204-standard": {
+    "status": "missing_or_unverified",
+    "reason": "no_matching_reference",
+    "candidates": []
+  },
+  "fr-svp-205-standard": {
+    "status": "missing_or_unverified",
+    "reason": "image_unavailable",
+    "candidates": [
+      {
+        "id": "svp-205",
+        "name": "Mewtwo-ex de la Team Rocket",
+        "set": "SVP Black Star Promos"
+      }
+    ]
+  },
+  "fr-svp-167-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-167-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/167/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-168-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-168-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/168/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-169-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-169-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/169/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-170-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-170-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/170/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-171-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-171-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/171/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-svp-172-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-svp-172-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/172/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH109-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH109-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH109/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH212-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH212-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH212/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH234-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH234-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH234/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH236-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH236-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH236/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
+  },
+  "fr-swshp-SWSH266-standard": {
+    "status": "downloaded_identity_matched",
+    "file": "images/fr-swshp-SWSH266-standard.webp",
+    "source": "tcgdex_fr",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH266/high.webp",
+    "visual_check": "not_inspected",
+    "variant_note": "Illustration de référence, finition physique non démontrée"
   }
 }

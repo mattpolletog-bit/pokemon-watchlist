@@ -1,0 +1,6614 @@
+{
+  "fr-mep-031-standard": {
+    "api_id": "mep-031",
+    "name": "Zekrom de N",
+    "local_id": "031",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 873702,
+    "artist": "Bun Toujo",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy5-54-standard": {
+    "api_id": "xy5-54",
+    "name": "Kyogre EX",
+    "local_id": "54",
+    "set": "Primo-Choc",
+    "set_id": "xy5",
+    "cardmarket_id": 273585,
+    "artist": "Ryota Murayama",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy5-85-standard": {
+    "api_id": "xy5-85",
+    "name": "Groudon EX",
+    "local_id": "85",
+    "set": "Primo-Choc",
+    "set_id": "xy5",
+    "cardmarket_id": 273616,
+    "artist": "Ryota Murayama",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy5-148-standard": {
+    "api_id": "xy5-148",
+    "name": "Kyogre EX",
+    "local_id": "148",
+    "set": "Primo-Choc",
+    "set_id": "xy5",
+    "cardmarket_id": 273584,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy5-150-standard": {
+    "api_id": "xy5-150",
+    "name": "Groudon EX",
+    "local_id": "150",
+    "set": "Primo-Choc",
+    "set_id": "xy5",
+    "cardmarket_id": 273615,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy5-149-standard": {
+    "api_id": "xy5-149",
+    "name": "PrimoKyogre EX",
+    "local_id": "149",
+    "set": "Primo-Choc",
+    "set_id": "xy5",
+    "cardmarket_id": 273586,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy5-151-standard": {
+    "api_id": "xy5-151",
+    "name": "Primo-Groudon EX",
+    "local_id": "151",
+    "set": "Primo-Choc",
+    "set_id": "xy5",
+    "cardmarket_id": 273617,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy6-75-standard": {
+    "api_id": "xy6-75",
+    "name": "Rayquaza EX",
+    "local_id": "75",
+    "set": "Ciel Rugissant",
+    "set_id": "xy6",
+    "cardmarket_id": 282728,
+    "artist": "Ryota Murayama",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy6-61-standard": {
+    "api_id": "xy6-61",
+    "name": "M-Rayquaza EX",
+    "local_id": "61",
+    "set": "Ciel Rugissant",
+    "set_id": "xy6",
+    "cardmarket_id": null,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy6-104-standard": {
+    "api_id": "xy6-104",
+    "name": "Rayquaza EX",
+    "local_id": "104",
+    "set": "Ciel Rugissant",
+    "set_id": "xy6",
+    "cardmarket_id": 282728,
+    "artist": "Ryo Ueda",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy6-105-standard": {
+    "api_id": "xy6-105",
+    "name": "M-Rayquaza EX",
+    "local_id": "105",
+    "set": "Ciel Rugissant",
+    "set_id": "xy6",
+    "cardmarket_id": null,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-bw8-132-standard": {
+    "api_id": "bw8-132",
+    "name": "Artikodin-EX",
+    "local_id": "132",
+    "set": "Tempète Plasma",
+    "set_id": "bw8",
+    "cardmarket_id": null,
+    "artist": "Toyste Beach",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-bw8-134-standard": {
+    "api_id": "bw8-134",
+    "name": "Lugia-EX",
+    "local_id": "134",
+    "set": "Tempète Plasma",
+    "set_id": "bw8",
+    "cardmarket_id": null,
+    "artist": "Toyste Beach",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-g1-RC29-standard": {
+    "api_id": "g1-RC29",
+    "name": "Pikachu",
+    "local_id": "RC29",
+    "set": "Générations",
+    "set_id": "g1",
+    "cardmarket_id": 288464,
+    "artist": "Kagemaru Himeno",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-g1-RC32-standard": {
+    "api_id": "g1-RC32",
+    "name": "Nymphali-EX",
+    "local_id": "RC32",
+    "set": "Générations",
+    "set_id": "g1",
+    "cardmarket_id": 288530,
+    "artist": "Kanako Eo",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-g1-RC30-standard": {
+    "api_id": "g1-RC30",
+    "name": "Gardevoir-EX",
+    "local_id": "RC30",
+    "set": "Générations",
+    "set_id": "g1",
+    "cardmarket_id": 288539,
+    "artist": "Mizue",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG67-standard": {
+    "api_id": "swsh12.5gg-GG67",
+    "name": "Palkia Originel VSTAR",
+    "local_id": "GG67",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691947,
+    "artist": "AKIRA EGAWA",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG68-standard": {
+    "api_id": "swsh12.5gg-GG68",
+    "name": "Dialga Originel VSTAR",
+    "local_id": "GG68",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691948,
+    "artist": "AKIRA EGAWA",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG69-standard": {
+    "api_id": "swsh12.5gg-GG69",
+    "name": "Giratina VSTAR",
+    "local_id": "GG69",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691949,
+    "artist": "AKIRA EGAWA",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG70-standard": {
+    "api_id": "swsh12.5gg-GG70",
+    "name": "Arceus VSTAR",
+    "local_id": "GG70",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691950,
+    "artist": "AKIRA EGAWA",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh11-212-standard": {
+    "api_id": "swsh11-212",
+    "name": "Giratina VSTAR",
+    "local_id": "212",
+    "set": "Origine Perdue",
+    "set_id": "swsh11",
+    "cardmarket_id": 674218,
+    "artist": "5ban Graphics",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv01-254-standard": {
+    "api_id": "sv01-254",
+    "name": "Koraidon-ex",
+    "local_id": "254",
+    "set": "Écarlate et Violet",
+    "set_id": "sv01",
+    "cardmarket_id": 702550,
+    "artist": "aky CG Works",
+    "rarity": "Hyper rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv01-253-standard": {
+    "api_id": "sv01-253",
+    "name": "Miraidon-ex",
+    "local_id": "253",
+    "set": "Écarlate et Violet",
+    "set_id": "sv01",
+    "cardmarket_id": 702549,
+    "artist": "5ban Graphics",
+    "rarity": "Hyper rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-205-standard": {
+    "api_id": "sv03.5-205",
+    "name": "Mew-ex",
+    "local_id": "205",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 720951,
+    "artist": "aky CG Works",
+    "rarity": "Hyper rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04.5-245-standard": {
+    "api_id": "sv04.5-245",
+    "name": "Koraidon-ex",
+    "local_id": "245",
+    "set": "Destinées de Paldea",
+    "set_id": "sv04.5",
+    "cardmarket_id": 751792,
+    "artist": "aky CG Works",
+    "rarity": "Hyper rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04.5-243-standard": {
+    "api_id": "sv04.5-243",
+    "name": "Miraidon-ex",
+    "local_id": "243",
+    "set": "Destinées de Paldea",
+    "set_id": "sv04.5",
+    "cardmarket_id": 751790,
+    "artist": "5ban Graphics",
+    "rarity": "Hyper rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04-199-standard": {
+    "api_id": "sv04-199",
+    "name": "Groudon",
+    "local_id": "199",
+    "set": "Faille Paradoxe",
+    "set_id": "sv04",
+    "cardmarket_id": 740742,
+    "artist": "Nurikabe",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-197-standard": {
+    "api_id": "sv10-197",
+    "name": "Motisma",
+    "local_id": "197",
+    "set": "Rivalités Destinées",
+    "set_id": "sv10",
+    "cardmarket_id": 826071,
+    "artist": "Taiga Kayama",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04-208-standard": {
+    "api_id": "sv04-208",
+    "name": "Steelix",
+    "local_id": "208",
+    "set": "Faille Paradoxe",
+    "set_id": "sv04",
+    "cardmarket_id": 740751,
+    "artist": "nisimono",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-168-standard": {
+    "api_id": "sv03.5-168",
+    "name": "Salamèche",
+    "local_id": "168",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733763,
+    "artist": "miki kudo",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-169-standard": {
+    "api_id": "sv03.5-169",
+    "name": "Reptincel",
+    "local_id": "169",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733764,
+    "artist": "miki kudo",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-170-standard": {
+    "api_id": "sv03.5-170",
+    "name": "Carapuce",
+    "local_id": "170",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733765,
+    "artist": "Mitsuhiro Arita",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-173-standard": {
+    "api_id": "sv03.5-173",
+    "name": "Pikachu",
+    "local_id": "173",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733768,
+    "artist": "Hiroyuki Yamamoto",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-175-standard": {
+    "api_id": "sv03.5-175",
+    "name": "Psykokwak",
+    "local_id": "175",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733770,
+    "artist": "Whisker",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-181-standard": {
+    "api_id": "sv03.5-181",
+    "name": "Draco",
+    "local_id": "181",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733776,
+    "artist": "rika",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-203-standard": {
+    "api_id": "sv03-203",
+    "name": "Embrylex",
+    "local_id": "203",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725283,
+    "artist": "Miki Tanaka",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04.5-110-standard": {
+    "api_id": "sv04.5-110",
+    "name": "Reptincel",
+    "local_id": "110",
+    "set": "Destinées de Paldea",
+    "set_id": "sv04.5",
+    "cardmarket_id": 751649,
+    "artist": "Kouki Saitou",
+    "rarity": "Shiny rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04.5-232-standard": {
+    "api_id": "sv04.5-232",
+    "name": "Mew-ex",
+    "local_id": "232",
+    "set": "Destinées de Paldea",
+    "set_id": "sv04.5",
+    "cardmarket_id": 751779,
+    "artist": "USGMEN",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04.5-233-standard": {
+    "api_id": "sv04.5-233",
+    "name": "Gardevoir-ex",
+    "local_id": "233",
+    "set": "Destinées de Paldea",
+    "set_id": "sv04.5",
+    "cardmarket_id": 751780,
+    "artist": "Kuroimori",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08-203-standard": {
+    "api_id": "sv08-203",
+    "name": "Latios",
+    "local_id": "203",
+    "set": "Étincelles Déferlantes",
+    "set_id": "sv08",
+    "cardmarket_id": 794576,
+    "artist": "OKACHEKE",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08-239-standard": {
+    "api_id": "sv08-239",
+    "name": "Latias-ex",
+    "local_id": "239",
+    "set": "Étincelles Déferlantes",
+    "set_id": "sv08",
+    "cardmarket_id": 794612,
+    "artist": "OKACHEKE",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08-197-standard": {
+    "api_id": "sv08-197",
+    "name": "Malvalame",
+    "local_id": "197",
+    "set": "Étincelles Déferlantes",
+    "set_id": "sv08",
+    "cardmarket_id": 794570,
+    "artist": "Rond",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG10-standard": {
+    "api_id": "swsh12.5gg-GG10",
+    "name": "Mew",
+    "local_id": "GG10",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691889,
+    "artist": "Ryota Murayama",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG12-standard": {
+    "api_id": "swsh12.5gg-GG12",
+    "name": "Deoxys",
+    "local_id": "GG12",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691891,
+    "artist": "Scav",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG36-standard": {
+    "api_id": "swsh12.5gg-GG36",
+    "name": "Entei V",
+    "local_id": "GG36",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691916,
+    "artist": "Shigenori Negishi",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG38-standard": {
+    "api_id": "swsh12.5gg-GG38",
+    "name": "Suicune V",
+    "local_id": "GG38",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691918,
+    "artist": "Atsushi Furusawa",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG41-standard": {
+    "api_id": "swsh12.5gg-GG41",
+    "name": "Raikou V",
+    "local_id": "GG41",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691921,
+    "artist": "nagimiso",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG44-standard": {
+    "api_id": "swsh12.5gg-GG44",
+    "name": "Mewtwo VSTAR",
+    "local_id": "GG44",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691924,
+    "artist": "GOSSAN",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-smp-SM210-standard": {
+    "api_id": "smp-SM210",
+    "name": "Sulfura, Électhor et Artikodin GX",
+    "local_id": "SM210",
+    "set": "Promo SM",
+    "set_id": "smp",
+    "cardmarket_id": 381219,
+    "artist": "HYOGONOSUKE",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH262-standard": {
+    "api_id": "swshp-SWSH262",
+    "name": "Dracaufeu VSTAR",
+    "local_id": "SWSH262",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 674370,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me06-113-standard": {
+    "api_id": "me06-113",
+    "name": "Sepiatop",
+    "local_id": "113",
+    "set": "Règne Delta",
+    "set_id": "me06",
+    "cardmarket_id": 918893,
+    "artist": "Rond",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me06-117-standard": {
+    "api_id": "me06-117",
+    "name": "Kecleon",
+    "local_id": "117",
+    "set": "Règne Delta",
+    "set_id": "me06",
+    "cardmarket_id": 918911,
+    "artist": "Tomokazu Komiya",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-037-standard": {
+    "api_id": "mep-037",
+    "name": "Bulbizarre",
+    "local_id": "037",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875186,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-038-standard": {
+    "api_id": "mep-038",
+    "name": "Salamèche",
+    "local_id": "038",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875187,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-039-standard": {
+    "api_id": "mep-039",
+    "name": "Carapuce",
+    "local_id": "039",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875188,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-040-standard": {
+    "api_id": "mep-040",
+    "name": "Tortipouss",
+    "local_id": "040",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875189,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-041-standard": {
+    "api_id": "mep-041",
+    "name": "Ouisticram",
+    "local_id": "041",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875190,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-042-standard": {
+    "api_id": "mep-042",
+    "name": "Tiplouf",
+    "local_id": "042",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875191,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-043-standard": {
+    "api_id": "mep-043",
+    "name": "Brindibou",
+    "local_id": "043",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875192,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-044-standard": {
+    "api_id": "mep-044",
+    "name": "Flamiaou",
+    "local_id": "044",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875193,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-045-standard": {
+    "api_id": "mep-045",
+    "name": "Otaquin",
+    "local_id": "045",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 875194,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-046-standard": {
+    "api_id": "mep-046",
+    "name": "Germignon",
+    "local_id": "046",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886615,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-047-standard": {
+    "api_id": "mep-047",
+    "name": "Héricendre",
+    "local_id": "047",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886616,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-048-standard": {
+    "api_id": "mep-048",
+    "name": "Kaiminus",
+    "local_id": "048",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886617,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-049-standard": {
+    "api_id": "mep-049",
+    "name": "Vipélierre",
+    "local_id": "049",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886618,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-050-standard": {
+    "api_id": "mep-050",
+    "name": "Gruikui",
+    "local_id": "050",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886619,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-051-standard": {
+    "api_id": "mep-051",
+    "name": "Moustillon",
+    "local_id": "051",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886620,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-052-standard": {
+    "api_id": "mep-052",
+    "name": "Ouistempo",
+    "local_id": "052",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886621,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-053-standard": {
+    "api_id": "mep-053",
+    "name": "Flambino",
+    "local_id": "053",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886622,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-054-standard": {
+    "api_id": "mep-054",
+    "name": "Larméléon",
+    "local_id": "054",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 886623,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-055-standard": {
+    "api_id": "mep-055",
+    "name": "Arcko",
+    "local_id": "055",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891870,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-056-standard": {
+    "api_id": "mep-056",
+    "name": "Poussifeu",
+    "local_id": "056",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891880,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-057-standard": {
+    "api_id": "mep-057",
+    "name": "Gobou",
+    "local_id": "057",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891888,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-058-standard": {
+    "api_id": "mep-058",
+    "name": "Marisson",
+    "local_id": "058",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891889,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-059-standard": {
+    "api_id": "mep-059",
+    "name": "Feunnec",
+    "local_id": "059",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891890,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-060-standard": {
+    "api_id": "mep-060",
+    "name": "Grenousse",
+    "local_id": "060",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891891,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-061-standard": {
+    "api_id": "mep-061",
+    "name": "Poussacha",
+    "local_id": "061",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891892,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-062-standard": {
+    "api_id": "mep-062",
+    "name": "Chochodile",
+    "local_id": "062",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891893,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-063-standard": {
+    "api_id": "mep-063",
+    "name": "Coiffeton",
+    "local_id": "063",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 891894,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sm3.5-56-standard": {
+    "api_id": "sm3.5-56",
+    "name": "Rayquaza Brillant",
+    "local_id": "56",
+    "set": "Légendes Brillantes",
+    "set_id": "sm3.5",
+    "cardmarket_id": 302193,
+    "artist": "Naoki Saito",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH230-standard": {
+    "api_id": "swshp-SWSH230",
+    "name": "Évoli Radieux",
+    "local_id": "SWSH230",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 653697,
+    "artist": null,
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh10.5-018-standard": {
+    "api_id": "swsh10.5-018",
+    "name": "Tortank Radieux",
+    "local_id": "018",
+    "set": "Pokémon GO",
+    "set_id": "swsh10.5",
+    "cardmarket_id": 665251,
+    "artist": "Masakazu Fukuda",
+    "rarity": "Radieux Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-159-standard": {
+    "api_id": "svp-159",
+    "name": "Magnéton",
+    "local_id": "159",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 796935,
+    "artist": "Shinji Kanda",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-010-standard": {
+    "api_id": "mep-010",
+    "name": "Riolu",
+    "local_id": "010",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 851058,
+    "artist": "GOSSAN",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH283-standard": {
+    "api_id": "swshp-SWSH283",
+    "name": "Électhor de Galar",
+    "local_id": "SWSH283",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 692426,
+    "artist": "Rianti Hidayat",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-088-standard": {
+    "api_id": "mep-088",
+    "name": "Zarude",
+    "local_id": "088",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895779,
+    "artist": "IKEDA Saki",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-022-standard": {
+    "api_id": "mep-022",
+    "name": "Charbambin",
+    "local_id": "022",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 859029,
+    "artist": "Teeziro",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-070-standard": {
+    "api_id": "mep-070",
+    "name": "Ptyranidur",
+    "local_id": "070",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 879262,
+    "artist": "Shimaris Yukichi",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh4.5-021-standard": {
+    "api_id": "swsh4.5-21",
+    "name": "Kyogre",
+    "local_id": "21",
+    "set": "Destinées Radieuses",
+    "set_id": "swsh4.5",
+    "cardmarket_id": 539128,
+    "artist": "Anesaki Dynamic",
+    "rarity": "Magnifique",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-2024sv-14-standard": {
+    "api_id": "2024sv-14",
+    "name": "Rayquaza",
+    "local_id": "14",
+    "set": "Collection McDonald's 2024",
+    "set_id": "2024sv",
+    "cardmarket_id": 802836,
+    "artist": "so-taro",
+    "rarity": "Sans Rareté",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sm3.5-57-standard": {
+    "api_id": "sm3.5-57",
+    "name": "Arceus Brillant",
+    "local_id": "57",
+    "set": "Légendes Brillantes",
+    "set_id": "sm3.5",
+    "cardmarket_id": 302194,
+    "artist": "Kouki Saitou",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh4-119-standard": {
+    "api_id": "swsh4-119",
+    "name": "Jirachi",
+    "local_id": "119",
+    "set": "Voltage Éclatant",
+    "set_id": "swsh4",
+    "cardmarket_id": 512305,
+    "artist": "Sanosuke Sakuma",
+    "rarity": "Magnifique",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04.5-174-standard": {
+    "api_id": "sv04.5-174",
+    "name": "Lucario",
+    "local_id": "174",
+    "set": "Destinées de Paldea",
+    "set_id": "sv04.5",
+    "cardmarket_id": 751713,
+    "artist": "Shin Nagasawa",
+    "rarity": "Shiny rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-base3-19-standard": {
+    "api_id": "base3-19",
+    "name": "Dracolosse",
+    "local_id": "19",
+    "set": "Fossile",
+    "set_id": "base3",
+    "cardmarket_id": 273880,
+    "artist": "Kagemaru Himeno",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-basep-38-standard": {
+    "api_id": "basep-38",
+    "name": "Zarbi J",
+    "local_id": "38",
+    "set": "Wizards Black Star Promos",
+    "set_id": "basep",
+    "cardmarket_id": 275457,
+    "artist": "Hideki Kazama",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy12-11-standard": {
+    "api_id": "xy12-11",
+    "name": "Dracaufeu",
+    "local_id": "11",
+    "set": "Évolutions",
+    "set_id": "xy12",
+    "cardmarket_id": 293368,
+    "artist": "Mitsuhiro Arita",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-227-standard": {
+    "api_id": "sv03-227",
+    "name": "Popi",
+    "local_id": "227",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725307,
+    "artist": "Ryota Murayama",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-122-standard": {
+    "api_id": "me03-122",
+    "name": "Violine",
+    "local_id": "122",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877539,
+    "artist": "Souichirou Gunjima",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-123-standard": {
+    "api_id": "me03-123",
+    "name": "Encouragement d'Écho",
+    "local_id": "123",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877540,
+    "artist": "Iori Suzuki",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-090-standard": {
+    "api_id": "me04-090",
+    "name": "Pharamp",
+    "local_id": "090",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886482,
+    "artist": "saino misaki",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me05-088-standard": {
+    "api_id": "me05-088",
+    "name": "Oratoria",
+    "local_id": "088",
+    "set": "Nuit Noire",
+    "set_id": "me05",
+    "cardmarket_id": 895872,
+    "artist": "satoma",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-106-standard": {
+    "api_id": "me02-106",
+    "name": "Miaouss",
+    "local_id": "106",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857681,
+    "artist": "Uninori",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10.5b-158-standard": {
+    "api_id": "sv10.5b-158",
+    "name": "Zekrom-ex",
+    "local_id": "158",
+    "set": "Foudre Noire",
+    "set_id": "sv10.5b",
+    "cardmarket_id": 836232,
+    "artist": "takuyoa",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me01-179-standard": {
+    "api_id": "me01-179",
+    "name": "Méga-Lucario-ex",
+    "local_id": "179",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851250,
+    "artist": "Atsushi Furusawa",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12-199-standard": {
+    "api_id": "swsh12-199",
+    "name": "Zarbi VSTAR",
+    "local_id": "199",
+    "set": "Tempête Argentée",
+    "set_id": "swsh12",
+    "cardmarket_id": 682247,
+    "artist": "PLANETA Mochizuki",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv09-167-standard": {
+    "api_id": "sv09-167",
+    "name": "Reshiram de N",
+    "local_id": "167",
+    "set": "Aventures Ensemble",
+    "set_id": "sv09",
+    "cardmarket_id": 817320,
+    "artist": "Bun Toujo",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-118-standard": {
+    "api_id": "me04-118",
+    "name": "Méga-Kravarech-ex",
+    "local_id": "118",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886511,
+    "artist": "Kazumasa Yasukuni",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-126-standard": {
+    "api_id": "me02-126",
+    "name": "Motisma-ex",
+    "local_id": "126",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857701,
+    "artist": "Yoshimi Miyoshi",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-109-standard": {
+    "api_id": "me02-109",
+    "name": "Méga-Dracaufeu X-ex",
+    "local_id": "109",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857684,
+    "artist": "takuyoa",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-164-standard": {
+    "api_id": "sv03-164",
+    "name": "Roucarnage-ex",
+    "local_id": "164",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725244,
+    "artist": "takuyoa",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-073-standard": {
+    "api_id": "sv03-073",
+    "name": "Pohmarmotte-ex",
+    "local_id": "073",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725153,
+    "artist": "aky CG Works",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-003-standard": {
+    "api_id": "me04-003",
+    "name": "Dardargnan-ex",
+    "local_id": "003",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886395,
+    "artist": "toriyufu",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-016-standard": {
+    "api_id": "me03-016",
+    "name": "Malamandre-ex",
+    "local_id": "016",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877428,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-015-standard": {
+    "api_id": "me04-015",
+    "name": "Méga-Némélios-ex",
+    "local_id": "015",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886407,
+    "artist": "Keisuke Azuma",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-012-standard": {
+    "api_id": "me03-012",
+    "name": "Archéduc-ex",
+    "local_id": "012",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877424,
+    "artist": "aky CG Works",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08.5-059-standard": {
+    "api_id": "sv08.5-059",
+    "name": "Noctali",
+    "local_id": "059",
+    "set": "Évolutions Prismatiques",
+    "set_id": "sv08.5",
+    "cardmarket_id": 805448,
+    "artist": "matazo",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-029-standard": {
+    "api_id": "me04-029",
+    "name": "Pharamp",
+    "local_id": "029",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886421,
+    "artist": "CHORISO",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-055-standard": {
+    "api_id": "me03-055",
+    "name": "Méga-Airmure-ex",
+    "local_id": "055",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877471,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-031-standard": {
+    "api_id": "me03-031",
+    "name": "Méga-Mélodelfe-ex",
+    "local_id": "031",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877445,
+    "artist": "aky CG Works",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-025-standard": {
+    "api_id": "sv10-025",
+    "name": "Bérasca-ex",
+    "local_id": "025",
+    "set": "Rivalités Destinées",
+    "set_id": "sv10",
+    "cardmarket_id": 825899,
+    "artist": "N-DESIGN Inc.",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv09-061-standard": {
+    "api_id": "sv09-061",
+    "name": "Terhal",
+    "local_id": "061",
+    "set": "Aventures Ensemble",
+    "set_id": "sv09",
+    "cardmarket_id": 817213,
+    "artist": "Izucch",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-060-standard": {
+    "api_id": "me04-060",
+    "name": "Métang",
+    "local_id": "060",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886452,
+    "artist": "Kazumasa Yasukuni",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-173-standard": {
+    "api_id": "sv03-173",
+    "name": "Nanméouïe",
+    "local_id": "173",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725253,
+    "artist": "Tika Matsuno",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me05-055-standard": {
+    "api_id": "me05-055",
+    "name": "Morpeko-ex",
+    "local_id": "055",
+    "set": "Nuit Noire",
+    "set_id": "me05",
+    "cardmarket_id": 895840,
+    "artist": "aky CG Works",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0020-standard": {
+    "api_id": "swsh11-140",
+    "name": "Porygon",
+    "local_id": "140",
+    "set": "Origine Perdue",
+    "set_id": "swsh11",
+    "cardmarket_id": 674150,
+    "artist": "kurumitsu",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0021-standard": {
+    "api_id": "swsh11-127",
+    "name": "Limonde de Galar",
+    "local_id": "127",
+    "set": "Origine Perdue",
+    "set_id": "swsh11",
+    "cardmarket_id": 674140,
+    "artist": "Shigenori Negishi",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-010-standard": {
+    "api_id": "me04-010",
+    "name": "Ho-Oh",
+    "local_id": "010",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886402,
+    "artist": "Takumi Wada",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-031-standard": {
+    "api_id": "me04-031",
+    "name": "Deoxys",
+    "local_id": "031",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886423,
+    "artist": "Shiburingaru",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-041-standard": {
+    "api_id": "me03-041",
+    "name": "Démétéros",
+    "local_id": "041",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877455,
+    "artist": "aoki",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-032-standard": {
+    "api_id": "me04-032",
+    "name": "Deoxys",
+    "local_id": "032",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886424,
+    "artist": "nagimiso",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-034-standard": {
+    "api_id": "me04-034",
+    "name": "Deoxys",
+    "local_id": "034",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886426,
+    "artist": "hncl",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-033-standard": {
+    "api_id": "me04-033",
+    "name": "Deoxys",
+    "local_id": "033",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886425,
+    "artist": "GOSSAN",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-069-standard": {
+    "api_id": "me02-069",
+    "name": "Éthernatos",
+    "local_id": "069",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857644,
+    "artist": "akagi",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-042-standard": {
+    "api_id": "me04-042",
+    "name": "Xerneas",
+    "local_id": "042",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886434,
+    "artist": "KEIICHIRO ITO",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-039-standard": {
+    "api_id": "me02-039",
+    "name": "Cresselia",
+    "local_id": "039",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857614,
+    "artist": "Raita Kazama",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-030-standard": {
+    "api_id": "sv03-030",
+    "name": "Entei",
+    "local_id": "030",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725110,
+    "artist": "toriyufu",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-014-standard": {
+    "api_id": "me02-014",
+    "name": "Sulfura",
+    "local_id": "014",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857589,
+    "artist": "Kazumasa Yasukuni",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0035-standard": {
+    "api_id": "me01-095",
+    "name": "Dialga",
+    "local_id": "095",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851166,
+    "artist": "Teeziro",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08-019-standard": {
+    "api_id": "sv08-019",
+    "name": "Ho-Oh",
+    "local_id": "019",
+    "set": "Étincelles Déferlantes",
+    "set_id": "sv08",
+    "cardmarket_id": 794274,
+    "artist": "kodama",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-005-standard": {
+    "api_id": "me03-005",
+    "name": "Lianaja",
+    "local_id": "005",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877417,
+    "artist": "Kurata So",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-056-standard": {
+    "api_id": "sv03-056",
+    "name": "Grenousse",
+    "local_id": "056",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 781857,
+    "artist": "Atsuya Uki",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-028-standard": {
+    "api_id": "me02-028",
+    "name": "Prinplouf",
+    "local_id": "028",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857603,
+    "artist": "Atsuya Uki",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv09-023-standard": {
+    "api_id": "sv09-023",
+    "name": "Galifeu",
+    "local_id": "023",
+    "set": "Aventures Ensemble",
+    "set_id": "sv09",
+    "cardmarket_id": 817175,
+    "artist": "Fujimoto Gold",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-157-standard": {
+    "api_id": "sv03-157",
+    "name": "Minidraco",
+    "local_id": "157",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725237,
+    "artist": "satoma",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0043-standard": {
+    "api_id": "2021swsh-17",
+    "name": "Carapuce",
+    "local_id": "17",
+    "set": "Collection McDonald's 2021",
+    "set_id": "2021swsh",
+    "cardmarket_id": 538938,
+    "artist": "tetsuya koizumi",
+    "rarity": "Sans Rareté",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-059-standard": {
+    "api_id": "sv04-059",
+    "name": "Élekid",
+    "local_id": "059",
+    "set": "Faille Paradoxe",
+    "set_id": "sv04",
+    "cardmarket_id": 740550,
+    "artist": "aoki",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0045-standard": {
+    "api_id": "2021swsh-1",
+    "name": "Bulbizarre",
+    "local_id": "1",
+    "set": "Collection McDonald's 2021",
+    "set_id": "2021swsh",
+    "cardmarket_id": 538778,
+    "artist": "Mizue",
+    "rarity": "Sans Rareté",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02.5-020-standard": {
+    "api_id": "me02.5-020",
+    "name": "Salamèche",
+    "local_id": "020",
+    "set": "Héros Transcendants",
+    "set_id": "me02.5",
+    "cardmarket_id": 869631,
+    "artist": "Orca",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-026-standard": {
+    "api_id": "sv03-026",
+    "name": "Salamèche",
+    "local_id": "026",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725106,
+    "artist": "DOM",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-020-standard": {
+    "api_id": "me04-020",
+    "name": "Grenousse",
+    "local_id": "020",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886412,
+    "artist": "Kariya",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0050-standard": {
+    "api_id": "sv03.5-025",
+    "name": "Pikachu",
+    "local_id": "025",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733620,
+    "artist": "Naoyo Kimura",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0051-standard": {
+    "api_id": "sv04.5-019",
+    "name": "Raichu",
+    "local_id": "019",
+    "set": "Destinées de Paldea",
+    "set_id": "sv04.5",
+    "cardmarket_id": 751546,
+    "artist": "Naoyo Kimura",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-004-standard": {
+    "api_id": "me03-004",
+    "name": "Vipélierre",
+    "local_id": "004",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877416,
+    "artist": "Narumi Sato",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sm5-67-standard": {
+    "api_id": "sm5-67",
+    "name": "Lucario",
+    "local_id": "67",
+    "set": "Ultra-Prisme",
+    "set_id": "sm5",
+    "cardmarket_id": 315995,
+    "artist": "Mitsuhiro Arita",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sm5-66-standard": {
+    "api_id": "sm5-66",
+    "name": "Riolu",
+    "local_id": "66",
+    "set": "Ultra-Prisme",
+    "set_id": "sm5",
+    "cardmarket_id": 315994,
+    "artist": "Kyoko Umemoto",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-003-standard": {
+    "api_id": "me03-003",
+    "name": "Shaymin",
+    "local_id": "003",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877415,
+    "artist": "saino misaki",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08-102-standard": {
+    "api_id": "sv08-102",
+    "name": "Phanpy",
+    "local_id": "102",
+    "set": "Étincelles Déferlantes",
+    "set_id": "sv08",
+    "cardmarket_id": 794421,
+    "artist": "ryoma uratsuka",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0069-standard": {
+    "api_id": "hgss2-67",
+    "name": "Tortipouss",
+    "local_id": "67",
+    "set": "Déchaînement",
+    "set_id": "hgss2",
+    "cardmarket_id": 279223,
+    "artist": "match",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12-129-standard": {
+    "api_id": "swsh12-129",
+    "name": "Minidraco",
+    "local_id": "129",
+    "set": "Tempête Argentée",
+    "set_id": "swsh12",
+    "cardmarket_id": 682176,
+    "artist": "kurumitsu",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0079-standard": {
+    "api_id": "pl3-69",
+    "name": "Métang",
+    "local_id": "69",
+    "set": "Vainqueurs Suprêmes",
+    "set_id": "pl3",
+    "cardmarket_id": 278760,
+    "artist": "Kyoko Umemoto",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0087-standard": {
+    "api_id": "xy1-31",
+    "name": "Kokiyas",
+    "local_id": "31",
+    "set": "XY",
+    "set_id": "xy1",
+    "cardmarket_id": 281368,
+    "artist": "Naoyo Kimura",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0096-standard": {
+    "api_id": "bw2-25",
+    "name": "Bargantua",
+    "local_id": "25",
+    "set": "Pouvoirs Émergents",
+    "set_id": "bw2",
+    "cardmarket_id": 279990,
+    "artist": "Akira Komayama",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08.5-072-standard": {
+    "api_id": "sv08.5-072",
+    "name": "Dispareptil",
+    "local_id": "072",
+    "set": "Évolutions Prismatiques",
+    "set_id": "sv08.5",
+    "cardmarket_id": 805461,
+    "artist": "cochi8i",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0111-standard": {
+    "api_id": "me01-064",
+    "name": "Xerneas",
+    "local_id": "064",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851135,
+    "artist": "Kazumasa Yasukuni",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-093-standard": {
+    "api_id": "sv04-093",
+    "name": "Groudon",
+    "local_id": "093",
+    "set": "Faille Paradoxe",
+    "set_id": "sv04",
+    "cardmarket_id": 740591,
+    "artist": "Uta",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0116-standard": {
+    "api_id": "me01-101",
+    "name": "Latios",
+    "local_id": "101",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851172,
+    "artist": "Uninori",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-070-standard": {
+    "api_id": "sv10-070",
+    "name": "Électhor de la Team Rocket",
+    "local_id": "070",
+    "set": "Rivalités Destinées",
+    "set_id": "sv10",
+    "cardmarket_id": 825944,
+    "artist": "Nurikabe",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0133-standard": {
+    "api_id": "me01-088",
+    "name": "Yveltal",
+    "local_id": "088",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851159,
+    "artist": "akagi",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0147-standard": {
+    "api_id": "me01-043",
+    "name": "Beldeneige",
+    "local_id": "043",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851114,
+    "artist": "miki kudo",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0148-standard": {
+    "api_id": "me01-074",
+    "name": "Séléroc",
+    "local_id": "074",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851145,
+    "artist": "Whisker",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0149-standard": {
+    "api_id": "me01-038",
+    "name": "Gamblast",
+    "local_id": "038",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851109,
+    "artist": "Anesaki Dynamic",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0150-standard": {
+    "api_id": "me01-073",
+    "name": "Hariyama",
+    "local_id": "073",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851144,
+    "artist": "GOSSAN",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-155-standard": {
+    "api_id": "sv04-155",
+    "name": "Famignol-ex",
+    "local_id": "155",
+    "set": "Faille Paradoxe",
+    "set_id": "sv04",
+    "cardmarket_id": 740695,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-094-standard": {
+    "api_id": "me03-094",
+    "name": "Mélofée",
+    "local_id": "094",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877511,
+    "artist": "Cona Nitanda",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-158-standard": {
+    "api_id": "sv10.5b-158",
+    "name": "Zekrom-ex",
+    "local_id": "158",
+    "set": "Foudre Noire",
+    "set_id": "sv10.5b",
+    "cardmarket_id": 836232,
+    "artist": "takuyoa",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv06-198-standard": {
+    "api_id": "sv06-198",
+    "name": "Amphinobi-ex",
+    "local_id": "198",
+    "set": "Mascarade Crépusculaire",
+    "set_id": "sv06",
+    "cardmarket_id": 769372,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04-210-standard": {
+    "api_id": "sv04-210",
+    "name": "Exagide",
+    "local_id": "210",
+    "set": "Faille Paradoxe",
+    "set_id": "sv04",
+    "cardmarket_id": 740753,
+    "artist": "Takumi Wada",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv09-166-standard": {
+    "api_id": "sv09-166",
+    "name": "Lougaroc",
+    "local_id": "166",
+    "set": "Aventures Ensemble",
+    "set_id": "sv09",
+    "cardmarket_id": 817318,
+    "artist": "GIDORA",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-102-standard": {
+    "api_id": "me02-102",
+    "name": "Axoloto de Paldea",
+    "local_id": "102",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857677,
+    "artist": "OKACHEKE",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02.5-244-standard": {
+    "api_id": "me02.5-244",
+    "name": "Spiritomb de Cynthia",
+    "local_id": "244",
+    "set": "Héros Transcendants",
+    "set_id": "me02.5",
+    "cardmarket_id": 869855,
+    "artist": "hncl",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me05-097-standard": {
+    "api_id": "me05-097",
+    "name": "Wailord-ex",
+    "local_id": "097",
+    "set": "Nuit Noire",
+    "set_id": "me05",
+    "cardmarket_id": 895882,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-041-standard": {
+    "api_id": "me02-041",
+    "name": "Méga-Diancie-ex",
+    "local_id": "041",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857616,
+    "artist": "aky CG Works",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-018-standard": {
+    "api_id": "me02-018",
+    "name": "Plumeline-ex",
+    "local_id": "018",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857593,
+    "artist": "akagi",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-062-standard": {
+    "api_id": "me03-062",
+    "name": "Miaouss-ex",
+    "local_id": "062",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877478,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv09-031-standard": {
+    "api_id": "sv09-031",
+    "name": "Volcanion-ex",
+    "local_id": "031",
+    "set": "Aventures Ensemble",
+    "set_id": "sv09",
+    "cardmarket_id": 817183,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08-159-standard": {
+    "api_id": "sv08-159",
+    "name": "Motorizard-ex",
+    "local_id": "159",
+    "set": "Étincelles Déferlantes",
+    "set_id": "sv08",
+    "cardmarket_id": 794532,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08.5-060-standard": {
+    "api_id": "sv08.5-060",
+    "name": "Noctali-ex",
+    "local_id": "060",
+    "set": "Évolutions Prismatiques",
+    "set_id": "sv08.5",
+    "cardmarket_id": 805449,
+    "artist": "takuyoa",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08.5-023-standard": {
+    "api_id": "sv08.5-023",
+    "name": "Aquali-ex",
+    "local_id": "023",
+    "set": "Évolutions Prismatiques",
+    "set_id": "sv08.5",
+    "cardmarket_id": 805412,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08.5-041-standard": {
+    "api_id": "sv08.5-041",
+    "name": "Nymphali-ex",
+    "local_id": "041",
+    "set": "Évolutions Prismatiques",
+    "set_id": "sv08.5",
+    "cardmarket_id": 805430,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-105-standard": {
+    "api_id": "me03-105",
+    "name": "Yveltal-ex",
+    "local_id": "105",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877522,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-159-standard": {
+    "api_id": "sv10.5w-159",
+    "name": "Keldeo-ex",
+    "local_id": "159",
+    "set": "Flamme Blanche",
+    "set_id": "sv10.5w",
+    "cardmarket_id": 836198,
+    "artist": "N-DESIGN Inc.",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-101-standard": {
+    "api_id": "me03-101",
+    "name": "Malamandre-ex",
+    "local_id": "101",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877518,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-096-standard": {
+    "api_id": "me03-096",
+    "name": "Tarinorme",
+    "local_id": "096",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877513,
+    "artist": "Kinu Nishimura",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-101-standard": {
+    "api_id": "me02-101",
+    "name": "Libégon",
+    "local_id": "101",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857676,
+    "artist": "Ryota Murayama",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-196-standard": {
+    "api_id": "sv10-196",
+    "name": "Dynavolt",
+    "local_id": "196",
+    "set": "Rivalités Destinées",
+    "set_id": "sv10",
+    "cardmarket_id": 826070,
+    "artist": "Nakamura Ippan",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me03-093-standard": {
+    "api_id": "me03-093",
+    "name": "Dedenne",
+    "local_id": "093",
+    "set": "Équilibre Parfait",
+    "set_id": "me03",
+    "cardmarket_id": 877510,
+    "artist": "HYOGONOSUKE",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me01-003-standard": {
+    "api_id": "me01-003",
+    "name": "Méga-Florizarre-ex",
+    "local_id": "003",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851074,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08.5-142-standard": {
+    "api_id": "sv08.5-142",
+    "name": "Mora",
+    "local_id": "142",
+    "set": "Évolutions Prismatiques",
+    "set_id": "sv08.5",
+    "cardmarket_id": 805536,
+    "artist": "hncl",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02-121-standard": {
+    "api_id": "me02-121",
+    "name": "Casque Punk",
+    "local_id": "121",
+    "set": "Flammes Fantasmagoriques",
+    "set_id": "me02",
+    "cardmarket_id": 857696,
+    "artist": "Studio Bora Inc.",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me05-048-standard": {
+    "api_id": "me05-048",
+    "name": "Méga-Darkrai-ex",
+    "local_id": "048",
+    "set": "Nuit Noire",
+    "set_id": "me05",
+    "cardmarket_id": 895788,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me05-113-standard": {
+    "api_id": "me05-113",
+    "name": "Bombe Géniale",
+    "local_id": "113",
+    "set": "Nuit Noire",
+    "set_id": "me05",
+    "cardmarket_id": 895898,
+    "artist": "inose yukie",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-030-standard": {
+    "api_id": "sv10.5w-030",
+    "name": "Keldeo-ex",
+    "local_id": "030",
+    "set": "Flamme Blanche",
+    "set_id": "sv10.5w",
+    "cardmarket_id": 835962,
+    "artist": "PLANETA Yamashita",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08.5-073-standard": {
+    "api_id": "sv08.5-073",
+    "name": "Lanssorien-ex",
+    "local_id": "073",
+    "set": "Évolutions Prismatiques",
+    "set_id": "sv08.5",
+    "cardmarket_id": 805462,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv08-226-standard": {
+    "api_id": "sv08-226",
+    "name": "Nigirigon-ex",
+    "local_id": "226",
+    "set": "Étincelles Déferlantes",
+    "set_id": "sv08",
+    "cardmarket_id": 794599,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me05-099-standard": {
+    "api_id": "me05-099",
+    "name": "Méga-Lugulabre-ex",
+    "local_id": "099",
+    "set": "Nuit Noire",
+    "set_id": "me05",
+    "cardmarket_id": 895884,
+    "artist": "5ban Graphics",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv10-031-standard": {
+    "api_id": "sv10-031",
+    "name": "Sulfura-ex de la Team Rocket",
+    "local_id": "031",
+    "set": "Rivalités Destinées",
+    "set_id": "sv10",
+    "cardmarket_id": 825904,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv01-044-standard": {
+    "api_id": "sv01-044",
+    "name": "Magicarpe",
+    "local_id": "044",
+    "set": "Écarlate et Violet",
+    "set_id": "sv01",
+    "cardmarket_id": 702339,
+    "artist": "KIYOTAKA OSHIYAMA",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02.5-179-standard": {
+    "api_id": "me02.5-179",
+    "name": "Terapagos-ex",
+    "local_id": "179",
+    "set": "Héros Transcendants",
+    "set_id": "me02.5",
+    "cardmarket_id": 869790,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me05-056-standard": {
+    "api_id": "me05-056",
+    "name": "Zarude",
+    "local_id": "056",
+    "set": "Nuit Noire",
+    "set_id": "me05",
+    "cardmarket_id": 895841,
+    "artist": "matazo",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-dp3-16-standard": {
+    "api_id": "dp3-16",
+    "name": "Raikou",
+    "local_id": "16",
+    "set": "Merveilles Secrètes",
+    "set_id": "dp3",
+    "cardmarket_id": 277769,
+    "artist": "Ryo Ueda",
+    "rarity": "Rare Holo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-basep-22-standard": {
+    "api_id": "basep-22",
+    "name": "Artikodin",
+    "local_id": "22",
+    "set": "Wizards Black Star Promos",
+    "set_id": "basep",
+    "cardmarket_id": 275441,
+    "artist": "Naoyo Kimura",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-basep-23-standard": {
+    "api_id": "basep-23",
+    "name": "Électhor",
+    "local_id": "23",
+    "set": "Wizards Black Star Promos",
+    "set_id": "basep",
+    "cardmarket_id": 275442,
+    "artist": "Naoyo Kimura",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-basep-21-standard": {
+    "api_id": "basep-21",
+    "name": "Sulfura",
+    "local_id": "21",
+    "set": "Wizards Black Star Promos",
+    "set_id": "basep",
+    "cardmarket_id": 275440,
+    "artist": "Naoyo Kimura",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-base1-44-standard": {
+    "api_id": "base1-44",
+    "name": "Bulbizarre",
+    "local_id": "44",
+    "set": "Set de Base",
+    "set_id": "base1",
+    "cardmarket_id": 273739,
+    "artist": "Mitsuhiro Arita",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-base2-60-standard": {
+    "api_id": "base2-60",
+    "name": "Pikachu",
+    "local_id": "60",
+    "set": "Jungle",
+    "set_id": "base2",
+    "cardmarket_id": 273857,
+    "artist": "Ken Sugimori",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-pl1-9-standard": {
+    "api_id": "pl1-9",
+    "name": "Giratina",
+    "local_id": "9",
+    "set": "Platine",
+    "set_id": "pl1",
+    "cardmarket_id": 278430,
+    "artist": "Kouki Saitou",
+    "rarity": "Holo Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-cel-010-standard": {
+    "api_id": "cel25-10",
+    "name": "Zekrom",
+    "local_id": "10",
+    "set": "Célébrations",
+    "set_id": "cel25",
+    "cardmarket_id": 576755,
+    "artist": "Aya Kusube",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-cel-002-standard": {
+    "api_id": "cel25-2",
+    "name": "Reshiram",
+    "local_id": "2",
+    "set": "Célébrations",
+    "set_id": "cel25",
+    "cardmarket_id": 576747,
+    "artist": "Aya Kusube",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-base2-51-standard": {
+    "api_id": "base2-51",
+    "name": "Évoli",
+    "local_id": "51",
+    "set": "Jungle",
+    "set_id": "base2",
+    "cardmarket_id": 273848,
+    "artist": "Kagemaru Himeno",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-cel-001-standard": {
+    "api_id": "cel25-1",
+    "name": "Ho-Oh",
+    "local_id": "1",
+    "set": "Célébrations",
+    "set_id": "cel25",
+    "cardmarket_id": 576746,
+    "artist": "Kouki Saitou",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12-143-standard": {
+    "api_id": "swsh12-143",
+    "name": "Altaria",
+    "local_id": "143",
+    "set": "Tempête Argentée",
+    "set_id": "swsh12",
+    "cardmarket_id": 682190,
+    "artist": "Sanosuke Sakuma",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-base1-26-standard": {
+    "api_id": "base1-26",
+    "name": "Minidraco",
+    "local_id": "26",
+    "set": "Set de Base",
+    "set_id": "base1",
+    "cardmarket_id": 273721,
+    "artist": "Ken Sugimori",
+    "rarity": "Peu Commune",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12-078-standard": {
+    "api_id": "swsh12-078",
+    "name": "Symbios",
+    "local_id": "078",
+    "set": "Tempête Argentée",
+    "set_id": "swsh12",
+    "cardmarket_id": 682125,
+    "artist": "Masakazu Fukuda",
+    "rarity": "Holo Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-xy2-4-standard": {
+    "api_id": "dp4-4",
+    "name": "Darkrai",
+    "local_id": "4",
+    "set": "Duels au Sommets",
+    "set_id": "dp4",
+    "cardmarket_id": 277905,
+    "artist": "Ryo Ueda",
+    "rarity": "Rare Holo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sm3.5-7-standard": {
+    "api_id": "sm3.5-7",
+    "name": "Shaymin",
+    "local_id": "7",
+    "set": "Légendes Brillantes",
+    "set_id": "sm3.5",
+    "cardmarket_id": 302145,
+    "artist": "Mizue",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-bw9-90-standard": {
+    "api_id": "bw9-90",
+    "name": "Évoli",
+    "local_id": "90",
+    "set": "Glaciation Plasma",
+    "set_id": "bw9",
+    "cardmarket_id": 280967,
+    "artist": "Toyste Beach",
+    "rarity": "Commune",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-base1-18-standard": {
+    "api_id": "base1-18",
+    "name": "Draco",
+    "local_id": "18",
+    "set": "Set de Base",
+    "set_id": "base1",
+    "cardmarket_id": 273713,
+    "artist": "Mitsuhiro Arita",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0253-standard": {
+    "api_id": "2013bw-8",
+    "name": "Charpenti",
+    "local_id": "8",
+    "set": "Collection McDonald's 2013",
+    "set_id": "2013bw",
+    "cardmarket_id": 361728,
+    "artist": "Masakazu Fukuda",
+    "rarity": "Sans Rareté",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02.5-247-standard": {
+    "api_id": "me02.5-247",
+    "name": "Fantyrm",
+    "local_id": "247",
+    "set": "Héros Transcendants",
+    "set_id": "me02.5",
+    "cardmarket_id": 869858,
+    "artist": "Jerky",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me01-136-standard": {
+    "api_id": "me01-136",
+    "name": "Caratroc",
+    "local_id": "136",
+    "set": "Méga-Évolution",
+    "set_id": "me01",
+    "cardmarket_id": 851207,
+    "artist": "OKUBO",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me02.5-248-standard": {
+    "api_id": "me02.5-248",
+    "name": "Dispareptil",
+    "local_id": "248",
+    "set": "Héros Transcendants",
+    "set_id": "me02.5",
+    "cardmarket_id": 869859,
+    "artist": "Jerky",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12-059-standard": {
+    "api_id": "swsh12-059",
+    "name": "Alakazam Radieux",
+    "local_id": "059",
+    "set": "Tempête Argentée",
+    "set_id": "swsh12",
+    "cardmarket_id": 682106,
+    "artist": "Akira Komayama",
+    "rarity": "Radieux Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-203-standard": {
+    "api_id": "svp-203",
+    "name": "Qulbutoké de la Team Rocket",
+    "local_id": "203",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 826852,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-me04-088-standard": {
+    "api_id": "me04-088",
+    "name": "Grenousse",
+    "local_id": "088",
+    "set": "Chaos Ascendant",
+    "set_id": "me04",
+    "cardmarket_id": 886480,
+    "artist": "Susumu Maeya",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-inventory-pkm-0268-standard": {
+    "api_id": "30th-132",
+    "name": "Artikodin",
+    "local_id": "132",
+    "set": "30ᵉ Anniversaire",
+    "set_id": "30th",
+    "cardmarket_id": 907740,
+    "artist": "mashu",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH204-standard": {
+    "api_id": "swshp-SWSH204",
+    "name": "Arceus V",
+    "local_id": "SWSH204",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 652086,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-smp-SM82-standard": {
+    "api_id": "smp-SM82",
+    "name": "Lugia Brillant",
+    "local_id": "SM82",
+    "set": "Promo SM",
+    "set_id": "smp",
+    "cardmarket_id": 311417,
+    "artist": "Hitoshi Ariga",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-smp-SM70-standard": {
+    "api_id": "smp-SM70",
+    "name": "Ho-Oh Brillant",
+    "local_id": "SM70",
+    "set": "Promo SM",
+    "set_id": "smp",
+    "cardmarket_id": 301164,
+    "artist": "Hitoshi Ariga",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH229-standard": {
+    "api_id": "swshp-SWSH229",
+    "name": "Mewtwo V",
+    "local_id": "SWSH229",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 665982,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-174-standard": {
+    "api_id": "sv03.5-174",
+    "name": "Nidoking",
+    "local_id": "174",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733769,
+    "artist": "Misaki Hashimoto",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-176-standard": {
+    "api_id": "sv03.5-176",
+    "name": "Têtarte",
+    "local_id": "176",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733771,
+    "artist": "Gemi",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-201-standard": {
+    "api_id": "sv03.5-201",
+    "name": "Alakazam-ex",
+    "local_id": "201",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733796,
+    "artist": "Shinya Komatsu",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh6-185-standard": {
+    "api_id": "swsh6-185",
+    "name": "Boréas V",
+    "local_id": "185",
+    "set": "Règne de Glace",
+    "set_id": "swsh6",
+    "cardmarket_id": 567293,
+    "artist": "tetsuya koizumi",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh10-161-standard": {
+    "api_id": "swsh10-161",
+    "name": "Dardargnan V",
+    "local_id": "161",
+    "set": "Astres Radieux",
+    "set_id": "swsh10",
+    "cardmarket_id": 658822,
+    "artist": "Narumi Sato",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG50-standard": {
+    "api_id": "swsh12.5gg-GG50",
+    "name": "Darkrai VSTAR",
+    "local_id": "GG50",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691930,
+    "artist": "Pani Kobayashi",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH260-standard": {
+    "api_id": "swshp-SWSH260",
+    "name": "Dracaufeu V",
+    "local_id": "SWSH260",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 674368,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH261-standard": {
+    "api_id": "swshp-SWSH261",
+    "name": "Dracaufeu VMAX",
+    "local_id": "SWSH261",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 674369,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-198-standard": {
+    "api_id": "sv03.5-198",
+    "name": "Florizarre-ex",
+    "local_id": "198",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733793,
+    "artist": "Yoriyuki Ikegami",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG40-standard": {
+    "api_id": "swsh12.5gg-GG40",
+    "name": "Givrali VSTAR",
+    "local_id": "GG40",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691920,
+    "artist": "Gemi",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-smp-SM240-standard": {
+    "api_id": "smp-SM240",
+    "name": "Mentali et Deoxys GX",
+    "local_id": "SM240",
+    "set": "Promo SM",
+    "set_id": "smp",
+    "cardmarket_id": 449103,
+    "artist": "Hasuno",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-053-standard": {
+    "api_id": "svp-053",
+    "name": "Mew-ex",
+    "local_id": "053",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 720950,
+    "artist": "Natsumi Yoshida",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03-202-standard": {
+    "api_id": "sv03-202",
+    "name": "Mélo",
+    "local_id": "202",
+    "set": "Flammes Obsidiennes",
+    "set_id": "sv03",
+    "cardmarket_id": 725282,
+    "artist": "HYOGONOSUKE",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv06-186-standard": {
+    "api_id": "sv06-186",
+    "name": "Nigirigon",
+    "local_id": "186",
+    "set": "Mascarade Crépusculaire",
+    "set_id": "sv06",
+    "cardmarket_id": 769360,
+    "artist": "osare",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG35-standard": {
+    "api_id": "swsh12.5gg-GG35",
+    "name": "Phyllali VSTAR",
+    "local_id": "GG35",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691915,
+    "artist": "Jiro Sasumo",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-211-standard": {
+    "api_id": "sv02-211",
+    "name": "Raichu",
+    "local_id": "211",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715686,
+    "artist": "Toshinao Aoki",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh4-138-standard": {
+    "api_id": "swsh4-138",
+    "name": "Rayquaza",
+    "local_id": "138",
+    "set": "Voltage Éclatant",
+    "set_id": "swsh4",
+    "cardmarket_id": 512400,
+    "artist": "5ban Graphics",
+    "rarity": "Magnifique",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-051-standard": {
+    "api_id": "svp-051",
+    "name": "Ronflex",
+    "local_id": "051",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 720390,
+    "artist": "GOSSAN",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-178-standard": {
+    "api_id": "sv03.5-178",
+    "name": "Saquedeneu",
+    "local_id": "178",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733773,
+    "artist": "Oswaldo KATO",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-200-standard": {
+    "api_id": "sv03.5-200",
+    "name": "Tortank-ex",
+    "local_id": "200",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733795,
+    "artist": "Mitsuhiro Arita",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-222-standard": {
+    "api_id": "sv02-222",
+    "name": "Tyranocif",
+    "local_id": "222",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715697,
+    "artist": "Nurikabe",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG48-standard": {
+    "api_id": "swsh12.5gg-GG48",
+    "name": "Zacian V",
+    "local_id": "GG48",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691928,
+    "artist": "Hataya",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-202-standard": {
+    "api_id": "sv03.5-202",
+    "name": "Électhor-ex",
+    "local_id": "202",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733797,
+    "artist": "Shiburingaru",
+    "rarity": "Illustration spéciale rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-180-standard": {
+    "api_id": "sv03.5-180",
+    "name": "Amonita",
+    "local_id": "180",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733775,
+    "artist": "Yano Keiji",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH144-standard": {
+    "api_id": "swshp-SWSH144",
+    "name": "Amphinobi ☆",
+    "local_id": "SWSH144",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 576743,
+    "artist": "Masakazu Fukuda",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH282-standard": {
+    "api_id": "swshp-SWSH282",
+    "name": "Artikodin de Galar",
+    "local_id": "SWSH282",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 692425,
+    "artist": "Shiburingaru",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-166-standard": {
+    "api_id": "sv03.5-166",
+    "name": "Bulbizarre",
+    "local_id": "166",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733761,
+    "artist": "Yoriyuki Ikegami",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-171-standard": {
+    "api_id": "sv03.5-171",
+    "name": "Carabaffe",
+    "local_id": "171",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733766,
+    "artist": "Mitsuhiro Arita",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG25-standard": {
+    "api_id": "swsh12.5gg-GG25",
+    "name": "Castorno",
+    "local_id": "GG25",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691904,
+    "artist": "Amelicart",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-172-standard": {
+    "api_id": "sv03.5-172",
+    "name": "Chenipan",
+    "local_id": "172",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733767,
+    "artist": "Teeziro",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG46-standard": {
+    "api_id": "swsh12.5gg-GG46",
+    "name": "Deoxys VSTAR",
+    "local_id": "GG46",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691926,
+    "artist": "DOM",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG13-standard": {
+    "api_id": "swsh12.5gg-GG13",
+    "name": "Diancie",
+    "local_id": "GG13",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691892,
+    "artist": "Haruko Ichikawa",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-020-standard": {
+    "api_id": "swsh12.5-020",
+    "name": "Dracaufeu Radieux",
+    "local_id": "020",
+    "set": "Zénith Suprême",
+    "set_id": "swsh12.5",
+    "cardmarket_id": 691737,
+    "artist": "Kouki Saitou",
+    "rarity": "Radieux Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH050-standard": {
+    "api_id": "swshp-SWSH050",
+    "name": "Dracaufeu V",
+    "local_id": "SWSH050",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 505255,
+    "artist": "5ban Graphics",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-208-standard": {
+    "api_id": "sv02-208",
+    "name": "Frigodo",
+    "local_id": "208",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715683,
+    "artist": "Tomokazu Komiya",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-210-standard": {
+    "api_id": "sv02-210",
+    "name": "Glaivodo",
+    "local_id": "210",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715685,
+    "artist": "Tomokazu Komiya",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-167-standard": {
+    "api_id": "sv03.5-167",
+    "name": "Herbizarre",
+    "local_id": "167",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733762,
+    "artist": "Yoriyuki Ikegami",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG05-standard": {
+    "api_id": "swsh12.5gg-GG05",
+    "name": "Lokhlass",
+    "local_id": "GG05",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691884,
+    "artist": "zig",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH291-standard": {
+    "api_id": "swshp-SWSH291",
+    "name": "Lucario VSTAR",
+    "local_id": "SWSH291",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 692433,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG39-standard": {
+    "api_id": "swsh12.5gg-GG39",
+    "name": "Luminéon V",
+    "local_id": "GG39",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691919,
+    "artist": "Jerky",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-179-standard": {
+    "api_id": "sv03.5-179",
+    "name": "M. Mime",
+    "local_id": "179",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733774,
+    "artist": "OKACHEKE",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv03.5-177-standard": {
+    "api_id": "sv03.5-177",
+    "name": "Machopeur",
+    "local_id": "177",
+    "set": "151",
+    "set_id": "sv03.5",
+    "cardmarket_id": 733772,
+    "artist": "Tetsu Kayama",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG18-standard": {
+    "api_id": "swsh12.5gg-GG18",
+    "name": "Magnézone",
+    "local_id": "GG18",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691897,
+    "artist": "Shinya Komatsu",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG06-standard": {
+    "api_id": "swsh12.5gg-GG06",
+    "name": "Manaphy",
+    "local_id": "GG06",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691885,
+    "artist": "Taira Akitsu",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-204-standard": {
+    "api_id": "sv02-204",
+    "name": "Marill",
+    "local_id": "204",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715679,
+    "artist": "Atsuya Uki",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH174-standard": {
+    "api_id": "swshp-SWSH174",
+    "name": "Mentali",
+    "local_id": "SWSH174",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 583201,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh7-180-standard": {
+    "api_id": "swsh7-180",
+    "name": "Mentali V",
+    "local_id": "180",
+    "set": "Évolution Céleste",
+    "set_id": "swsh7",
+    "cardmarket_id": 574238,
+    "artist": "sowsow",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh8-251-standard": {
+    "api_id": "swsh8-251",
+    "name": "Mew V",
+    "local_id": "251",
+    "set": "Poing de Fusion",
+    "set_id": "swsh8",
+    "cardmarket_id": 582987,
+    "artist": "Naoki Saito",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-052-standard": {
+    "api_id": "svp-052",
+    "name": "Mewtwo",
+    "local_id": "052",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 720949,
+    "artist": "Bun Toujo",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG22-standard": {
+    "api_id": "swsh12.5gg-GG22",
+    "name": "Métamorph",
+    "local_id": "GG22",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691901,
+    "artist": "Miki Tanaka",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH129-standard": {
+    "api_id": "swshp-SWSH129",
+    "name": "Noctali",
+    "local_id": "SWSH129",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 568801,
+    "artist": "Souichirou Gunjima",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-088-standard": {
+    "api_id": "svp-088",
+    "name": "Pikachu",
+    "local_id": "088",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 751813,
+    "artist": "saino misaki",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG30-standard": {
+    "api_id": "swsh12.5gg-GG30",
+    "name": "Pikachu",
+    "local_id": "GG30",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691909,
+    "artist": "Kouki Saitou",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh11-180-standard": {
+    "api_id": "swsh11-180",
+    "name": "Ptéra V",
+    "local_id": "180",
+    "set": "Origine Perdue",
+    "set_id": "swsh11",
+    "cardmarket_id": 674185,
+    "artist": "Nurikabe",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG55-standard": {
+    "api_id": "swsh12.5gg-GG55",
+    "name": "Regigigas VSTAR",
+    "local_id": "GG55",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691935,
+    "artist": "Aya Kusube",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG26-standard": {
+    "api_id": "swsh12.5gg-GG26",
+    "name": "Riolu",
+    "local_id": "GG26",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691905,
+    "artist": "Kouki Saitou",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG17-standard": {
+    "api_id": "swsh12.5gg-GG17",
+    "name": "Roublenard",
+    "local_id": "GG17",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691896,
+    "artist": "NC Empire",
+    "rarity": "Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-219-standard": {
+    "api_id": "sv02-219",
+    "name": "Simularbre",
+    "local_id": "219",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715694,
+    "artist": "Narumi Sato",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH284-standard": {
+    "api_id": "swshp-SWSH284",
+    "name": "Sulfura de Galar",
+    "local_id": "SWSH284",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 692427,
+    "artist": "Shinji Kanda",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh6-203-standard": {
+    "api_id": "swsh6-203",
+    "name": "Sylveroy Cavalier du Froid VMAX",
+    "local_id": "203",
+    "set": "Règne de Glace",
+    "set_id": "swsh6",
+    "cardmarket_id": 567311,
+    "artist": "Oswaldo KATO",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh5-155-standard": {
+    "api_id": "swsh5-155",
+    "name": "Tyranocif V",
+    "local_id": "155",
+    "set": "Styles de combat",
+    "set_id": "swsh5",
+    "cardmarket_id": 546426,
+    "artist": "HYOGONOSUKE",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG54-standard": {
+    "api_id": "swsh12.5gg-GG54",
+    "name": "Zamazenta V",
+    "local_id": "GG54",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691934,
+    "artist": "Haru Akasaka",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12.5-GG56-standard": {
+    "api_id": "swsh12.5gg-GG56",
+    "name": "Zoroark de Hisui VSTAR",
+    "local_id": "GG56",
+    "set": "Zénith Suprême Galerie Galaroise",
+    "set_id": "swsh12.5gg",
+    "cardmarket_id": 691936,
+    "artist": "SIE NANAHARA",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH087-standard": {
+    "api_id": "swshp-SWSH087",
+    "name": "Évoli VMAX",
+    "local_id": "SWSH087",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 540656,
+    "artist": "PLANETA Mochizuki",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-214-standard": {
+    "api_id": "sv02-214",
+    "name": "Bacabouh",
+    "local_id": "214",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715689,
+    "artist": "Teeziro",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh6-201-standard": {
+    "api_id": "swsh6-201",
+    "name": "Braségali VMAX",
+    "local_id": "201",
+    "set": "Règne de Glace",
+    "set_id": "swsh6",
+    "cardmarket_id": 567309,
+    "artist": "Shigenori Negishi",
+    "rarity": "Magnifique rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh7-192-standard": {
+    "api_id": "swsh7-192",
+    "name": "Dracolosse V",
+    "local_id": "192",
+    "set": "Évolution Céleste",
+    "set_id": "swsh7",
+    "cardmarket_id": 574250,
+    "artist": "Atsushi Furusawa",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh12-186-standard": {
+    "api_id": "swsh12-186",
+    "name": "Lugia V",
+    "local_id": "186",
+    "set": "Tempête Argentée",
+    "set_id": "swsh12",
+    "cardmarket_id": 682234,
+    "artist": "kawayoo",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv02-203-standard": {
+    "api_id": "sv02-203",
+    "name": "Magicarpe",
+    "local_id": "203",
+    "set": "Évolutions à Paldea",
+    "set_id": "sv02",
+    "cardmarket_id": 715678,
+    "artist": "Shinji Kanda",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH223-standard": {
+    "api_id": "swshp-SWSH223",
+    "name": "Mewtwo V",
+    "local_id": "SWSH223",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 653691,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-smp-SM241-standard": {
+    "api_id": "smp-SM241",
+    "name": "Noctali et Darkrai GX",
+    "local_id": "SM241",
+    "set": "Promo SM",
+    "set_id": "smp",
+    "cardmarket_id": 449108,
+    "artist": "so-taro",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv04-203-standard": {
+    "api_id": "sv04-203",
+    "name": "Rampe-Ailes",
+    "local_id": "203",
+    "set": "Faille Paradoxe",
+    "set_id": "sv04",
+    "cardmarket_id": 740746,
+    "artist": "Takeshi Nakamura",
+    "rarity": "Illustration rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh6-177-standard": {
+    "api_id": "swsh6-177",
+    "name": "Sulfura de Galar V",
+    "local_id": "177",
+    "set": "Règne de Glace",
+    "set_id": "swsh6",
+    "cardmarket_id": 567285,
+    "artist": "Shibuzoh.",
+    "rarity": "Ultra Rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swsh4-102-standard": {
+    "api_id": "swsh4-102",
+    "name": "Zamazenta",
+    "local_id": "102",
+    "set": "Voltage Éclatant",
+    "set_id": "swsh4",
+    "cardmarket_id": 511930,
+    "artist": "aky CG Works",
+    "rarity": "Magnifique",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-164-standard": {
+    "api_id": "svp-164",
+    "name": "Lokhlass-ex",
+    "local_id": "164",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 796941,
+    "artist": "5ban Graphics",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-163-standard": {
+    "api_id": "svp-163",
+    "name": "Pyrobut-ex",
+    "local_id": "163",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 796939,
+    "artist": "5ban Graphics",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-165-standard": {
+    "api_id": "svp-165",
+    "name": "Terapagos-ex",
+    "local_id": "165",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 796944,
+    "artist": "5ban Graphics",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-sv06-106-standard": {
+    "api_id": "sv06-106",
+    "name": "Amphinobi-ex",
+    "local_id": "106",
+    "set": "Mascarade Crépusculaire",
+    "set_id": "sv06",
+    "cardmarket_id": 769280,
+    "artist": "5ban Graphics",
+    "rarity": "Double rare",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-024-standard": {
+    "api_id": "mep-024",
+    "name": "Plumeline-ex",
+    "local_id": "024",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 859036,
+    "artist": "Shinji Kanda",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH145-standard": {
+    "api_id": "swshp-SWSH145",
+    "name": "Pikachu V",
+    "local_id": "SWSH145",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 576744,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH146-standard": {
+    "api_id": "swshp-SWSH146",
+    "name": "Poké Ball",
+    "local_id": "SWSH146",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 576745,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-107-standard": {
+    "api_id": "mep-107",
+    "name": "Pikachu-ex",
+    "local_id": "107",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895615,
+    "artist": "YOSHIROTTEN",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-109-standard": {
+    "api_id": "mep-109",
+    "name": "Pikachu-ex",
+    "local_id": "109",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895617,
+    "artist": "YOSHIROTTEN",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-131-standard": {
+    "api_id": "svp-131",
+    "name": "Hyporoi-ex",
+    "local_id": "131",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 780811,
+    "artist": "akagi",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-161-standard": {
+    "api_id": "svp-161",
+    "name": "Dracaufeu-ex",
+    "local_id": "161",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 791830,
+    "artist": "PLANETA Mochizuki",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-105-standard": {
+    "api_id": "mep-105",
+    "name": "Mew",
+    "local_id": "105",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895621,
+    "artist": "Cona Nitanda",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-104-standard": {
+    "api_id": "mep-104",
+    "name": "Mewtwo",
+    "local_id": "104",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895620,
+    "artist": "Nisota Niso",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-101-standard": {
+    "api_id": "mep-101",
+    "name": "Nidorina",
+    "local_id": "101",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895604,
+    "artist": "Taiga Kasai",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-106-standard": {
+    "api_id": "mep-106",
+    "name": "Métamorph",
+    "local_id": "106",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895619,
+    "artist": "Ounishi",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-099-standard": {
+    "api_id": "mep-099",
+    "name": "Amphinobi-ex",
+    "local_id": "099",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895611,
+    "artist": "5ban Graphics",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-mep-103-standard": {
+    "api_id": "mep-103",
+    "name": "Zeraora",
+    "local_id": "103",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895614,
+    "artist": "HACCAN",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-004-standard": {
+    "api_id": "svp-004",
+    "name": "Mimiqui-ex",
+    "local_id": "004",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 701130,
+    "artist": "PLANETA Yamashita",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-043-standard": {
+    "api_id": "svp-043",
+    "name": "Évoli",
+    "local_id": "043",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 715757,
+    "artist": "saino misaki",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-054-standard": {
+    "api_id": "svp-054",
+    "name": "Amphinobi-ex",
+    "local_id": "054",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 723928,
+    "artist": "takuyoa",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-122-standard": {
+    "api_id": "svp-122",
+    "name": "Ronflex",
+    "local_id": "122",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 769422,
+    "artist": "Po-Suzuki",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-139-standard": {
+    "api_id": "svp-139",
+    "name": "Latias",
+    "local_id": "139",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 785848,
+    "artist": "hncl",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-178-standard": {
+    "api_id": "svp-178",
+    "name": "Kyogre-ex",
+    "local_id": "178",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 810393,
+    "artist": "takuyoa",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-205-standard": {
+    "api_id": "svp-205",
+    "name": "Mewtwo-ex de la Team Rocket",
+    "local_id": "205",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 830110,
+    "artist": "aky CG Works",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-167-standard": {
+    "api_id": "svp-167",
+    "name": "Pyroli",
+    "local_id": "167",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 805364,
+    "artist": "SIE NANAHARA",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-168-standard": {
+    "api_id": "svp-168",
+    "name": "Aquali",
+    "local_id": "168",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 805365,
+    "artist": "Taira Akitsu",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-169-standard": {
+    "api_id": "svp-169",
+    "name": "Voltali",
+    "local_id": "169",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 805366,
+    "artist": "Nisota Niso",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-170-standard": {
+    "api_id": "svp-170",
+    "name": "Phyllali",
+    "local_id": "170",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 805367,
+    "artist": "Iori Suzuki",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-171-standard": {
+    "api_id": "svp-171",
+    "name": "Givrali",
+    "local_id": "171",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 805368,
+    "artist": "Keisin",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-svp-172-standard": {
+    "api_id": "svp-172",
+    "name": "Nymphali",
+    "local_id": "172",
+    "set": "SVP Black Star Promos",
+    "set_id": "svp",
+    "cardmarket_id": 805369,
+    "artist": "Susumu Maeya",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH109-standard": {
+    "api_id": "swshp-SWSH109",
+    "name": "Tyranocif V",
+    "local_id": "SWSH109",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 547871,
+    "artist": "PLANETA Tsuji",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH212-standard": {
+    "api_id": "swshp-SWSH212",
+    "name": "Évoli",
+    "local_id": "SWSH212",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 659064,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH234-standard": {
+    "api_id": "swshp-SWSH234",
+    "name": "Pikachu",
+    "local_id": "SWSH234",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 653698,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH236-standard": {
+    "api_id": "swshp-SWSH236",
+    "name": "Dracolosse VSTAR",
+    "local_id": "SWSH236",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 664341,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-swshp-SWSH266-standard": {
+    "api_id": "swshp-SWSH266",
+    "name": "Deoxys V",
+    "local_id": "SWSH266",
+    "set": "Promo SWSH",
+    "set_id": "swshp",
+    "cardmarket_id": 669842,
+    "artist": null,
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  }
+}
