@@ -6022,6 +6022,25 @@
     "checked_at": "2026-12-01",
     "match": "exact name and number; catalogue set check"
   },
+  "fr-pdf-mega-dracaufeu-upc-standard": {
+    "api_id": "mep-023",
+    "name": "Méga-Dracaufeu X-ex",
+    "local_id": "023",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 859033,
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
   "fr-mep-024-standard": {
     "api_id": "mep-024",
     "name": "Plumeline-ex",
@@ -6098,6 +6117,25 @@
     "checked_at": "2026-12-01",
     "match": "exact name and number; catalogue set check"
   },
+  "fr-pdf-mentali-30-standard": {
+    "api_id": "mep-108",
+    "name": "Mentali-ex",
+    "local_id": "108",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895616,
+    "artist": "REND",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
   "fr-mep-109-standard": {
     "api_id": "mep-109",
     "name": "Pikachu-ex",
@@ -6106,6 +6144,25 @@
     "set_id": "mep",
     "cardmarket_id": 895617,
     "artist": "YOSHIROTTEN",
+    "rarity": "Promo",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "checked_at": "2026-12-01",
+    "match": "exact name and number; catalogue set check"
+  },
+  "fr-pdf-noctali-30-standard": {
+    "api_id": "mep-110",
+    "name": "Noctali-ex",
+    "local_id": "110",
+    "set": "MEP Black Star Promos",
+    "set_id": "mep",
+    "cardmarket_id": 895618,
+    "artist": "REND",
     "rarity": "Promo",
     "variants": {
       "firstEdition": false,
