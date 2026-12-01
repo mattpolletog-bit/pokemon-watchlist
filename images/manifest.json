@@ -35,84 +35,132 @@
     "visual_check": "pending"
   },
   "fr-xy5-150-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": true,
-    "candidates": []
+    "file": "images/fr-xy5-150-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/3/30/Carte_XY_Primo-Choc_150.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-xy5-149-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": true,
-    "candidates": []
+    "file": "images/fr-xy5-149-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/7/7c/Carte_XY_Primo-Choc_149.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-xy5-151-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": true,
-    "candidates": []
+    "file": "images/fr-xy5-151-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/c/cf/Carte_XY_Primo-Choc_151.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-xy6-75-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": true,
-    "candidates": []
+    "file": "images/fr-xy6-75-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/1/1f/Carte_XY_Ciel_Rugissant_75.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-xy6-61-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": true,
-    "candidates": []
+    "file": "images/fr-xy6-61-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/0/01/Carte_XY_Ciel_Rugissant_61.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-xy6-104-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": true,
-    "candidates": []
+    "file": "images/fr-xy6-104-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/21/Carte_XY_Ciel_Rugissant_104.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-xy6-105-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": true,
-    "candidates": []
+    "file": "images/fr-xy6-105-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/7/78/Carte_XY_Ciel_Rugissant_105.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-bw8-132-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-bw8-132-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/1/18/Carte_Noir_%26_Blanc_Temp%C3%AAte_Plasma_132.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-bw8-134-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-bw8-134-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/1/12/Carte_Noir_%26_Blanc_Temp%C3%AAte_Plasma_134.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-g1-RC29-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-g1-RC29-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/3/38/Carte_G%C3%A9n%C3%A9rations_RC29.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-g1-RC32-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-g1-RC32-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/b/bd/Carte_G%C3%A9n%C3%A9rations_RC32.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-g1-RC30-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-g1-RC30-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/7/7e/Carte_G%C3%A9n%C3%A9rations_RC30.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG67-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG67-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/e/e6/Carte_Z%C3%A9nith_Supr%C3%AAme_GG67.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG68-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG68-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/0/07/Carte_Z%C3%A9nith_Supr%C3%AAme_GG68.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG69-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG69-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/1/18/Carte_Z%C3%A9nith_Supr%C3%AAme_GG69.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG70-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG70-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/fa/Carte_Z%C3%A9nith_Supr%C3%AAme_GG70.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh11-212-standard": {
     "file": "images/fr-swsh11-212-standard.webp",
@@ -163,10 +211,13 @@
     "status": "downloaded_identity_matched",
     "visual_check": "pending"
   },
-  "fr-sv04-197-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+  "fr-sv10-197-standard": {
+    "file": "images/fr-sv10-197-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/4/47/Carte_%C3%89carlate_et_Violet_Rivalit%C3%A9s_Destin%C3%A9es_197.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-sv04-208-standard": {
     "file": "images/fr-sv04-208-standard.webp",
@@ -211,84 +262,132 @@
     "visual_check": "pending"
   },
   "fr-sv03.5-181-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-sv03.5-181-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/54/Carte_%C3%89carlate_et_Violet_151_181.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
-  "fr-sv03-220-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+  "fr-sv03-203-standard": {
+    "file": "images/fr-sv03-203-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/2a/Carte_%C3%89carlate_et_Violet_Flammes_Obsidiennes_203.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-sv04.5-110-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-sv04.5-110-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/c/cd/Carte_%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_110.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-sv04.5-232-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-sv04.5-232-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/b/bf/Carte_%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_232.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-sv04.5-233-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-sv04.5-233-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/2a/Carte_%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_233.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-sv08-203-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-sv08-203-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/e/eb/Carte_%C3%89carlate_et_Violet_%C3%89tincelles_D%C3%A9ferlantes_203.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-sv08-239-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-sv08-239-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/56/Carte_%C3%89carlate_et_Violet_%C3%89tincelles_D%C3%A9ferlantes_239.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-sv08-197-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-sv08-197-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/a4/Carte_%C3%89carlate_et_Violet_%C3%89tincelles_D%C3%A9ferlantes_197.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG10-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG10-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/9/9f/Carte_Z%C3%A9nith_Supr%C3%AAme_GG10.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG12-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG12-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/6/62/Carte_Z%C3%A9nith_Supr%C3%AAme_GG12.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG20-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG20-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/25/Carte_Z%C3%A9nith_Supr%C3%AAme_GG20.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG36-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG36-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/7/76/Carte_Z%C3%A9nith_Supr%C3%AAme_GG36.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG38-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG38-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/4/4a/Carte_Z%C3%A9nith_Supr%C3%AAme_GG38.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG41-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG41-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/5f/Carte_Z%C3%A9nith_Supr%C3%AAme_GG41.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh12.5-GG44-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh12.5-GG44-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/4/41/Carte_Z%C3%A9nith_Supr%C3%AAme_GG44.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-swsh11-TG05-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swsh11-TG05-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/20/Carte_%C3%89p%C3%A9e_et_Bouclier_Origine_Perdue_TG05.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   },
   "fr-smp-SM210-standard": {
     "status": "missing_or_unverified",
@@ -296,8 +395,11 @@
     "candidates": []
   },
   "fr-swshp-SWSH262-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": []
+    "file": "images/fr-swshp-SWSH262-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH262/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "not_inspected",
+    "identity_check": "api_id_and_name"
   }
 }
