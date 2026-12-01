@@ -401,5 +401,21 @@
     "status": "downloaded_identity_matched",
     "visual_check": "not_inspected",
     "identity_check": "api_id_and_name"
+  },
+  "fr-me06-113-standard": {
+    "file": "images/fr-me06-113-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/1/16/Carte_M%C3%A9ga-%C3%89volution_R%C3%A8gne_Delta_113.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me06-117-standard": {
+    "file": "images/fr-me06-117-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/7/76/Carte_M%C3%A9ga-%C3%89volution_R%C3%A8gne_Delta_117.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   }
 }

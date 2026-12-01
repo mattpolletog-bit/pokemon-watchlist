@@ -59,6 +59,8 @@ Catalogue personnel · scores provisoires · tirages exacts non publiés.
 | **Pikachu · TG05/TG30** | <img src="images/fr-swsh11-TG05-standard.webp" width="160" alt="Pikachu · TG05/TG30"> · [Fiche source](https://www.pokepedia.fr/Pikachu_(%C3%89p%C3%A9e_et_Bouclier_Origine_Perdue_TG05)) | À découvrir | À vérifier | — / 9 / — / — |
 | **Sulfura, Électhor et Artikodin-GX · SM210** | Scan en attente · [Fiche source](https://www.pokepedia.fr/Sulfura%2C_%C3%89lecthor_et_Artikodin-GX_(Promo_SM_210)) | Achat recherché | À vérifier | — / 10 / — / — |
 | **Dracaufeu VSTAR · SWSH262** | <img src="images/fr-swshp-SWSH262-standard.webp" width="160" alt="Dracaufeu VSTAR · SWSH262"> · [Fiche source](https://www.pokepedia.fr/Dracaufeu-VSTAR_(Promo_SWSH_262)) | À découvrir | À vérifier | — / 9 / — / — |
+| **Sepiatop · 113/103** | <img src="images/fr-me06-113-standard.webp" width="160" alt="Sepiatop · 113/103"> | Achat recherché | 2.39 € (2026-12-01, non revérifié) | — / — / — / — |
+| **Kecleon · 117/103** | <img src="images/fr-me06-117-standard.webp" width="160" alt="Kecleon · 117/103"> | Achat recherché | 12 € (2026-12-01, non revérifié) | — / — / — / — |
 
 ## Fichiers
 
