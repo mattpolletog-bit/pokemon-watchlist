@@ -12,5 +12,292 @@
     "url": "https://www.pokepedia.fr/images/f/fc/Carte_Promo_ME_117.png",
     "status": "downloaded_manual_source",
     "visual_check": "pending"
+  },
+  "fr-xy5-54-standard": {
+    "file": "images/fr-xy5-54-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/xy/xy5/54/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-xy5-85-standard": {
+    "file": "images/fr-xy5-85-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/xy/xy5/85/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-xy5-148-standard": {
+    "file": "images/fr-xy5-148-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/xy/xy5/148/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-xy5-150-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": true,
+    "candidates": []
+  },
+  "fr-xy5-149-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": true,
+    "candidates": []
+  },
+  "fr-xy5-151-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": true,
+    "candidates": []
+  },
+  "fr-xy6-75-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": true,
+    "candidates": []
+  },
+  "fr-xy6-61-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": true,
+    "candidates": []
+  },
+  "fr-xy6-104-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": true,
+    "candidates": []
+  },
+  "fr-xy6-105-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": true,
+    "candidates": []
+  },
+  "fr-bw8-132-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-bw8-134-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-g1-RC29-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-g1-RC32-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-g1-RC30-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG67-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG68-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG69-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG70-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh11-212-standard": {
+    "file": "images/fr-swsh11-212-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh11/212/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv01-254-standard": {
+    "file": "images/fr-sv01-254-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv01/254/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv01-253-standard": {
+    "file": "images/fr-sv01-253-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv01/253/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv03.5-205-standard": {
+    "file": "images/fr-sv03.5-205-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/205/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv04.5-245-standard": {
+    "file": "images/fr-sv04.5-245-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04.5/245/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv04.5-243-standard": {
+    "file": "images/fr-sv04.5-243-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04.5/243/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv04-199-standard": {
+    "file": "images/fr-sv04-199-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04/199/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv04-197-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv04-208-standard": {
+    "file": "images/fr-sv04-208-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv04/208/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv03.5-168-standard": {
+    "file": "images/fr-sv03.5-168-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/168/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv03.5-169-standard": {
+    "file": "images/fr-sv03.5-169-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/169/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv03.5-170-standard": {
+    "file": "images/fr-sv03.5-170-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/170/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv03.5-173-standard": {
+    "file": "images/fr-sv03.5-173-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/173/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv03.5-175-standard": {
+    "file": "images/fr-sv03.5-175-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/sv03.5/175/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "pending"
+  },
+  "fr-sv03.5-181-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv03-220-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv04.5-110-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv04.5-232-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv04.5-233-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv08-203-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv08-239-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv08-197-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG10-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG12-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG20-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG36-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG38-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG41-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh12.5-GG44-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh11-TG05-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-smp-SM210-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swshp-SWSH262-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
   }
 }
