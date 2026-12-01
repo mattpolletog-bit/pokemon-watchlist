@@ -2813,5 +2813,147 @@
       "page": "Dracaufeu-VSTAR (Promo SWSH 262)",
       "file": "Fichier:Carte Promo SWSH 262.png"
     }
+  },
+  {
+    "id": "me06-113",
+    "lang": "fr",
+    "name": "Sepiatop",
+    "number": "113/103",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Règne Delta",
+    "category": "Illustrations modernes",
+    "artist": "Rond",
+    "rarity": "Illustration Rare",
+    "preference": "Achat recherché",
+    "release_date": "2026-11-06",
+    "price": {
+      "eur": 2.39,
+      "date": "2026-12-01",
+      "type": "Offre FR basse Cardmarket via Manakodex, consultée le 01/12 ; état exact non confirmé, hors port"
+    },
+    "price_research": {
+      "cardmarket_trend": 2.32,
+      "avg7": 3.16,
+      "avg30": 3.39,
+      "guide_date": "2026-11-29",
+      "guide_scope": "Toutes langues/états non isolés par le guide",
+      "ebay_fr_average": 8.6,
+      "ebay_fr_sales": 6,
+      "last_sale": "28/11 : 10 €",
+      "source": "Upcards"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Population FR non vérifiée"
+    },
+    "history": "Illustration rare récente à prix d'entrée faible. Les ventes eBay françaises recensées sont nettement supérieures aux offres Cardmarket ; échantillon limité. Guide Cardmarket du 29/11 (non filtré FR NM) : tendance 2.32 €, moyenne 7 j 3.16 €, 30 j 3.39 €. Upcards : moyenne eBay FR 8.6 € sur 6 ventes, dernière 28/11 : 10 €. Ne pas assimiler ces valeurs à la cotation FR NM.",
+    "identity_status": "verified_reference",
+    "local_id": "113",
+    "set_code": "DLR",
+    "wiki": {
+      "page": "Sepiatop (Méga-Évolution Règne Delta 113)",
+      "file": "Fichier:Carte Méga-Évolution Règne Delta 113.png"
+    },
+    "sources": [
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Sepiatop_(M%C3%A9ga-%C3%89volution_R%C3%A8gne_Delta_113)"
+      },
+      {
+        "label": "Manakodex — offres FR",
+        "url": "https://www.kaitori.manakodex.com/fr/sets/regne-delta/113-sepiatop"
+      },
+      {
+        "label": "Pokémon-France — guide Cardmarket",
+        "url": "https://www.pokemon-france.com/cartes-tcg/me06-113/"
+      },
+      {
+        "label": "Upcards — ventes eBay FR",
+        "url": "https://www.upcards.fr/cartes/sepiatop-20494"
+      }
+    ]
+  },
+  {
+    "id": "me06-117",
+    "lang": "fr",
+    "name": "Kecleon",
+    "number": "117/103",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Règne Delta",
+    "category": "Illustrations modernes",
+    "artist": "Tomokazu Komiya",
+    "rarity": "Illustration Rare",
+    "preference": "Achat recherché",
+    "release_date": "2026-11-06",
+    "price": {
+      "eur": 12,
+      "date": "2026-12-01",
+      "type": "Offre FR basse Cardmarket via Manakodex, consultée le 01/12 ; état exact non confirmé, hors port"
+    },
+    "price_research": {
+      "cardmarket_trend": 10.97,
+      "avg7": 12.04,
+      "avg30": 12.4,
+      "guide_date": "2026-11-29",
+      "guide_scope": "Toutes langues/états non isolés par le guide",
+      "ebay_fr_average": 17,
+      "ebay_fr_sales": 15,
+      "last_sale": "22/11 : 11 €",
+      "source": "Upcards"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Population FR non vérifiée"
+    },
+    "history": "Illustration de Tomokazu Komiya. Cotation française Pokoya : 12,49 € le 18/11 ; historique de 11 à 23,93 € et baisse de 47,8 % depuis le 05/11 selon cette source. Guide Cardmarket du 29/11 (non filtré FR NM) : tendance 10.97 €, moyenne 7 j 12.04 €, 30 j 12.4 €. Upcards : moyenne eBay FR 17 € sur 15 ventes, dernière 22/11 : 11 €. Ne pas assimiler ces valeurs à la cotation FR NM.",
+    "identity_status": "verified_reference",
+    "local_id": "117",
+    "set_code": "DLR",
+    "wiki": {
+      "page": "Kecleon (Méga-Évolution Règne Delta 117)",
+      "file": "Fichier:Carte Méga-Évolution Règne Delta 117.png"
+    },
+    "sources": [
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Kecleon_(M%C3%A9ga-%C3%89volution_R%C3%A8gne_Delta_117)"
+      },
+      {
+        "label": "Manakodex — offres FR",
+        "url": "https://www.kaitori.manakodex.com/fr/sets/regne-delta/117-kecleon"
+      },
+      {
+        "label": "Pokémon-France — guide Cardmarket",
+        "url": "https://www.pokemon-france.com/cartes-tcg/me06-117/"
+      },
+      {
+        "label": "Upcards — ventes eBay FR",
+        "url": "https://www.upcards.fr/cartes/kecleon-20490"
+      },
+      {
+        "label": "Pokoya — historique FR",
+        "url": "https://pokoya.app/carte/regne-delta/117-kecleon"
+      }
+    ]
   }
 ]
