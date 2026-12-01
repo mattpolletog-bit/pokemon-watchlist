@@ -24055,10 +24055,10 @@
     "id": "pdf-mega-dracaufeu-upc",
     "lang": "fr",
     "name": "Méga-Dracaufeu X-ex",
-    "number": "À confirmer",
+    "number": "MEP 023",
     "variant": "standard",
     "year": 2025,
-    "set": "Extension à confirmer",
+    "set": "Promos Méga-Évolution",
     "category": "Watchlist promos",
     "artist": null,
     "rarity": "Promo",
@@ -24083,8 +24083,13 @@
     },
     "history": "Source PDF, page 4 ; identité et variante à contrôler.",
     "identity_status": "candidate",
-    "local_id": "upc",
-    "sources": [],
+    "local_id": "023",
+    "sources": [
+      {
+        "label": "Poképédia — référence confirmée",
+        "url": "https://www.pokepedia.fr/M%C3%A9ga-Dracaufeu_X-ex_(Promo_ME_023)"
+      }
+    ],
     "market_pdf": {
       "source": "Promo Watchlist V4 Under the Radar",
       "page": 4,
@@ -24097,6 +24102,11 @@
       "interest": null,
       "scope": "Repère historique du PDF ; périmètre à confirmer",
       "note": "Pas de prix lisible ou lancement volatil dans le document"
+    },
+    "api_id": "mep-023",
+    "wiki": {
+      "page": "Méga-Dracaufeu X-ex (Promo ME 023)",
+      "file": "Fichier:Carte Promo ME 023.png"
     }
   },
   {
@@ -24331,10 +24341,10 @@
     "id": "pdf-mentali-30",
     "lang": "fr",
     "name": "Mentali-ex",
-    "number": "À confirmer",
+    "number": "MEP 108",
     "variant": "standard",
     "year": 2026,
-    "set": "Extension à confirmer",
+    "set": "Promos Méga-Évolution",
     "category": "Watchlist promos",
     "artist": null,
     "rarity": "Promo",
@@ -24359,8 +24369,13 @@
     },
     "history": "Source PDF, page 9 ; identité et variante à contrôler.",
     "identity_status": "candidate",
-    "local_id": "30",
-    "sources": [],
+    "local_id": "108",
+    "sources": [
+      {
+        "label": "Poképédia — référence confirmée",
+        "url": "https://www.pokepedia.fr/Mentali-ex_(Promo_ME_108)"
+      }
+    ],
     "market_pdf": {
       "source": "Promo Watchlist V4 Under the Radar",
       "page": 9,
@@ -24373,6 +24388,11 @@
       "interest": null,
       "scope": "Repère historique du PDF ; périmètre à confirmer",
       "note": "Pas de prix lisible ou lancement volatil dans le document"
+    },
+    "api_id": "mep-108",
+    "wiki": {
+      "page": "Mentali-ex (Promo ME 108)",
+      "file": "Fichier:Carte Promo ME 108.png"
     }
   },
   {
@@ -24436,10 +24456,10 @@
     "id": "pdf-noctali-30",
     "lang": "fr",
     "name": "Noctali-ex",
-    "number": "À confirmer",
+    "number": "MEP 110",
     "variant": "standard",
     "year": 2026,
-    "set": "Extension à confirmer",
+    "set": "Promos Méga-Évolution",
     "category": "Watchlist promos",
     "artist": null,
     "rarity": "Promo",
@@ -24464,8 +24484,13 @@
     },
     "history": "Source PDF, page 10 ; identité et variante à contrôler.",
     "identity_status": "candidate",
-    "local_id": "30",
-    "sources": [],
+    "local_id": "110",
+    "sources": [
+      {
+        "label": "Poképédia — référence confirmée",
+        "url": "https://www.pokepedia.fr/Noctali-ex_(Promo_ME_110)"
+      }
+    ],
     "market_pdf": {
       "source": "Promo Watchlist V4 Under the Radar",
       "page": 10,
@@ -24478,6 +24503,11 @@
       "interest": null,
       "scope": "Repère historique du PDF ; périmètre à confirmer",
       "note": "Pas de prix lisible ou lancement volatil dans le document"
+    },
+    "api_id": "mep-110",
+    "wiki": {
+      "page": "Noctali-ex (Promo ME 110)",
+      "file": "Fichier:Carte Promo ME 110.png"
     }
   },
   {

@@ -77,16 +77,58 @@ def candidates(c):
     if denom(c) is not None and len(pool)==1 and not (c['id'].startswith('cel25-') or c.get('market_pdf',{}).get('origin','').startswith("McDonald's")):
         return pool
     return pool if len(pool)>1 else []
-def wiki_url(c):
-    wiki=c.get('wiki')
-    if not wiki:return None
-    q={'action':'query','format':'json','formatversion':'2','prop':'images','imlimit':'max','titles':wiki['page'],'redirects':'1'}
-    page=js('https://www.pokepedia.fr/api.php?'+urlencode(q))['query']['pages'][0]
-    want=wiki['file'].split(':',1)[1]
-    matches=[im['title'] for im in page.get('images',[]) if im['title'].split(':',1)[-1]==want]
-    if len(matches)!=1:return None
-    q={'action':'query','format':'json','formatversion':'2','prop':'imageinfo','iiprop':'url','titles':matches[0]}
-    return js('https://www.pokepedia.fr/api.php?'+urlencode(q))['query']['pages'][0]['imageinfo'][0]['url']
+def wiki_urls(c,meta):
+    # Poképédia page names and scan filenames differ: SWSH283 vs 283, etc.
+    # A file is accepted only if it is attached to the exact card article.
+    if c['variant'] not in ('standard','holo'):return []
+    k=c['id']; options=[]
+    if c.get('wiki'):options.append((c['wiki']['page'],[c['wiki']['file'].split(':',1)[1]]))
+    explicit={
+        'cel25-15':('Électhor de Rocket (Gym Challenge 15)',['Carte Célébrations 15-132.png','Carte Célébrations 15.png','Carte Célébrations 15 (Gym Challenge).png']),
+        'cel25-8':('Léviator obscur (Team Rocket 8)',['Carte Célébrations 8-82.png','Carte Célébrations 8.png','Carte Célébrations 8 (Team Rocket).png'])
+    }
+    if k in explicit:options.append(explicit[k])
+    # Canonical article titles, drawn from the verified TCGdex identity.
+    if meta.get('api_id'):
+        cid=meta['api_id'];code=sid(cid);n=str(meta.get('local_id') or '').upper()
+        name=meta.get('name') or c['name']
+        variants=list(dict.fromkeys([name,re.sub(r' (VSTAR|VMAX|V|GX|ex|EX)$',r'-\1',name),re.sub(r' (VSTAR|VMAX|V|GX|ex|EX)$',r'-\1',name).replace(' ex','-ex')]))
+        setname=meta.get('set') or c['set']; t=setname
+        pnum=n
+        if code=='swshp':t='Promo SWSH';pnum=n.removeprefix('SWSH')
+        elif code=='smp':t='Promo SM';pnum=n.removeprefix('SM')
+        elif code=='svp':t='Promo EV';pnum=n.removeprefix('SVP')
+        elif code=='mep':t='Promo ME';pnum=n.removeprefix('MEP')
+        elif code=='swsh12.5gg' or n.startswith('GG'):t='Zénith Suprême'
+        elif code=='basep':t='Promo Wizards'
+        elif code=='sm3.5':t='Légendes Brillantes'
+        elif code.startswith('sv') and not t.startswith('Écarlate et Violet'):t='Écarlate et Violet '+t
+        elif code.startswith('swsh') and not t.startswith('Épée et Bouclier') and code!='swsh12.5':t='Épée et Bouclier '+t
+        elif code.startswith('sm') and not t.startswith('Soleil et Lune'):t='Soleil et Lune '+t
+        names=list(dict.fromkeys([t,setname,c['set']]))
+        for nt in names:
+            if nt in ('Extension à confirmer','Promo à confirmer'):continue
+            for nm in variants:
+                fn=list(dict.fromkeys([f'Carte {nt} {x}.png' for x in (n,pnum,n.removeprefix('SVP'),n.removeprefix('SM'),n.removeprefix('SWSH'))]))
+                options.append((f'{nm} ({nt} {pnum})',fn))
+    if not options:return []
+    titles=list(dict.fromkeys(a for a,b in options))
+    # One request per card for the exact page candidates.
+    q={'action':'query','format':'json','formatversion':'2','prop':'images','imlimit':'max','titles':'|'.join(titles[:35]),'redirects':'1'}
+    data=js('https://www.pokepedia.fr/api.php?'+urlencode(q))
+    found=[]
+    for page in data.get('query',{}).get('pages',[]):
+        if page.get('missing'):continue
+        matched=[f for t,fs in options if norm(t)==norm(page.get('title','')) for f in fs]
+        if not matched:continue
+        for im in page.get('images',[]):
+            title=im.get('title','');fn=title.split(':',1)[-1]
+            if fn in matched:found.append(title)
+    found=list(dict.fromkeys(found))
+    if not found:return []
+    q={'action':'query','format':'json','formatversion':'2','prop':'imageinfo','iiprop':'url','titles':'|'.join(found)}
+    info=js('https://www.pokepedia.fr/api.php?'+urlencode(q))
+    return [p['imageinfo'][0]['url'] for p in info.get('query',{}).get('pages',[]) if p.get('imageinfo')]
 def store(key,url):
     with Image.open(io.BytesIO(get(url,12000000))) as im:
         im.load();w,h=im.size
@@ -118,12 +160,11 @@ def work(c):
         except Exception as e: print(k,'detail:',e,flush=True)
     if has:return k,cached,meta
     urls=[]
-    if detail and detail.get('image','').startswith('https://assets.tcgdex.net/fr/'):
+    if detail and (detail.get('image') or '').startswith('https://assets.tcgdex.net/fr/'):
         base=detail['image'];urls.extend([(base+'/high.webp','tcgdex_fr'),(base+'/low.webp','tcgdex_fr')])
-    if c['variant']=='standard' and c.get('wiki'):
+    if c['variant'] in ('standard','holo'):
         try:
-            u=wiki_url(c)
-            if u:urls.append((u,'pokepedia_exact_file'))
+            urls.extend((u,'pokepedia_exact_file') for u in wiki_urls(c,meta))
         except Exception as e:print(k,'wiki:',e,flush=True)
     for u,source in urls:
         try:
