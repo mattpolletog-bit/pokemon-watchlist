@@ -160,9 +160,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Kyogre-EX_(XY_Primo-Choc_54)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Kyogre-EX (XY Primo-Choc 54)",
+      "file": "Fichier:Carte XY Primo-Choc 54.png"
+    }
   },
   {
     "id": "xy5-85",
@@ -205,9 +213,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Groudon-EX_(XY_Primo-Choc_85)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Groudon-EX (XY Primo-Choc 85)",
+      "file": "Fichier:Carte XY Primo-Choc 85.png"
+    }
   },
   {
     "id": "xy5-148",
@@ -250,9 +266,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Kyogre-EX_(XY_Primo-Choc_148)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Kyogre-EX (XY Primo-Choc 148)",
+      "file": "Fichier:Carte XY Primo-Choc 148.png"
+    }
   },
   {
     "id": "xy5-150",
@@ -295,9 +319,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Groudon-EX_(XY_Primo-Choc_150)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Groudon-EX (XY Primo-Choc 150)",
+      "file": "Fichier:Carte XY Primo-Choc 150.png"
+    }
   },
   {
     "id": "xy5-149",
@@ -340,9 +372,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Primo-Kyogre-EX_(XY_Primo-Choc_149)"
       }
     ],
-    "preference": "Si bonne affaire"
+    "preference": "Si bonne affaire",
+    "wiki": {
+      "page": "Primo-Kyogre-EX (XY Primo-Choc 149)",
+      "file": "Fichier:Carte XY Primo-Choc 149.png"
+    }
   },
   {
     "id": "xy5-151",
@@ -385,9 +425,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Primo-Groudon-EX_(XY_Primo-Choc_151)"
       }
     ],
-    "preference": "Si bonne affaire"
+    "preference": "Si bonne affaire",
+    "wiki": {
+      "page": "Primo-Groudon-EX (XY Primo-Choc 151)",
+      "file": "Fichier:Carte XY Primo-Choc 151.png"
+    }
   },
   {
     "id": "xy6-75",
@@ -430,9 +478,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Rayquaza-EX_(XY_Ciel_Rugissant_75)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Rayquaza-EX (XY Ciel Rugissant 75)",
+      "file": "Fichier:Carte XY Ciel Rugissant 75.png"
+    }
   },
   {
     "id": "xy6-61",
@@ -475,9 +531,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/M-Rayquaza-EX_(XY_Ciel_Rugissant_61)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "M-Rayquaza-EX (XY Ciel Rugissant 61)",
+      "file": "Fichier:Carte XY Ciel Rugissant 61.png"
+    }
   },
   {
     "id": "xy6-104",
@@ -520,9 +584,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Rayquaza-EX_(XY_Ciel_Rugissant_104)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Rayquaza-EX (XY Ciel Rugissant 104)",
+      "file": "Fichier:Carte XY Ciel Rugissant 104.png"
+    }
   },
   {
     "id": "xy6-105",
@@ -565,9 +637,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/M-Rayquaza-EX_(XY_Ciel_Rugissant_105)"
       }
     ],
-    "preference": "Si bonne affaire"
+    "preference": "Si bonne affaire",
+    "wiki": {
+      "page": "M-Rayquaza-EX (XY Ciel Rugissant 105)",
+      "file": "Fichier:Carte XY Ciel Rugissant 105.png"
+    }
   },
   {
     "id": "bw8-132",
@@ -610,9 +690,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PLS"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Artikodin-EX_(Noir_%26_Blanc_Temp%C3%AAte_Plasma_132)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Artikodin-EX (Noir & Blanc Tempête Plasma 132)",
+      "file": "Fichier:Carte Noir & Blanc Tempête Plasma 132.png"
+    }
   },
   {
     "id": "bw8-134",
@@ -655,9 +743,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PLS"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Lugia-EX_(Noir_%26_Blanc_Temp%C3%AAte_Plasma_134)"
       }
     ],
-    "preference": "Coup de cœur"
+    "preference": "Coup de cœur",
+    "wiki": {
+      "page": "Lugia-EX (Noir & Blanc Tempête Plasma 134)",
+      "file": "Fichier:Carte Noir & Blanc Tempête Plasma 134.png"
+    }
   },
   {
     "id": "g1-RC29",
@@ -700,9 +796,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/GEN"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Pikachu_(G%C3%A9n%C3%A9rations_RC29)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Pikachu (Générations RC29)",
+      "file": "Fichier:Carte Générations RC29.png"
+    }
   },
   {
     "id": "g1-RC32",
@@ -745,9 +849,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/GEN"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Nymphali-EX_(G%C3%A9n%C3%A9rations_RC32)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Nymphali-EX (Générations RC32)",
+      "file": "Fichier:Carte Générations RC32.png"
+    }
   },
   {
     "id": "g1-RC30",
@@ -790,9 +902,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/GEN"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Gardevoir-EX_(G%C3%A9n%C3%A9rations_RC30)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Gardevoir-EX (Générations RC30)",
+      "file": "Fichier:Carte Générations RC30.png"
+    }
   },
   {
     "id": "swsh12.5-GG67",
@@ -835,9 +955,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Palkia_Originel-VSTAR_(Z%C3%A9nith_Supr%C3%AAme_GG67)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Palkia Originel-VSTAR (Zénith Suprême GG67)",
+      "file": "Fichier:Carte Zénith Suprême GG67.png"
+    }
   },
   {
     "id": "swsh12.5-GG68",
@@ -880,9 +1008,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Dialga_Originel-VSTAR_(Z%C3%A9nith_Supr%C3%AAme_GG68)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Dialga Originel-VSTAR (Zénith Suprême GG68)",
+      "file": "Fichier:Carte Zénith Suprême GG68.png"
+    }
   },
   {
     "id": "swsh12.5-GG69",
@@ -925,9 +1061,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Giratina-VSTAR_(Z%C3%A9nith_Supr%C3%AAme_GG69)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Giratina-VSTAR (Zénith Suprême GG69)",
+      "file": "Fichier:Carte Zénith Suprême GG69.png"
+    }
   },
   {
     "id": "swsh12.5-GG70",
@@ -970,9 +1114,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Arceus-VSTAR_(Z%C3%A9nith_Supr%C3%AAme_GG70)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Arceus-VSTAR (Zénith Suprême GG70)",
+      "file": "Fichier:Carte Zénith Suprême GG70.png"
+    }
   },
   {
     "id": "swsh11-212",
@@ -1015,9 +1167,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/LOR"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Giratina-VSTAR_(%C3%89p%C3%A9e_et_Bouclier_Origine_Perdue_212)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Giratina-VSTAR (Épée et Bouclier Origine Perdue 212)",
+      "file": "Fichier:Carte Épée et Bouclier Origine Perdue 212.png"
+    }
   },
   {
     "id": "sv01-254",
@@ -1060,9 +1220,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SVI"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Koraidon-ex_(%C3%89carlate_et_Violet_254)"
       }
     ],
-    "preference": "Si bonne affaire"
+    "preference": "Si bonne affaire",
+    "wiki": {
+      "page": "Koraidon-ex (Écarlate et Violet 254)",
+      "file": "Fichier:Carte Écarlate et Violet 254.png"
+    }
   },
   {
     "id": "sv01-253",
@@ -1105,9 +1273,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SVI"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Miraidon-ex_(%C3%89carlate_et_Violet_253)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Miraidon-ex (Écarlate et Violet 253)",
+      "file": "Fichier:Carte Écarlate et Violet 253.png"
+    }
   },
   {
     "id": "sv03.5-205",
@@ -1150,9 +1326,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Mew-ex_(%C3%89carlate_et_Violet_151_205)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Mew-ex (Écarlate et Violet 151 205)",
+      "file": "Fichier:Carte Écarlate et Violet 151 205.png"
+    }
   },
   {
     "id": "sv04.5-245",
@@ -1195,9 +1379,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Koraidon-ex_(%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_245)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Koraidon-ex (Écarlate et Violet Destinées de Paldea 245)",
+      "file": "Fichier:Carte Écarlate et Violet Destinées de Paldea 245.png"
+    }
   },
   {
     "id": "sv04.5-243",
@@ -1240,9 +1432,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Miraidon-ex_(%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_243)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Miraidon-ex (Écarlate et Violet Destinées de Paldea 243)",
+      "file": "Fichier:Carte Écarlate et Violet Destinées de Paldea 243.png"
+    }
   },
   {
     "id": "sv04-199",
@@ -1285,18 +1485,26 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAR"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Groudon_(%C3%89carlate_et_Violet_Faille_Paradoxe_199)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Groudon (Écarlate et Violet Faille Paradoxe 199)",
+      "file": "Fichier:Carte Écarlate et Violet Faille Paradoxe 199.png"
+    }
   },
   {
-    "id": "sv04-197",
+    "id": "sv10-197",
     "lang": "fr",
     "name": "Motisma",
     "number": "197/182",
     "variant": "standard",
-    "year": 2023,
-    "set": "Faille Paradoxe",
+    "year": 2025,
+    "set": "Rivalités Destinées",
     "category": "Illustrations modernes",
     "artist": null,
     "rarity": "Illustration Rare",
@@ -1320,19 +1528,23 @@
     },
     "history": "Déjà discutée : illustration de personnalité, piste accessible.",
     "identity_status": "candidate",
-    "set_code": "PAR",
+    "set_code": "DRI",
     "local_id": "197",
     "sources": [
       {
-        "label": "TCGdex — identité et scan",
-        "url": "https://api.tcgdex.net/v2/fr/cards/sv04-197"
+        "label": "TCGdex",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv10-197"
       },
       {
-        "label": "PokéCardex — extension",
-        "url": "https://www.pokecardex.com/series/PAR"
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Motisma_(%C3%89carlate_et_Violet_Rivalit%C3%A9s_Destin%C3%A9es_197)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Motisma (Écarlate et Violet Rivalités Destinées 197)",
+      "file": "Fichier:Carte Écarlate et Violet Rivalités Destinées 197.png"
+    }
   },
   {
     "id": "sv04-208",
@@ -1375,9 +1587,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAR"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Steelix_(%C3%89carlate_et_Violet_Faille_Paradoxe_208)"
       }
     ],
-    "preference": "Coup de cœur"
+    "preference": "Coup de cœur",
+    "wiki": {
+      "page": "Steelix (Écarlate et Violet Faille Paradoxe 208)",
+      "file": "Fichier:Carte Écarlate et Violet Faille Paradoxe 208.png"
+    }
   },
   {
     "id": "sv03.5-168",
@@ -1420,9 +1640,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Salam%C3%A8che_(%C3%89carlate_et_Violet_151_168)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Salamèche (Écarlate et Violet 151 168)",
+      "file": "Fichier:Carte Écarlate et Violet 151 168.png"
+    }
   },
   {
     "id": "sv03.5-169",
@@ -1465,9 +1693,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Reptincel_(%C3%89carlate_et_Violet_151_169)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Reptincel (Écarlate et Violet 151 169)",
+      "file": "Fichier:Carte Écarlate et Violet 151 169.png"
+    }
   },
   {
     "id": "sv03.5-170",
@@ -1510,9 +1746,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Carapuce_(%C3%89carlate_et_Violet_151_170)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Carapuce (Écarlate et Violet 151 170)",
+      "file": "Fichier:Carte Écarlate et Violet 151 170.png"
+    }
   },
   {
     "id": "sv03.5-173",
@@ -1555,9 +1799,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Pikachu_(%C3%89carlate_et_Violet_151_173)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Pikachu (Écarlate et Violet 151 173)",
+      "file": "Fichier:Carte Écarlate et Violet 151 173.png"
+    }
   },
   {
     "id": "sv03.5-175",
@@ -1600,9 +1852,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Psykokwak_(%C3%89carlate_et_Violet_151_175)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Psykokwak (Écarlate et Violet 151 175)",
+      "file": "Fichier:Carte Écarlate et Violet 151 175.png"
+    }
   },
   {
     "id": "sv03.5-181",
@@ -1645,15 +1905,23 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Draco_(%C3%89carlate_et_Violet_151_181)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Draco (Écarlate et Violet 151 181)",
+      "file": "Fichier:Carte Écarlate et Violet 151 181.png"
+    }
   },
   {
-    "id": "sv03-220",
+    "id": "sv03-203",
     "lang": "fr",
     "name": "Embrylex",
-    "number": "220/197",
+    "number": "203/197",
     "variant": "standard",
     "year": 2023,
     "set": "Flammes Obsidiennes",
@@ -1681,18 +1949,22 @@
     "history": "Déjà discutée ; illustration distinctive.",
     "identity_status": "candidate",
     "set_code": "OBF",
-    "local_id": "220",
+    "local_id": "203",
     "sources": [
       {
-        "label": "TCGdex — identité et scan",
-        "url": "https://api.tcgdex.net/v2/fr/cards/sv03-220"
+        "label": "TCGdex",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03-203"
       },
       {
-        "label": "PokéCardex — extension",
-        "url": "https://www.pokecardex.com/series/OBF"
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Embrylex_(%C3%89carlate_et_Violet_Flammes_Obsidiennes_203)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Embrylex (Écarlate et Violet Flammes Obsidiennes 203)",
+      "file": "Fichier:Carte Écarlate et Violet Flammes Obsidiennes 203.png"
+    }
   },
   {
     "id": "sv04.5-110",
@@ -1735,9 +2007,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Reptincel_(%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_110)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Reptincel (Écarlate et Violet Destinées de Paldea 110)",
+      "file": "Fichier:Carte Écarlate et Violet Destinées de Paldea 110.png"
+    }
   },
   {
     "id": "sv04.5-232",
@@ -1780,9 +2060,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Mew-ex_(%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_232)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Mew-ex (Écarlate et Violet Destinées de Paldea 232)",
+      "file": "Fichier:Carte Écarlate et Violet Destinées de Paldea 232.png"
+    }
   },
   {
     "id": "sv04.5-233",
@@ -1825,9 +2113,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Gardevoir-ex_(%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_233)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Gardevoir-ex (Écarlate et Violet Destinées de Paldea 233)",
+      "file": "Fichier:Carte Écarlate et Violet Destinées de Paldea 233.png"
+    }
   },
   {
     "id": "sv08-203",
@@ -1870,9 +2166,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SSP"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Latios_(%C3%89carlate_et_Violet_%C3%89tincelles_D%C3%A9ferlantes_203)"
       }
     ],
-    "preference": "Coup de cœur"
+    "preference": "Coup de cœur",
+    "wiki": {
+      "page": "Latios (Écarlate et Violet Étincelles Déferlantes 203)",
+      "file": "Fichier:Carte Écarlate et Violet Étincelles Déferlantes 203.png"
+    }
   },
   {
     "id": "sv08-239",
@@ -1915,9 +2219,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SSP"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Latias-ex_(%C3%89carlate_et_Violet_%C3%89tincelles_D%C3%A9ferlantes_239)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Latias-ex (Écarlate et Violet Étincelles Déferlantes 239)",
+      "file": "Fichier:Carte Écarlate et Violet Étincelles Déferlantes 239.png"
+    }
   },
   {
     "id": "sv08-197",
@@ -1960,9 +2272,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SSP"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Malvalame_(%C3%89carlate_et_Violet_%C3%89tincelles_D%C3%A9ferlantes_197)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Malvalame (Écarlate et Violet Étincelles Déferlantes 197)",
+      "file": "Fichier:Carte Écarlate et Violet Étincelles Déferlantes 197.png"
+    }
   },
   {
     "id": "swsh12.5-GG10",
@@ -2005,9 +2325,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Mew_(Z%C3%A9nith_Supr%C3%AAme_GG10)"
       }
     ],
-    "preference": "Coup de cœur"
+    "preference": "Coup de cœur",
+    "wiki": {
+      "page": "Mew (Zénith Suprême GG10)",
+      "file": "Fichier:Carte Zénith Suprême GG10.png"
+    }
   },
   {
     "id": "swsh12.5-GG12",
@@ -2050,9 +2378,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Deoxys_(Z%C3%A9nith_Supr%C3%AAme_GG12)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Deoxys (Zénith Suprême GG12)",
+      "file": "Fichier:Carte Zénith Suprême GG12.png"
+    }
   },
   {
     "id": "swsh12.5-GG20",
@@ -2095,9 +2431,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Latias_(Z%C3%A9nith_Supr%C3%AAme_GG20)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Latias (Zénith Suprême GG20)",
+      "file": "Fichier:Carte Zénith Suprême GG20.png"
+    }
   },
   {
     "id": "swsh12.5-GG36",
@@ -2140,9 +2484,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Entei-V_(Z%C3%A9nith_Supr%C3%AAme_GG36)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Entei-V (Zénith Suprême GG36)",
+      "file": "Fichier:Carte Zénith Suprême GG36.png"
+    }
   },
   {
     "id": "swsh12.5-GG38",
@@ -2185,9 +2537,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Suicune-V_(Z%C3%A9nith_Supr%C3%AAme_GG38)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Suicune-V (Zénith Suprême GG38)",
+      "file": "Fichier:Carte Zénith Suprême GG38.png"
+    }
   },
   {
     "id": "swsh12.5-GG41",
@@ -2230,9 +2590,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Raikou-V_(Z%C3%A9nith_Supr%C3%AAme_GG41)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Raikou-V (Zénith Suprême GG41)",
+      "file": "Fichier:Carte Zénith Suprême GG41.png"
+    }
   },
   {
     "id": "swsh12.5-GG44",
@@ -2275,9 +2643,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Mewtwo-VSTAR_(Z%C3%A9nith_Supr%C3%AAme_GG44)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Mewtwo-VSTAR (Zénith Suprême GG44)",
+      "file": "Fichier:Carte Zénith Suprême GG44.png"
+    }
   },
   {
     "id": "swsh11-TG05",
@@ -2320,9 +2696,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/LOR"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Pikachu_(%C3%89p%C3%A9e_et_Bouclier_Origine_Perdue_TG05)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Pikachu (Épée et Bouclier Origine Perdue TG05)",
+      "file": "Fichier:Carte Épée et Bouclier Origine Perdue TG05.png"
+    }
   },
   {
     "id": "smp-SM210",
@@ -2365,9 +2749,17 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRSM"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Sulfura%2C_%C3%89lecthor_et_Artikodin-GX_(Promo_SM_210)"
       }
     ],
-    "preference": "Achat recherché"
+    "preference": "Achat recherché",
+    "wiki": {
+      "page": "Sulfura, Électhor et Artikodin-GX (Promo SM 210)",
+      "file": "Fichier:Carte Promo SM 210.png"
+    }
   },
   {
     "id": "swshp-SWSH262",
@@ -2410,8 +2802,16 @@
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRSWSH"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Dracaufeu-VSTAR_(Promo_SWSH_262)"
       }
     ],
-    "preference": "À découvrir"
+    "preference": "À découvrir",
+    "wiki": {
+      "page": "Dracaufeu-VSTAR (Promo SWSH 262)",
+      "file": "Fichier:Carte Promo SWSH 262.png"
+    }
   }
 ]

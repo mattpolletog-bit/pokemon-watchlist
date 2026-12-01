@@ -15,6 +15,7 @@ concurrency:
 jobs:
   images:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,6 +31,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add images/ README.md
           git diff --cached --quiet || git commit -m 'Synchroniser les scans Pokémon'
+          git pull --rebase
           git push
       - if: steps.sync.outcome == 'failure'
         run: exit 1
