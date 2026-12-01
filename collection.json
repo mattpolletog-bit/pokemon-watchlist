@@ -1,0 +1,1148 @@
+{
+  "schema": "pokemon-watchlist.collection",
+  "version": 1,
+  "exportedAt": "2026-12-01T02:09:02.575Z",
+  "cards": [
+    {
+      "id": "fr-mep-031-standard",
+      "name": "Zekrom de N",
+      "number": "MEP 031",
+      "set": "Héros Transcendants",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:03:44.234Z"
+    },
+    {
+      "id": "fr-mep-117-standard",
+      "name": "Kyogre",
+      "number": "MEP 117",
+      "set": "Règne Delta",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:03:49.081Z"
+    },
+    {
+      "id": "fr-xy5-54-standard",
+      "name": "Kyogre-EX",
+      "number": "54/160",
+      "set": "Primo-Choc",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy5-85-standard",
+      "name": "Groudon-EX",
+      "number": "85/160",
+      "set": "Primo-Choc",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy5-148-standard",
+      "name": "Kyogre-EX",
+      "number": "148/160",
+      "set": "Primo-Choc",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy5-150-standard",
+      "name": "Groudon-EX",
+      "number": "150/160",
+      "set": "Primo-Choc",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy5-149-standard",
+      "name": "Primo-Kyogre-EX",
+      "number": "149/160",
+      "set": "Primo-Choc",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy5-151-standard",
+      "name": "Primo-Groudon-EX",
+      "number": "151/160",
+      "set": "Primo-Choc",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy6-75-standard",
+      "name": "Rayquaza-EX",
+      "number": "75/108",
+      "set": "Ciel Rugissant",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy6-61-standard",
+      "name": "M-Rayquaza-EX",
+      "number": "61/108",
+      "set": "Ciel Rugissant",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy6-104-standard",
+      "name": "Rayquaza-EX",
+      "number": "104/108",
+      "set": "Ciel Rugissant",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-xy6-105-standard",
+      "name": "M-Rayquaza-EX",
+      "number": "105/108",
+      "set": "Ciel Rugissant",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-bw8-132-standard",
+      "name": "Artikodin-EX",
+      "number": "132/135",
+      "set": "Tempête Plasma",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-bw8-134-standard",
+      "name": "Lugia-EX",
+      "number": "134/135",
+      "set": "Tempête Plasma",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:41.279Z"
+    },
+    {
+      "id": "fr-g1-RC29-standard",
+      "name": "Pikachu",
+      "number": "RC29/RC32",
+      "set": "Générations",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:43.664Z"
+    },
+    {
+      "id": "fr-g1-RC32-standard",
+      "name": "Nymphali-EX",
+      "number": "RC32/RC32",
+      "set": "Générations",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-g1-RC30-standard",
+      "name": "Gardevoir-EX",
+      "number": "RC30/RC32",
+      "set": "Générations",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-swsh12.5-GG67-standard",
+      "name": "Palkia Originel VSTAR",
+      "number": "GG67/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:55.259Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG68-standard",
+      "name": "Dialga Originel VSTAR",
+      "number": "GG68/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:55.625Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG69-standard",
+      "name": "Giratina VSTAR",
+      "number": "GG69/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:56.117Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG70-standard",
+      "name": "Arceus VSTAR",
+      "number": "GG70/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-swsh11-212-standard",
+      "name": "Giratina VSTAR",
+      "number": "212/196",
+      "set": "Origine Perdue",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sv01-254-standard",
+      "name": "Koraidon ex",
+      "number": "254/198",
+      "set": "Écarlate et Violet",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sv01-253-standard",
+      "name": "Miraidon ex",
+      "number": "253/198",
+      "set": "Écarlate et Violet",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sv03.5-205-standard",
+      "name": "Mew ex",
+      "number": "205/165",
+      "set": "Pokémon 151",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sv04.5-245-standard",
+      "name": "Koraidon ex",
+      "number": "245/91",
+      "set": "Destinées de Paldea",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sv04.5-243-standard",
+      "name": "Miraidon ex",
+      "number": "243/91",
+      "set": "Destinées de Paldea",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sv04-199-standard",
+      "name": "Groudon",
+      "number": "199/182",
+      "set": "Faille Paradoxe",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:58.027Z"
+    },
+    {
+      "id": "fr-sv10-197-standard",
+      "name": "Motisma",
+      "number": "197/182",
+      "set": "Rivalités Destinées",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sv04-208-standard",
+      "name": "Steelix",
+      "number": "208/182",
+      "set": "Faille Paradoxe",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:02.671Z"
+    },
+    {
+      "id": "fr-sv03.5-168-standard",
+      "name": "Salamèche",
+      "number": "168/165",
+      "set": "Pokémon 151",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:04.171Z"
+    },
+    {
+      "id": "fr-sv03.5-169-standard",
+      "name": "Reptincel",
+      "number": "169/165",
+      "set": "Pokémon 151",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:04.637Z"
+    },
+    {
+      "id": "fr-sv03.5-170-standard",
+      "name": "Carapuce",
+      "number": "170/165",
+      "set": "Pokémon 151",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:06.531Z"
+    },
+    {
+      "id": "fr-sv03.5-173-standard",
+      "name": "Pikachu",
+      "number": "173/165",
+      "set": "Pokémon 151",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:11.332Z"
+    },
+    {
+      "id": "fr-sv03.5-175-standard",
+      "name": "Psykokwak",
+      "number": "175/165",
+      "set": "Pokémon 151",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:16.335Z"
+    },
+    {
+      "id": "fr-sv03.5-181-standard",
+      "name": "Draco",
+      "number": "181/165",
+      "set": "Pokémon 151",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:12.925Z"
+    },
+    {
+      "id": "fr-sv03-203-standard",
+      "name": "Embrylex",
+      "number": "203/197",
+      "set": "Flammes Obsidiennes",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:12.461Z"
+    },
+    {
+      "id": "fr-sv04.5-110-standard",
+      "name": "Reptincel",
+      "number": "110/91",
+      "set": "Destinées de Paldea",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:19.986Z"
+    },
+    {
+      "id": "fr-sv04.5-232-standard",
+      "name": "Mew ex",
+      "number": "232/91",
+      "set": "Destinées de Paldea",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:22.489Z"
+    },
+    {
+      "id": "fr-sv04.5-233-standard",
+      "name": "Gardevoir ex",
+      "number": "233/91",
+      "set": "Destinées de Paldea",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:23.056Z"
+    },
+    {
+      "id": "fr-sv08-203-standard",
+      "name": "Latios",
+      "number": "203/191",
+      "set": "Étincelles Déferlantes",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:25.355Z"
+    },
+    {
+      "id": "fr-sv08-239-standard",
+      "name": "Latias ex",
+      "number": "239/191",
+      "set": "Étincelles Déferlantes",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:25.873Z"
+    },
+    {
+      "id": "fr-sv08-197-standard",
+      "name": "Malvalame",
+      "number": "197/191",
+      "set": "Étincelles Déferlantes",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-swsh12.5-GG10-standard",
+      "name": "Mew",
+      "number": "GG10/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:28.343Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG12-standard",
+      "name": "Deoxys",
+      "number": "GG12/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:33.949Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG20-standard",
+      "name": "Latias",
+      "number": "GG20/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:39.477Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG36-standard",
+      "name": "Entei V",
+      "number": "GG36/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:45.255Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG38-standard",
+      "name": "Suicune V",
+      "number": "GG38/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:45.804Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG41-standard",
+      "name": "Raikou V",
+      "number": "GG41/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:47.006Z"
+    },
+    {
+      "id": "fr-swsh12.5-GG44-standard",
+      "name": "Mewtwo VSTAR",
+      "number": "GG44/GG70",
+      "set": "Zénith Suprême",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:49.772Z"
+    },
+    {
+      "id": "fr-swsh11-TG05-standard",
+      "name": "Pikachu",
+      "number": "TG05/TG30",
+      "set": "Origine Perdue",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:27.034Z"
+    },
+    {
+      "id": "fr-smp-SM210-standard",
+      "name": "Sulfura, Électhor et Artikodin-GX",
+      "number": "SM210",
+      "set": "Promos Soleil et Lune",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:50.214Z"
+    },
+    {
+      "id": "fr-swshp-SWSH262-standard",
+      "name": "Dracaufeu VSTAR",
+      "number": "SWSH262",
+      "set": "Promos Épée et Bouclier",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:51.782Z"
+    },
+    {
+      "id": "fr-me06-113-standard",
+      "name": "Sepiatop",
+      "number": "113/103",
+      "set": "Règne Delta",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:30.327Z"
+    },
+    {
+      "id": "fr-me06-117-standard",
+      "name": "Kecleon",
+      "number": "117/103",
+      "set": "Règne Delta",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:31.169Z"
+    },
+    {
+      "id": "fr-mep-037-standard",
+      "name": "Bulbizarre",
+      "number": "MEP 037",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:54.445Z"
+    },
+    {
+      "id": "fr-mep-038-standard",
+      "name": "Salamèche",
+      "number": "MEP 038",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:55.568Z"
+    },
+    {
+      "id": "fr-mep-039-standard",
+      "name": "Carapuce",
+      "number": "MEP 039",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:07:55.920Z"
+    },
+    {
+      "id": "fr-mep-040-standard",
+      "name": "Tortipouss",
+      "number": "MEP 040",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:44.050Z"
+    },
+    {
+      "id": "fr-mep-041-standard",
+      "name": "Ouisticram",
+      "number": "MEP 041",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:42.925Z"
+    },
+    {
+      "id": "fr-mep-042-standard",
+      "name": "Tiplouf",
+      "number": "MEP 042",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:45.251Z"
+    },
+    {
+      "id": "fr-mep-043-standard",
+      "name": "Brindibou",
+      "number": "MEP 043",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-044-standard",
+      "name": "Flamiaou",
+      "number": "MEP 044",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-045-standard",
+      "name": "Otaquin",
+      "number": "MEP 045",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-046-standard",
+      "name": "Germignon",
+      "number": "MEP 046",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:51.603Z"
+    },
+    {
+      "id": "fr-mep-047-standard",
+      "name": "Héricendre",
+      "number": "MEP 047",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:48.450Z"
+    },
+    {
+      "id": "fr-mep-048-standard",
+      "name": "Kaiminus",
+      "number": "MEP 048",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:04:49.428Z"
+    },
+    {
+      "id": "fr-mep-049-standard",
+      "name": "Vipélierre",
+      "number": "MEP 049",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-050-standard",
+      "name": "Gruikui",
+      "number": "MEP 050",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-051-standard",
+      "name": "Moustillon",
+      "number": "MEP 051",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-052-standard",
+      "name": "Ouistempo",
+      "number": "MEP 052",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-053-standard",
+      "name": "Flambino",
+      "number": "MEP 053",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-054-standard",
+      "name": "Larméléon",
+      "number": "MEP 054",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-055-standard",
+      "name": "Arcko",
+      "number": "MEP 055",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-056-standard",
+      "name": "Poussifeu",
+      "number": "MEP 056",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-057-standard",
+      "name": "Gobou",
+      "number": "MEP 057",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-058-standard",
+      "name": "Marisson",
+      "number": "MEP 058",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:02.129Z"
+    },
+    {
+      "id": "fr-mep-059-standard",
+      "name": "Feunnec",
+      "number": "MEP 059",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:02.749Z"
+    },
+    {
+      "id": "fr-mep-060-standard",
+      "name": "Grenousse",
+      "number": "MEP 060",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:03.108Z"
+    },
+    {
+      "id": "fr-mep-061-standard",
+      "name": "Poussacha",
+      "number": "MEP 061",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-062-standard",
+      "name": "Chochodile",
+      "number": "MEP 062",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-mep-063-standard",
+      "name": "Coiffeton",
+      "number": "MEP 063",
+      "set": "Promos Méga-Évolution",
+      "owned": false,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": null
+    },
+    {
+      "id": "fr-sm3.5-56-standard",
+      "name": "Rayquaza Brillant",
+      "number": "56/73",
+      "set": "Légendes Brillantes",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:06.089Z"
+    },
+    {
+      "id": "fr-swshp-SWSH230-standard",
+      "name": "Évoli Radieux",
+      "number": "SWSH230",
+      "set": "Promos Épée et Bouclier",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:05.148Z"
+    },
+    {
+      "id": "fr-swsh10.5-018-standard",
+      "name": "Tortank Radieux",
+      "number": "018/078",
+      "set": "Pokémon GO",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:08.160Z"
+    },
+    {
+      "id": "fr-svp-159-standard",
+      "name": "Magnéton",
+      "number": "SVP 159",
+      "set": "Promos Écarlate et Violet",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:08.851Z"
+    },
+    {
+      "id": "fr-mep-010-standard",
+      "name": "Riolu",
+      "number": "MEP 010",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:09.235Z"
+    },
+    {
+      "id": "fr-swshp-SWSH283-standard",
+      "name": "Électhor de Galar",
+      "number": "SWSH283",
+      "set": "Promos Épée et Bouclier",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:12.788Z"
+    },
+    {
+      "id": "fr-mep-088-standard",
+      "name": "Zarude",
+      "number": "MEP 088",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:17.689Z"
+    },
+    {
+      "id": "fr-mep-022-standard",
+      "name": "Charbambin",
+      "number": "MEP 022",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:17.855Z"
+    },
+    {
+      "id": "fr-mep-070-standard",
+      "name": "Ptyranidur",
+      "number": "MEP 070",
+      "set": "Promos Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:18.362Z"
+    },
+    {
+      "id": "fr-swsh4.5-021-standard",
+      "name": "Kyogre",
+      "number": "021/072",
+      "set": "Destinées Radieuses",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:20.290Z"
+    },
+    {
+      "id": "fr-cel25-15-standard",
+      "name": "Électhor de Rocket",
+      "number": "15/132",
+      "set": "Célébrations",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:37.286Z"
+    },
+    {
+      "id": "fr-2024sv-14-standard",
+      "name": "Rayquaza",
+      "number": "014/015",
+      "set": "Collection McDonald's 2024",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:39.172Z"
+    },
+    {
+      "id": "fr-sm3.5-57-standard",
+      "name": "Arceus Brillant",
+      "number": "57/73",
+      "set": "Légendes Brillantes",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:44.916Z"
+    },
+    {
+      "id": "fr-swsh4-119-standard",
+      "name": "Jirachi",
+      "number": "119/185",
+      "set": "Voltage Éclatant",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:45.615Z"
+    },
+    {
+      "id": "fr-cel25-8-standard",
+      "name": "Léviator obscur",
+      "number": "8/82",
+      "set": "Célébrations",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:47.651Z"
+    },
+    {
+      "id": "fr-sv04.5-174-standard",
+      "name": "Lucario",
+      "number": "174/091",
+      "set": "Destinées de Paldea",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:48.433Z"
+    },
+    {
+      "id": "fr-base3-19-standard",
+      "name": "Dracolosse",
+      "number": "19/62",
+      "set": "Fossile",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:48.719Z"
+    },
+    {
+      "id": "fr-basep-38-standard",
+      "name": "Zarbi J",
+      "number": "38",
+      "set": "Promo Wizards",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:50.433Z"
+    },
+    {
+      "id": "fr-xy12-11-standard",
+      "name": "Dracaufeu",
+      "number": "11/108",
+      "set": "Évolutions",
+      "owned": true,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:08:37.644Z"
+    },
+    {
+      "id": "fr-sv03-227-standard",
+      "name": "Popi",
+      "number": "227/197",
+      "set": "Flammes Obsidiennes",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:57.061Z"
+    },
+    {
+      "id": "fr-me03-122-standard",
+      "name": "Violine",
+      "number": "122/088",
+      "set": "Équilibre Parfait",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:56.638Z"
+    },
+    {
+      "id": "fr-me03-123-standard",
+      "name": "Encouragement d'Écho",
+      "number": "123/088",
+      "set": "Équilibre Parfait",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:57.861Z"
+    },
+    {
+      "id": "fr-me04-090-standard",
+      "name": "Pharamp",
+      "number": "090/086",
+      "set": "Chaos Ascendant",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:05:59.520Z"
+    },
+    {
+      "id": "fr-me05-088-standard",
+      "name": "Oratoria",
+      "number": "088/084",
+      "set": "Nuit Noire",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:01.020Z"
+    },
+    {
+      "id": "fr-me02-106-standard",
+      "name": "Miaouss",
+      "number": "106/094",
+      "set": "Flammes Fantasmagoriques",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:00.390Z"
+    },
+    {
+      "id": "fr-sv10.5b-158-standard",
+      "name": "Zekrom-ex",
+      "number": "158/086",
+      "set": "Foudre Noire",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:02.048Z"
+    },
+    {
+      "id": "fr-me01-179-standard",
+      "name": "Méga-Lucario-ex",
+      "number": "179/132",
+      "set": "Méga-Évolution",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:03.338Z"
+    },
+    {
+      "id": "fr-swsh12-199-standard",
+      "name": "Zarbi VSTAR",
+      "number": "199/195",
+      "set": "Tempête Argentée",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:03.839Z"
+    },
+    {
+      "id": "fr-sv09-167-standard",
+      "name": "Reshiram de N",
+      "number": "167/159",
+      "set": "Aventures Ensemble",
+      "owned": true,
+      "wanted": true,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:08:50.065Z"
+    },
+    {
+      "id": "fr-me04-118-standard",
+      "name": "Méga-Kravarech-ex",
+      "number": "118/086",
+      "set": "Chaos Ascendant",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:04.930Z"
+    },
+    {
+      "id": "fr-me02-126-standard",
+      "name": "Motisma-ex",
+      "number": "126/094",
+      "set": "Flammes Fantasmagoriques",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:05.922Z"
+    },
+    {
+      "id": "fr-me02-109-standard",
+      "name": "Méga-Dracaufeu X-ex",
+      "number": "109/094",
+      "set": "Flammes Fantasmagoriques",
+      "owned": true,
+      "wanted": false,
+      "selling": false,
+      "updatedAt": "2026-12-01T02:06:06.899Z"
+    }
+  ],
+  "otherCards": []
+}
