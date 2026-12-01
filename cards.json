@@ -44,8 +44,16 @@
       {
         "label": "Pokémon — produit",
         "url": "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-evolution-ascended-heroes-elite-trainer-box"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Zekrom_de_N_(Promo_ME_031)"
       }
-    ]
+    ],
+    "wiki": {
+      "page": "Zekrom de N (Promo ME 031)",
+      "file": "Fichier:Carte Promo ME 031.png"
+    }
   },
   {
     "id": "mep-117",
@@ -96,7 +104,15 @@
       {
         "label": "Discussion Reddit",
         "url": "https://www.reddit.com/r/PokemonTCG/comments/1xeufjd/is_there_a_matching_kyogre_to_this_groudon_199182/"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Kyogre_(Promo_ME_117)"
       }
-    ]
+    ],
+    "wiki": {
+      "page": "Kyogre (Promo ME 117)",
+      "file": "Fichier:Carte Promo ME 117.png"
+    }
   }
 ]

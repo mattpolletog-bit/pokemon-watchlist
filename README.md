@@ -1,16 +1,10 @@
 # Pokémon Watchlist
 
-Catalogue personnel, responsive, sans framework. Deux références de la V2 initiale conservées ; prix et scores non revérifiés.
+Catalogue visuel directement dans GitHub, sans hébergement. Le premier lancement de synchronisation est en cours de correction.
 
-## Utilisation
-Cloner le dépôt puis lancer `python -m http.server 8000` à sa racine. Ouvrir http://localhost:8000. GitHub Pages est une autre possibilité si les droits de publication le permettent (non configuré ici).
+| Carte | Scan | Source |
+|---|---|---|
+| **Zekrom de N · MEP 031** | En attente | [Fiche Poképédia](https://www.pokepedia.fr/Zekrom_de_N_(Promo_ME_031)) |
+| **Kyogre · MEP 117** | En attente | [Fiche Poképédia](https://www.pokepedia.fr/Kyogre_(Promo_ME_117)) |
 
-## Ajouter une carte
-Ajouter une entrée dans `cards.json` avec ID TCGdex exact, langue, variante et nom officiel ; le HTML se régénère à l'affichage. Conserver les notes inconnues à null. Les langues et variantes sont distinctes.
-
-## Scans
-Le workflow Actions « Synchroniser les scans » se lance quand cards.json ou le script change, et peut être lancé manuellement. Il récupère les scans TCGdex, contrôle identité et dimensions, enregistre images/{lang}-{id}-{variant}.webp et images/manifest.json. Le contrôle visuel reste manuel. Les alternatives non vérifiées restent des pistes et ne sont pas téléchargées automatiquement. Utiliser verified_fallbacks seulement après confirmation de l'illustration, langue et variante. Un scan manquant est signalé, sans substitution. En local : pip install Pillow, puis python scripts/sync_images.py.
-
-Documentation : https://tcgdex.dev/fr/rest et https://tcgdex.dev/fr/assets.
-
-Le dépôt est public au moment de l'installation ; privilégier un dépôt privé pour une collection personnelle et vérifier les droits de redistribution des scans. Les illustrations appartiennent à leurs ayants droit. Aucun tirage exact ne doit être inventé, aucun score n'est une prévision de hausse.
+[Guide](GUIDE.md) · [Données](cards.json) · [Rapport](images/manifest.json)

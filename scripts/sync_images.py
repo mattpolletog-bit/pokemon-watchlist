@@ -2,6 +2,7 @@
 import io, json, re, sys
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.parse import urlencode
 from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'images'
@@ -29,6 +30,18 @@ for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
                 urls.append((data['image']+'/high.webp','tcgdex'))
                 urls.append((data['image']+'/low.webp','tcgdex'))
         except Exception as e: print(key,'API:',e)
+    if lang == 'fr' and variant == 'standard' and card.get('wiki'):
+        try:
+            wiki = card['wiki']
+            query = {'action':'query','format':'json','formatversion':'2','prop':'images','imlimit':'max','titles':wiki['page']}
+            page = json.loads(get('https://www.pokepedia.fr/api.php?'+urlencode(query)))['query']['pages'][0]
+            filename = wiki['file'].split(':',1)[1]
+            matches = [im['title'] for im in page.get('images',[]) if im['title'].split(':',1)[-1] == filename]
+            if not matches: raise ValueError('Exact standard scan not listed on card page')
+            query = {'action':'query','format':'json','formatversion':'2','prop':'imageinfo','iiprop':'url','titles':matches[0]}
+            info = json.loads(get('https://www.pokepedia.fr/api.php?'+urlencode(query)))['query']['pages'][0]
+            urls.append((info['imageinfo'][0]['url'],'pokepedia_exact_file'))
+        except Exception as e: print(key,'Pokepedia:',e)
     urls += [(u,'manual_verified_source') for u in card.get('verified_fallbacks',[])]
     for url, source in urls:
         try:
@@ -49,4 +62,19 @@ for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
         results[key]={'status':'missing_or_unverified','cached_file_exists':target.exists(),'candidates':card.get('fallbacks',[])}
         print('Manual review required:',key)
 (OUT/'manifest.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+# Native GitHub preview: README renders images without a web host.
+lines = ['# Pokémon Watchlist', '', 'Catalogue personnel · scores provisoires · tirages exacts non publiés.', '', '## Catalogue', '', '| Carte | Illustration | Cotation indicative | Scores (impression / beauté / demande / PSA 10) |', '|---|---|---|---|']
+for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
+    key = '-'.join(card[k] for k in ('lang','id','variant'))
+    item = results[key]
+    source = next((s['url'] for s in card.get('sources',[]) if s['label']=='Poképédia'),None)
+    label = card['name']+' · '+card['number']
+    picture = f'<img src="images/{key}.webp" width="160" alt="{label}"> (à contrôler)' if item['status'].startswith('downloaded') else 'Scan en attente'
+    if source: picture += f' · [Fiche source]({source})'
+    p = card.get('price',{})
+    price = str(p.get('eur'))+' € ('+str(p.get('date'))+', non revérifié)' if p.get('eur') is not None else 'À vérifier'
+    scores = ' / '.join(str(card.get('scores',{}).get(k) if card.get('scores',{}).get(k) is not None else '—') for k in ('print','art','demand','grading'))
+    lines.append(f'| **{label}** | {picture} | {price} | {scores} |')
+lines += ['', '## Fichiers', '', '- [Guide du projet](GUIDE.md)', '- [Données](cards.json)', '- [Rapport des scans](images/manifest.json)', '- [Interface HTML](index.html) (code sur GitHub ; aperçu HTML via serveur local ou Pages).', '', 'Les illustrations appartiennent à leurs ayants droit.']
+(ROOT/'README.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
 sys.exit(1 if failed else 0)
