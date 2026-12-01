@@ -65,7 +65,8 @@
           "number": "MEP 031",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -1614,7 +1615,7 @@
     "rarity": "Illustration Rare",
     "price": {
       "eur": 5.5,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -1658,7 +1659,14 @@
           "number": "197/182",
           "set": "Rivalités Destinées",
           "rarity": "Illustration rare",
-          "value": 5.5
+          "value": 5.5,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 2.45,
+            "cardmarket30": null,
+            "ebay_fr": 5.54,
+            "ebay_range": "~4–6 €"
+          }
         }
       ],
       "quantity": 1,
@@ -3014,7 +3022,7 @@
     "rarity": "Trainer Gallery",
     "price": {
       "eur": 50,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -3062,7 +3070,14 @@
           "number": "TG05/TG30",
           "set": "Origine Perdue",
           "rarity": "Galerie des Dresseurs",
-          "value": 50
+          "value": 50,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": null,
+            "cardmarket30": null,
+            "ebay_fr": 50,
+            "ebay_range": "~20–70 €"
+          }
         }
       ],
       "quantity": 1,
@@ -3580,7 +3595,14 @@
           "number": "MEP 040",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 6.88
+          "value": 6.88,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 6.58,
+            "cardmarket30": 7.17,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -3647,7 +3669,14 @@
           "number": "MEP 041",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 7.33
+          "value": 7.33,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 7.26,
+            "cardmarket30": 7.4,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         },
         {
           "id": "PKM-0257",
@@ -3655,7 +3684,14 @@
           "number": "MEP 041",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30 ans",
-          "value": 7
+          "value": 7,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 5.5,
+            "cardmarket30": 5.74,
+            "ebay_fr": 6.8,
+            "ebay_range": "4,50–9,00 €"
+          }
         }
       ],
       "quantity": 2,
@@ -3722,7 +3758,14 @@
           "number": "MEP 042",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 10.29
+          "value": 10.29,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 9.99,
+            "cardmarket30": 10.58,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -3945,7 +3988,14 @@
           "number": "MEP 046",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 16.34
+          "value": 16.34,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 15.9,
+            "cardmarket30": 16.77,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -4012,7 +4062,14 @@
           "number": "MEP 047",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 16.46
+          "value": 16.46,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 15.32,
+            "cardmarket30": 17.61,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -4079,7 +4136,14 @@
           "number": "MEP 048",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 18.79
+          "value": 18.79,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 17.45,
+            "cardmarket30": 20.12,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -4614,7 +4678,14 @@
           "number": "MEP 058",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 7.33
+          "value": 7.33,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 6.83,
+            "cardmarket30": 7.83,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -4681,7 +4752,14 @@
           "number": "MEP 059",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 7.78
+          "value": 7.78,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 7.54,
+            "cardmarket30": 8.01,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -4748,7 +4826,14 @@
           "number": "MEP 060",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo 30e anniversaire",
-          "value": 8.14
+          "value": 8.14,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 7.85,
+            "cardmarket30": 8.44,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -5019,7 +5104,14 @@
           "number": "SWSH230",
           "set": "Promos Épée et Bouclier",
           "rarity": "Promo / Radieux",
-          "value": 11
+          "value": 11,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 10.74,
+            "cardmarket30": null,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         },
         {
           "id": "PKM-0260",
@@ -5027,7 +5119,14 @@
           "number": "SWSH230",
           "set": "Promos Épée et Bouclier",
           "rarity": "Promo Radieux",
-          "value": 21.5
+          "value": 21.5,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 5,
+            "cardmarket30": null,
+            "ebay_fr": 21.5,
+            "ebay_range": "~20–25 €"
+          }
         }
       ],
       "quantity": 2,
@@ -5107,7 +5206,14 @@
           "number": "018/078",
           "set": "Pokémon GO",
           "rarity": "Radieux rare",
-          "value": 15
+          "value": 15,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 6,
+            "cardmarket30": null,
+            "ebay_fr": 17,
+            "ebay_range": "~10–20 €"
+          }
         }
       ],
       "quantity": 1,
@@ -5170,7 +5276,14 @@
           "number": "SVP 159",
           "set": "Promos Écarlate et Violet",
           "rarity": "Promo",
-          "value": 23.5
+          "value": 23.5,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 10,
+            "cardmarket30": null,
+            "ebay_fr": 23.58,
+            "ebay_range": "~18–31 €"
+          }
         }
       ],
       "quantity": 1,
@@ -5233,7 +5346,14 @@
           "number": "MEP 010",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo",
-          "value": 13.5
+          "value": 13.5,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 9.99,
+            "cardmarket30": 9.92,
+            "ebay_fr": 13.5,
+            "ebay_range": "~10–20 €"
+          }
         }
       ],
       "quantity": 1,
@@ -5361,7 +5481,8 @@
           "number": "MEP 088",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo sous blister",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -5424,7 +5545,8 @@
           "number": "MEP 022",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo sous blister",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -5487,7 +5609,8 @@
           "number": "MEP 070",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0256",
@@ -5495,7 +5618,8 @@
           "number": "MEP 070",
           "set": "Promos Méga-Évolution",
           "rarity": "Promo sous blister",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -5558,7 +5682,8 @@
           "number": "021/072",
           "set": "Destinées Radieuses",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -5621,7 +5746,14 @@
           "number": "15/132",
           "set": "Célébrations",
           "rarity": "Collection Classique",
-          "value": 7
+          "value": 7,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 9.49,
+            "cardmarket30": 4.99,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -5684,7 +5816,8 @@
           "number": "014/015",
           "set": "Promo / mini-set",
           "rarity": "Promo à confirmer",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -5747,7 +5880,14 @@
           "number": "57/73",
           "set": "Légendes Brillantes",
           "rarity": "Ultra Rare / Brillant",
-          "value": 30
+          "value": 30,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 24,
+            "cardmarket30": null,
+            "ebay_fr": 29.99,
+            "ebay_range": "21.50–32.72"
+          }
         }
       ],
       "quantity": 1,
@@ -5810,7 +5950,14 @@
           "number": "119/185",
           "set": "Voltage Éclatant",
           "rarity": "Magnifique",
-          "value": 14
+          "value": 14,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 14.9,
+            "cardmarket30": 12.94,
+            "ebay_fr": 12.99,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -5890,7 +6037,14 @@
           "number": "8/82",
           "set": "Célébrations",
           "rarity": "Collection Classique",
-          "value": 24
+          "value": 24,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": null,
+            "cardmarket30": null,
+            "ebay_fr": 25.25,
+            "ebay_range": "20.56–25.25 (médianes)"
+          }
         }
       ],
       "quantity": 1,
@@ -5953,7 +6107,14 @@
           "number": "174/091",
           "set": "Destinées de Paldea",
           "rarity": "Rare Chromatique",
-          "value": 17
+          "value": 17,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 17,
+            "cardmarket30": 16.43,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -6020,7 +6181,14 @@
           "number": "19/62",
           "set": "Fossile",
           "rarity": "Rare 1re Édition",
-          "value": 120
+          "value": 120,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 199,
+            "cardmarket30": null,
+            "ebay_fr": 77.15,
+            "ebay_range": "39–77 cross-market ; 139.90 valeur directe"
+          }
         }
       ],
       "quantity": 1,
@@ -6083,7 +6251,14 @@
           "number": "WP 38",
           "set": "Promo Wizards",
           "rarity": "Promo",
-          "value": 4.5
+          "value": 4.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 4.64,
+            "cardmarket30": null,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -6150,7 +6325,14 @@
           "number": "11/108",
           "set": "Évolutions",
           "rarity": "Rare holographique",
-          "value": 90
+          "value": 90,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 89,
+            "cardmarket30": 77.16,
+            "ebay_fr": 92,
+            "ebay_range": "34–155"
+          }
         }
       ],
       "quantity": 1,
@@ -6213,7 +6395,8 @@
           "number": "227/197",
           "set": "Flammes Obsidiennes",
           "rarity": "Ultra Rare / Dresseur",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -6276,7 +6459,14 @@
           "number": "122/088",
           "set": "Équilibre Parfait",
           "rarity": "Illustration spéciale rare",
-          "value": 22.5
+          "value": 22.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 22.45,
+            "cardmarket30": 21.18,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -6339,7 +6529,14 @@
           "number": "123/088",
           "set": "Équilibre Parfait",
           "rarity": "Illustration spéciale rare",
-          "value": 43
+          "value": 43,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 45,
+            "cardmarket30": 46.04,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -6402,7 +6599,8 @@
           "number": "090/086",
           "set": "Chaos Ascendant",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0186",
@@ -6410,7 +6608,8 @@
           "number": "090/086",
           "set": "Chaos Ascendant",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -6473,7 +6672,8 @@
           "number": "088/084",
           "set": "Nuit Noire",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0188",
@@ -6481,7 +6681,8 @@
           "number": "088/084",
           "set": "Nuit Noire",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -6544,7 +6745,14 @@
           "number": "106/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Illustration rare",
-          "value": 27
+          "value": 27,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 22.98,
+            "cardmarket30": 22.31,
+            "ebay_fr": 31,
+            "ebay_range": "13–40"
+          }
         }
       ],
       "quantity": 1,
@@ -6655,7 +6863,14 @@
           "number": "179/132",
           "set": "Méga-Évolution",
           "rarity": "Illustration spéciale rare",
-          "value": 165
+          "value": 165,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 151,
+            "cardmarket30": 173.7,
+            "ebay_fr": 173,
+            "ebay_range": "76–232"
+          }
         }
       ],
       "quantity": 1,
@@ -6718,7 +6933,8 @@
           "number": "199/195",
           "set": "Tempête Argentée",
           "rarity": "Rare secrète / VSTAR",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -6781,7 +6997,14 @@
           "number": "167/159",
           "set": "Aventures Ensemble",
           "rarity": "Illustration rare",
-          "value": 23
+          "value": 23,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 19.01,
+            "cardmarket30": 22.45,
+            "ebay_fr": 28,
+            "ebay_range": "16–52"
+          }
         }
       ],
       "quantity": 1,
@@ -6844,7 +7067,14 @@
           "number": "118/086",
           "set": "Chaos Ascendant",
           "rarity": "Illustration spéciale rare",
-          "value": 45
+          "value": 45,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 34,
+            "cardmarket30": null,
+            "ebay_fr": 53,
+            "ebay_range": "40–90"
+          }
         }
       ],
       "quantity": 1,
@@ -6907,7 +7137,14 @@
           "number": "126/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Illustration spéciale rare",
-          "value": 12
+          "value": 12,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 12,
+            "cardmarket30": 12.45,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -6970,7 +7207,14 @@
           "number": "109/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Ultra Rare",
-          "value": 34
+          "value": 34,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 23.89,
+            "cardmarket30": null,
+            "ebay_fr": 44,
+            "ebay_range": "26–80"
+          }
         }
       ],
       "quantity": 1,
@@ -7025,7 +7269,8 @@
           "number": "164/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7080,7 +7325,8 @@
           "number": "073/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0004",
@@ -7088,7 +7334,8 @@
           "number": "073/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -7143,7 +7390,8 @@
           "number": "003/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7198,7 +7446,8 @@
           "number": "016/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7253,7 +7502,8 @@
           "number": "015/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7308,7 +7558,8 @@
           "number": "112/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7363,7 +7614,8 @@
           "number": "012/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7413,7 +7665,8 @@
           "number": "Énergie 2002",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7468,7 +7721,8 @@
           "number": "059/131",
           "set": "Évolutions Prismatiques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7523,7 +7777,8 @@
           "number": "029/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7578,7 +7833,8 @@
           "number": "055/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7633,7 +7889,8 @@
           "number": "031/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7688,7 +7945,8 @@
           "number": "025/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7743,7 +8001,8 @@
           "number": "061/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7798,7 +8057,8 @@
           "number": "060/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7853,7 +8113,8 @@
           "number": "173/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7908,7 +8169,8 @@
           "number": "055/084",
           "set": "Nuit Noire",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -7963,7 +8225,8 @@
           "number": "044/084",
           "set": "Nuit Noire",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8013,7 +8276,8 @@
           "number": "140/196",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8063,7 +8327,8 @@
           "number": "127/196",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8118,7 +8383,8 @@
           "number": "010/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0037",
@@ -8126,7 +8392,8 @@
           "number": "010/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -8176,7 +8443,8 @@
           "number": "079",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8231,7 +8499,8 @@
           "number": "031/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0026",
@@ -8239,7 +8508,8 @@
           "number": "031/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -8294,7 +8564,8 @@
           "number": "041/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8349,7 +8620,8 @@
           "number": "032/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8404,7 +8676,8 @@
           "number": "034/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8459,7 +8732,8 @@
           "number": "033/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8514,7 +8788,8 @@
           "number": "069/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8569,7 +8844,8 @@
           "number": "042/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8624,7 +8900,8 @@
           "number": "039/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8679,7 +8956,8 @@
           "number": "030/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8734,7 +9012,8 @@
           "number": "014/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8784,7 +9063,8 @@
           "number": "095/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0113",
@@ -8792,7 +9072,8 @@
           "number": "095/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -8847,7 +9128,8 @@
           "number": "019/191",
           "set": "Étincelles Déferlantes",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -8902,7 +9184,8 @@
           "number": "005/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0053",
@@ -8910,7 +9193,8 @@
           "number": "005/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -8965,7 +9249,8 @@
           "number": "056/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9020,7 +9305,8 @@
           "number": "028/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9075,7 +9361,8 @@
           "number": "023/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9130,7 +9417,8 @@
           "number": "157/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9180,7 +9468,8 @@
           "number": "17/25",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9235,7 +9524,8 @@
           "number": "059/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9285,7 +9575,8 @@
           "number": "1/25",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9340,7 +9631,8 @@
           "number": "020/217",
           "set": "Héros Transcendants",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9395,7 +9687,8 @@
           "number": "026/197",
           "set": "Flammes Obsidiennes",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9445,7 +9738,8 @@
           "number": "069",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9500,7 +9794,8 @@
           "number": "020/086",
           "set": "Chaos Ascendant",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9550,7 +9845,8 @@
           "number": "025/165",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9600,7 +9896,8 @@
           "number": "019/091",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9655,7 +9952,8 @@
           "number": "004/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9710,7 +10008,8 @@
           "number": "67/156",
           "set": "Ultra-Prisme",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9765,7 +10064,8 @@
           "number": "66/156",
           "set": "Ultra-Prisme",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9820,7 +10120,8 @@
           "number": "003/088",
           "set": "Équilibre Parfait",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9875,7 +10176,8 @@
           "number": "102/191",
           "set": "Étincelles Déferlantes",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9925,7 +10227,8 @@
           "number": "Énergie 2007",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -9975,7 +10278,8 @@
           "number": "Énergie 2007",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10025,7 +10329,8 @@
           "number": "106/109",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10075,7 +10380,8 @@
           "number": "90/102",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10125,7 +10431,8 @@
           "number": "92/100",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10175,7 +10482,8 @@
           "number": "104/119",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10225,7 +10533,8 @@
           "number": "83/100",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10275,7 +10584,8 @@
           "number": "38/108",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10325,7 +10635,8 @@
           "number": "81/116",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10375,7 +10686,8 @@
           "number": "24/123",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10425,7 +10737,8 @@
           "number": "86/111",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10475,7 +10788,8 @@
           "number": "67/95",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10525,7 +10839,8 @@
           "number": "66/95",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10575,7 +10890,8 @@
           "number": "59/123",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10625,7 +10941,8 @@
           "number": "68/111",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10675,7 +10992,8 @@
           "number": "87/111",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         },
         {
           "id": "PKM-0094",
@@ -10683,7 +11001,8 @@
           "number": "87/111",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 2,
@@ -10733,7 +11052,8 @@
           "number": "98/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10783,7 +11103,8 @@
           "number": "99/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10833,7 +11154,8 @@
           "number": "78/119",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10883,7 +11205,8 @@
           "number": "097/196",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10938,7 +11261,8 @@
           "number": "129/195",
           "set": "Tempête Argentée",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -10988,7 +11312,8 @@
           "number": "69/147",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11038,7 +11363,8 @@
           "number": "115/172",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11093,7 +11419,8 @@
           "number": "118/195",
           "set": "Tempête Argentée",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11143,7 +11470,8 @@
           "number": "83/98",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11193,7 +11521,8 @@
           "number": "34/98",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11243,7 +11572,8 @@
           "number": "16/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11293,7 +11623,8 @@
           "number": "75/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11343,7 +11674,8 @@
           "number": "47/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11393,7 +11725,8 @@
           "number": "31/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11443,7 +11776,8 @@
           "number": "91/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11498,7 +11832,8 @@
           "number": "147/264",
           "set": "Poing de Fusion",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11553,7 +11888,8 @@
           "number": "050/264",
           "set": "Poing de Fusion",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11608,7 +11944,8 @@
           "number": "001/264",
           "set": "Poing de Fusion",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11658,7 +11995,8 @@
           "number": "127/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11708,7 +12046,8 @@
           "number": "54/146",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11758,7 +12097,8 @@
           "number": "34/124",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11808,7 +12148,8 @@
           "number": "25/98",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11858,7 +12199,8 @@
           "number": "66/156",
           "set": "Ultra-Prisme",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11908,7 +12250,8 @@
           "number": "58/123",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -11958,7 +12301,8 @@
           "number": "61/102",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12008,7 +12352,8 @@
           "number": "9/98",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12063,7 +12408,8 @@
           "number": "98/156",
           "set": "Ultra-Prisme",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12113,7 +12459,8 @@
           "number": "103/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12163,7 +12510,8 @@
           "number": "86/156",
           "set": "Ultra-Prisme",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12218,7 +12566,8 @@
           "number": "128/167",
           "set": "Mascarade Crépusculaire",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12273,7 +12622,8 @@
           "number": "072/131",
           "set": "Évolutions Prismatiques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12328,7 +12678,8 @@
           "number": "69/156",
           "set": "Ultra-Prisme",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12378,7 +12729,8 @@
           "number": "080/189",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12428,7 +12780,8 @@
           "number": "131/189",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12478,7 +12831,8 @@
           "number": "107/196",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12528,7 +12882,8 @@
           "number": "061/172",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12578,7 +12933,8 @@
           "number": "064/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12633,7 +12989,8 @@
           "number": "093/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12688,7 +13045,8 @@
           "number": "116/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12738,7 +13096,8 @@
           "number": "063/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12788,7 +13147,8 @@
           "number": "101/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12843,7 +13203,8 @@
           "number": "073/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12898,7 +13259,8 @@
           "number": "142/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -12953,7 +13315,8 @@
           "number": "159/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13008,7 +13371,8 @@
           "number": "015/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13063,7 +13427,8 @@
           "number": "154/217",
           "set": "Héros Transcendants",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13118,7 +13483,8 @@
           "number": "155/217",
           "set": "Héros Transcendants",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13173,7 +13539,8 @@
           "number": "026/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13223,7 +13590,8 @@
           "number": "048/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13278,7 +13646,8 @@
           "number": "051/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13333,7 +13702,8 @@
           "number": "070/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13388,7 +13758,8 @@
           "number": "032/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13438,7 +13809,8 @@
           "number": "014/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13488,7 +13860,8 @@
           "number": "069/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13538,7 +13911,8 @@
           "number": "085/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13588,7 +13962,8 @@
           "number": "114/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13638,7 +14013,8 @@
           "number": "068/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13688,7 +14064,8 @@
           "number": "088/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13738,7 +14115,8 @@
           "number": "082/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13788,7 +14166,8 @@
           "number": "056/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13838,7 +14217,8 @@
           "number": "132/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13888,7 +14268,8 @@
           "number": "032/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13943,7 +14324,8 @@
           "number": "080/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -13998,7 +14380,8 @@
           "number": "081/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14048,7 +14431,8 @@
           "number": "117/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14098,7 +14482,8 @@
           "number": "007",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14148,7 +14533,8 @@
           "number": "008",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14198,7 +14584,8 @@
           "number": "126/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14253,7 +14640,8 @@
           "number": "080/167",
           "set": "Mascarade Crépusculaire",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14303,7 +14691,8 @@
           "number": "055/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14358,7 +14747,8 @@
           "number": "082/167",
           "set": "Mascarade Crépusculaire",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14408,7 +14798,8 @@
           "number": "043/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14458,7 +14849,8 @@
           "number": "074/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14508,7 +14900,8 @@
           "number": "038/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14558,7 +14951,8 @@
           "number": "073/132",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14613,7 +15007,8 @@
           "number": "155/182",
           "set": "Rivalités Destinées",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14668,7 +15063,8 @@
           "number": "181/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14723,7 +15119,8 @@
           "number": "111/159",
           "set": "Aventures Ensemble",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14773,7 +15170,8 @@
           "number": "011",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14823,7 +15221,8 @@
           "number": "67/101",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14878,7 +15277,8 @@
           "number": "029/167",
           "set": "Mascarade Crépusculaire",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14928,7 +15328,8 @@
           "number": "120/162",
           "set": "Extension à confirmer",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -14983,7 +15384,14 @@
           "number": "094/088",
           "set": "Équilibre Parfait",
           "rarity": "Illustration rare",
-          "value": 24
+          "value": 24,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 18.99,
+            "cardmarket30": 21.14,
+            "ebay_fr": 27,
+            "ebay_range": "9.90–40"
+          }
         },
         {
           "id": "PKM-0175",
@@ -14991,7 +15399,14 @@
           "number": "094/088",
           "set": "Équilibre Parfait",
           "rarity": "Illustration rare",
-          "value": 24
+          "value": 24,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 18.99,
+            "cardmarket30": 21.14,
+            "ebay_fr": 27,
+            "ebay_range": "9.90–40"
+          }
         }
       ],
       "quantity": 2,
@@ -15046,7 +15461,14 @@
           "number": "158/086",
           "set": "Chaos Ascendant",
           "rarity": "Ultra Rare",
-          "value": 3.2
+          "value": 3.2,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 3,
+            "cardmarket30": 3.42,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15101,7 +15523,8 @@
           "number": "198/167",
           "set": "Mascarade Crépusculaire",
           "rarity": "Illustration spéciale rare",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -15156,7 +15579,14 @@
           "number": "210/182",
           "set": "Faille Paradoxe",
           "rarity": "Illustration rare",
-          "value": 6
+          "value": 6,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 5.68,
+            "cardmarket30": 7.45,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15211,7 +15641,14 @@
           "number": "166/159",
           "set": "Aventures Ensemble",
           "rarity": "Illustration rare",
-          "value": 2.7
+          "value": 2.7,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 2.61,
+            "cardmarket30": 2.82,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15266,7 +15703,8 @@
           "number": "102/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -15321,7 +15759,8 @@
           "number": "244/217",
           "set": "Héros Transcendants",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -15376,7 +15815,14 @@
           "number": "097/084",
           "set": "Nuit Noire",
           "rarity": "Ultra Rare",
-          "value": 4
+          "value": 4,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 3.96,
+            "cardmarket30": null,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15431,7 +15877,14 @@
           "number": "041/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Double rare",
-          "value": 0.4
+          "value": 0.4,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 0.05,
+            "cardmarket30": 0.59,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15486,7 +15939,8 @@
           "number": "018/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Double rare",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -15541,7 +15995,14 @@
           "number": "062/088",
           "set": "Équilibre Parfait",
           "rarity": "Double rare",
-          "value": 3
+          "value": 3,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 2.4,
+            "cardmarket30": 4.32,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15596,7 +16057,8 @@
           "number": "031/159",
           "set": "Aventures Ensemble",
           "rarity": "Double rare",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -15651,7 +16113,8 @@
           "number": "159/191",
           "set": "Étincelles Déferlantes",
           "rarity": "Ultra Rare",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -15701,7 +16164,8 @@
           "number": "143",
           "set": "Promo à confirmer",
           "rarity": "Promo",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -15756,7 +16220,14 @@
           "number": "060/131",
           "set": "Évolutions Prismatiques",
           "rarity": "Double rare",
-          "value": 5.5
+          "value": 5.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 4,
+            "cardmarket30": 8.21,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15811,7 +16282,14 @@
           "number": "023/131",
           "set": "Évolutions Prismatiques",
           "rarity": "Double rare",
-          "value": 3.2
+          "value": 3.2,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 2.79,
+            "cardmarket30": 3.86,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15866,7 +16344,14 @@
           "number": "041/131",
           "set": "Évolutions Prismatiques",
           "rarity": "Double rare",
-          "value": 3.5
+          "value": 3.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 2.2,
+            "cardmarket30": 2.98,
+            "ebay_fr": 5.9,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15921,7 +16406,14 @@
           "number": "105/088",
           "set": "Équilibre Parfait",
           "rarity": "Ultra Rare",
-          "value": 5.4
+          "value": 5.4,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 5.33,
+            "cardmarket30": 5.41,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -15976,7 +16468,8 @@
           "number": "159/086",
           "set": "Chaos Ascendant",
           "rarity": "Ultra Rare",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -16031,7 +16524,14 @@
           "number": "101/088",
           "set": "Équilibre Parfait",
           "rarity": "Ultra Rare",
-          "value": 2.1
+          "value": 2.1,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 1.99,
+            "cardmarket30": 2.16,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16081,7 +16581,8 @@
           "number": "090/086",
           "set": "Chaos Ascendant",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -16136,7 +16637,14 @@
           "number": "096/088",
           "set": "Équilibre Parfait",
           "rarity": "Illustration rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 1.49,
+            "cardmarket30": 1.53,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16191,7 +16699,14 @@
           "number": "101/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Illustration rare",
-          "value": 3
+          "value": 3,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 2.92,
+            "cardmarket30": 3.28,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16246,7 +16761,14 @@
           "number": "196/182",
           "set": "Rivalités Destinées",
           "rarity": "Illustration rare",
-          "value": 2.7
+          "value": 2.7,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 2.67,
+            "cardmarket30": 2.78,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16301,7 +16823,8 @@
           "number": "093/088",
           "set": "Équilibre Parfait",
           "rarity": "Illustration rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -16356,7 +16879,8 @@
           "number": "111/088",
           "set": "Équilibre Parfait",
           "rarity": "Ultra Rare",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -16411,7 +16935,14 @@
           "number": "003/132",
           "set": "Méga-Évolution",
           "rarity": "Double rare",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 0.8,
+            "cardmarket30": null,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16466,7 +16997,14 @@
           "number": "142/131",
           "set": "Évolutions Prismatiques",
           "rarity": "Illustration rare",
-          "value": 0.5
+          "value": 0.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 0.39,
+            "cardmarket30": 0.64,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16521,7 +17059,8 @@
           "number": "121/094",
           "set": "Flammes Fantasmagoriques",
           "rarity": "Ultra Rare / Dresseur",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -16576,7 +17115,14 @@
           "number": "048/084",
           "set": "Nuit Noire",
           "rarity": "Double rare",
-          "value": 0.7
+          "value": 0.7,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 0.4,
+            "cardmarket30": 0.86,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16631,7 +17177,8 @@
           "number": "113/084",
           "set": "Nuit Noire",
           "rarity": "Ultra Rare / Objet",
-          "value": 2
+          "value": 2,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -16686,7 +17233,8 @@
           "number": "030/086",
           "set": "Chaos Ascendant",
           "rarity": "Double rare",
-          "value": 0.8
+          "value": 0.8,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -16741,7 +17289,14 @@
           "number": "073/131",
           "set": "Évolutions Prismatiques",
           "rarity": "Double rare",
-          "value": 1.2
+          "value": 1.2,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 0.95,
+            "cardmarket30": 1.47,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16796,7 +17351,14 @@
           "number": "226/191",
           "set": "Étincelles Déferlantes",
           "rarity": "Ultra Rare",
-          "value": 3
+          "value": 3,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 1.65,
+            "cardmarket30": 1.73,
+            "ebay_fr": 6.3,
+            "ebay_range": "4–9.5 (faible volume)"
+          }
         }
       ],
       "quantity": 1,
@@ -16851,7 +17413,14 @@
           "number": "099/084",
           "set": "Nuit Noire",
           "rarity": "Ultra Rare",
-          "value": 9.5
+          "value": 9.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 6,
+            "cardmarket30": 6.74,
+            "ebay_fr": 13.92,
+            "ebay_range": "10.20–15.06"
+          }
         }
       ],
       "quantity": 1,
@@ -16906,7 +17475,14 @@
           "number": "031/182",
           "set": "Rivalités Destinées",
           "rarity": "Double rare",
-          "value": 0.6
+          "value": 0.6,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 0.5,
+            "cardmarket30": 0.66,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -16961,7 +17537,14 @@
           "number": "044/198",
           "set": "Écarlate et Violet",
           "rarity": "Commune / variante à confirmer",
-          "value": 1.3
+          "value": 1.3,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": null,
+            "cardmarket30": null,
+            "ebay_fr": 1.14,
+            "ebay_range": "~1–2"
+          }
         }
       ],
       "quantity": 1,
@@ -17016,7 +17599,14 @@
           "number": "179/217",
           "set": "Héros Transcendants",
           "rarity": "Double rare",
-          "value": 1.7
+          "value": 1.7,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 0.67,
+            "cardmarket30": 0.66,
+            "ebay_fr": 3,
+            "ebay_range": "2–4"
+          }
         }
       ],
       "quantity": 1,
@@ -17071,7 +17661,8 @@
           "number": "056/084",
           "set": "Nuit Noire",
           "rarity": null,
-          "value": 0.15
+          "value": 0.15,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17126,7 +17717,8 @@
           "number": "16/132",
           "set": "Merveilles Secrètes",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17181,7 +17773,14 @@
           "number": "WP 22",
           "set": "Promo Wizards",
           "rarity": "Promo",
-          "value": 19
+          "value": 19,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 18.9,
+            "cardmarket30": 19.6,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -17236,7 +17835,14 @@
           "number": "WP 23",
           "set": "Promo Wizards",
           "rarity": "Promo",
-          "value": 17
+          "value": 17,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 16.95,
+            "cardmarket30": 16.8,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -17291,7 +17897,14 @@
           "number": "WP 21",
           "set": "Promo Wizards",
           "rarity": "Promo",
-          "value": 13
+          "value": 13,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 11.86,
+            "cardmarket30": 15.25,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -17346,7 +17959,14 @@
           "number": "44/102",
           "set": "Set de Base",
           "rarity": "Commune",
-          "value": 8
+          "value": 8,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 5.73,
+            "cardmarket30": 5.72,
+            "ebay_fr": 12.5,
+            "ebay_range": "5.34–12.50"
+          }
         }
       ],
       "quantity": 1,
@@ -17401,7 +18021,8 @@
           "number": "60/64",
           "set": "Jungle",
           "rarity": "Commune",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17456,7 +18077,8 @@
           "number": "9/127",
           "set": "Platine",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17511,7 +18133,8 @@
           "number": "010/025",
           "set": "Célébrations",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17566,7 +18189,8 @@
           "number": "002/025",
           "set": "Célébrations",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17621,7 +18245,14 @@
           "number": "51/64",
           "set": "Jungle",
           "rarity": "Commune",
-          "value": 3
+          "value": 3,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 2.45,
+            "cardmarket30": 2.74,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -17676,7 +18307,8 @@
           "number": "001/025",
           "set": "Célébrations",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17731,7 +18363,8 @@
           "number": "143/195",
           "set": "Tempête Argentée",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17786,7 +18419,14 @@
           "number": "26/102",
           "set": "Set de Base",
           "rarity": "Peu Commune",
-          "value": 4
+          "value": 4,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 3.6,
+            "cardmarket30": null,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -17841,7 +18481,8 @@
           "number": "078/195",
           "set": "Tempête Argentée",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17896,7 +18537,8 @@
           "number": "4/106",
           "set": "Étincelles",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -17951,7 +18593,8 @@
           "number": "7/73",
           "set": "Légendes Brillantes",
           "rarity": "Rare",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -18006,7 +18649,8 @@
           "number": "90/116",
           "set": "Glaciation Plasma",
           "rarity": "Commune",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -18061,7 +18705,8 @@
           "number": "59/111",
           "set": "Poings Furieux",
           "rarity": "Commune",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -18116,7 +18761,14 @@
           "number": "18/102",
           "set": "Set de Base",
           "rarity": "Rare",
-          "value": 13.5
+          "value": 13.5,
+          "date": "2026-10-15",
+          "market": {
+            "fr_nm_reported": 13.4,
+            "cardmarket30": 13.18,
+            "ebay_fr": null,
+            "ebay_range": null
+          }
         }
       ],
       "quantity": 1,
@@ -18166,7 +18818,8 @@
           "number": "8/12",
           "set": "McDonald's / mini-set",
           "rarity": "Commune",
-          "value": 1.5
+          "value": 1.5,
+          "date": "2026-10-15"
         }
       ],
       "quantity": 1,
@@ -18187,7 +18840,7 @@
     "preference": "À découvrir",
     "price": {
       "eur": 6.6,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -18221,7 +18874,14 @@
           "number": "247/217",
           "set": "Héros Transcendants",
           "rarity": "Illustration rare",
-          "value": 6.6
+          "value": 6.6,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 4,
+            "cardmarket30": null,
+            "ebay_fr": 6.6,
+            "ebay_range": "~4–10 €"
+          }
         }
       ],
       "quantity": 1,
@@ -18242,7 +18902,7 @@
     "preference": "À découvrir",
     "price": {
       "eur": 5.5,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -18276,7 +18936,14 @@
           "number": "136/132",
           "set": "Méga-Évolution",
           "rarity": "Illustration rare",
-          "value": 5.5
+          "value": 5.5,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 2.8,
+            "cardmarket30": null,
+            "ebay_fr": 5.5,
+            "ebay_range": "~3–10 €"
+          }
         }
       ],
       "quantity": 1,
@@ -18297,7 +18964,7 @@
     "preference": "À découvrir",
     "price": {
       "eur": 6,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -18331,7 +18998,14 @@
           "number": "248/217",
           "set": "Héros Transcendants",
           "rarity": "Illustration rare",
-          "value": 6
+          "value": 6,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 3.9,
+            "cardmarket30": null,
+            "ebay_fr": 6,
+            "ebay_range": "~3–9 €"
+          }
         }
       ],
       "quantity": 1,
@@ -18352,7 +19026,7 @@
     "preference": "À découvrir",
     "price": {
       "eur": 4.3,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -18386,7 +19060,14 @@
           "number": "059/195",
           "set": "Tempête Argentée",
           "rarity": "Radieux rare",
-          "value": 4.3
+          "value": 4.3,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": null,
+            "cardmarket30": null,
+            "ebay_fr": 4.26,
+            "ebay_range": "~1,50–7 €"
+          }
         }
       ],
       "quantity": 1,
@@ -18407,7 +19088,7 @@
     "preference": "À découvrir",
     "price": {
       "eur": 15.5,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -18441,7 +19122,14 @@
           "number": "SVP 203",
           "set": "Promos Écarlate et Violet",
           "rarity": "Promo",
-          "value": 15.5
+          "value": 15.5,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 14.9,
+            "cardmarket30": null,
+            "ebay_fr": 15.5,
+            "ebay_range": "~14–18 €"
+          }
         }
       ],
       "quantity": 1,
@@ -18462,7 +19150,7 @@
     "preference": "À découvrir",
     "price": {
       "eur": 9,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -18496,7 +19184,14 @@
           "number": "088/086",
           "set": "Chaos Ascendant",
           "rarity": "Illustration rare",
-          "value": 9
+          "value": 9,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 5.4,
+            "cardmarket30": null,
+            "ebay_fr": 8.66,
+            "ebay_range": "~6–14 €"
+          }
         }
       ],
       "quantity": 1,
@@ -18517,7 +19212,7 @@
     "preference": "À découvrir",
     "price": {
       "eur": 11.5,
-      "date": "2026-10-15",
+      "date": "2026-10-30",
       "type": "Valeur retenue Excel · NM supposé, estimation historique"
     },
     "scores": {
@@ -18546,7 +19241,14 @@
           "number": "132/128",
           "set": "30e Anniversaire",
           "rarity": "Illustration rare",
-          "value": 11.5
+          "value": 11.5,
+          "date": "2026-10-30",
+          "market": {
+            "fr_nm_reported": 6.95,
+            "cardmarket30": null,
+            "ebay_fr": 11.54,
+            "ebay_range": "~6–23 €"
+          }
         }
       ],
       "quantity": 1,
