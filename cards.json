@@ -53,7 +53,8 @@
     "wiki": {
       "page": "Zekrom de N (Promo ME 031)",
       "file": "Fichier:Carte Promo ME 031.png"
-    }
+    },
+    "category": "Promos & distributions"
   },
   {
     "id": "mep-117",
@@ -113,6 +114,2251 @@
     "wiki": {
       "page": "Kyogre (Promo ME 117)",
       "file": "Fichier:Carte Promo ME 117.png"
-    }
+    },
+    "category": "Promos & distributions"
+  },
+  {
+    "id": "xy5-54",
+    "lang": "fr",
+    "name": "Kyogre-EX",
+    "number": "54/160",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Primo-Choc",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "EX de base",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Légendaire de Hoenn ; comparer version de base et Full Art.",
+    "identity_status": "candidate",
+    "set_code": "PRC",
+    "local_id": "54",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy5-54"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRC"
+      }
+    ]
+  },
+  {
+    "id": "xy5-85",
+    "lang": "fr",
+    "name": "Groudon-EX",
+    "number": "85/160",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Primo-Choc",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "EX de base",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Pendant naturel de Kyogre.",
+    "identity_status": "candidate",
+    "set_code": "PRC",
+    "local_id": "85",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy5-85"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRC"
+      }
+    ]
+  },
+  {
+    "id": "xy5-148",
+    "lang": "fr",
+    "name": "Kyogre-EX",
+    "number": "148/160",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Primo-Choc",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Version texturée de l'EX classique.",
+    "identity_status": "candidate",
+    "set_code": "PRC",
+    "local_id": "148",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy5-148"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRC"
+      }
+    ]
+  },
+  {
+    "id": "xy5-150",
+    "lang": "fr",
+    "name": "Groudon-EX",
+    "number": "150/160",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Primo-Choc",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Comparer à Kyogre et à la version Primo.",
+    "identity_status": "candidate",
+    "set_code": "PRC",
+    "local_id": "150",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy5-150"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRC"
+      }
+    ]
+  },
+  {
+    "id": "xy5-149",
+    "lang": "fr",
+    "name": "Primo-Kyogre-EX",
+    "number": "149/160",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Primo-Choc",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Transformation emblématique de Saphir Alpha.",
+    "identity_status": "candidate",
+    "set_code": "PRC",
+    "local_id": "149",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy5-149"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRC"
+      }
+    ]
+  },
+  {
+    "id": "xy5-151",
+    "lang": "fr",
+    "name": "Primo-Groudon-EX",
+    "number": "151/160",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Primo-Choc",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Même axe de collection que Primo-Kyogre.",
+    "identity_status": "candidate",
+    "set_code": "PRC",
+    "local_id": "151",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy5-151"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRC"
+      }
+    ]
+  },
+  {
+    "id": "xy6-75",
+    "lang": "fr",
+    "name": "Rayquaza-EX",
+    "number": "75/108",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Ciel Rugissant",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "EX de base",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Alternative à la Full Art pour un budget modéré.",
+    "identity_status": "candidate",
+    "set_code": "ROS",
+    "local_id": "75",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy6-75"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/ROS"
+      }
+    ]
+  },
+  {
+    "id": "xy6-61",
+    "lang": "fr",
+    "name": "M-Rayquaza-EX",
+    "number": "61/108",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Ciel Rugissant",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Méga EX",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Méga-évolution emblématique.",
+    "identity_status": "candidate",
+    "set_code": "ROS",
+    "local_id": "61",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy6-61"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/ROS"
+      }
+    ]
+  },
+  {
+    "id": "xy6-104",
+    "lang": "fr",
+    "name": "Rayquaza-EX",
+    "number": "104/108",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Ciel Rugissant",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Comparer les exemplaires NM de cette génération.",
+    "identity_status": "candidate",
+    "set_code": "ROS",
+    "local_id": "104",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy6-104"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/ROS"
+      }
+    ]
+  },
+  {
+    "id": "xy6-105",
+    "lang": "fr",
+    "name": "M-Rayquaza-EX",
+    "number": "105/108",
+    "variant": "standard",
+    "year": 2015,
+    "set": "Ciel Rugissant",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Méga-évolution et texture Full Art.",
+    "identity_status": "candidate",
+    "set_code": "ROS",
+    "local_id": "105",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/xy6-105"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/ROS"
+      }
+    ]
+  },
+  {
+    "id": "bw8-134",
+    "lang": "fr",
+    "name": "Artikodin-EX",
+    "number": "134/135",
+    "variant": "standard",
+    "year": 2013,
+    "set": "Tempête Plasma",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Oiseau légendaire ; rechercher les exemplaires bien conservés.",
+    "identity_status": "candidate",
+    "set_code": "PLS",
+    "local_id": "134",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/bw8-134"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PLS"
+      }
+    ]
+  },
+  {
+    "id": "bw8-135",
+    "lang": "fr",
+    "name": "Lugia-EX",
+    "number": "135/135",
+    "variant": "standard",
+    "year": 2013,
+    "set": "Tempête Plasma",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Full Art",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Lugia du bloc Noir et Blanc.",
+    "identity_status": "candidate",
+    "set_code": "PLS",
+    "local_id": "135",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/bw8-135"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PLS"
+      }
+    ]
+  },
+  {
+    "id": "g1-RC28",
+    "lang": "fr",
+    "name": "Pikachu",
+    "number": "RC28/RC32",
+    "variant": "standard",
+    "year": 2016,
+    "set": "Générations",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Radiant Collection",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Illustration de groupe ; sous-collection anniversaire.",
+    "identity_status": "candidate",
+    "set_code": "GEN",
+    "local_id": "RC28",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC28"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/GEN"
+      }
+    ]
+  },
+  {
+    "id": "g1-RC29",
+    "lang": "fr",
+    "name": "Nymphali-EX",
+    "number": "RC29/RC32",
+    "variant": "standard",
+    "year": 2016,
+    "set": "Générations",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Radiant Collection",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Style distinctif de la Radiant Collection.",
+    "identity_status": "candidate",
+    "set_code": "GEN",
+    "local_id": "RC29",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC29"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/GEN"
+      }
+    ]
+  },
+  {
+    "id": "g1-RC32",
+    "lang": "fr",
+    "name": "Gardevoir-EX",
+    "number": "RC32/RC32",
+    "variant": "standard",
+    "year": 2016,
+    "set": "Générations",
+    "category": "Anciennes EX",
+    "artist": null,
+    "rarity": "Radiant Collection",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "EX illustrée de la sous-collection anniversaire.",
+    "identity_status": "candidate",
+    "set_code": "GEN",
+    "local_id": "RC32",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC32"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/GEN"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG67",
+    "lang": "fr",
+    "name": "Palkia Originel VSTAR",
+    "number": "GG67/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Quadruplet de légendaires dorés.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG67",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG67"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG68",
+    "lang": "fr",
+    "name": "Dialga Originel VSTAR",
+    "number": "GG68/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Quadruplet de légendaires dorés.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG68",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG68"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG69",
+    "lang": "fr",
+    "name": "Giratina VSTAR",
+    "number": "GG69/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Référence de comparaison haut de gamme.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG69",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG69"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG70",
+    "lang": "fr",
+    "name": "Arceus VSTAR",
+    "number": "GG70/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Complète le quadruplet doré.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG70",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG70"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh11-212",
+    "lang": "fr",
+    "name": "Giratina VSTAR",
+    "number": "212/196",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Origine Perdue",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Alternative dorée à la V alternative, à comparer en prix.",
+    "identity_status": "candidate",
+    "set_code": "LOR",
+    "local_id": "212",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh11-212"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/LOR"
+      }
+    ]
+  },
+  {
+    "id": "sv01-254",
+    "lang": "fr",
+    "name": "Koraidon ex",
+    "number": "254/198",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Écarlate et Violet",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Légendaire de couverture ; évaluer le différentiel avec les autres raretés.",
+    "identity_status": "candidate",
+    "set_code": "SVI",
+    "local_id": "254",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv01-254"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/SVI"
+      }
+    ]
+  },
+  {
+    "id": "sv01-253",
+    "lang": "fr",
+    "name": "Miraidon ex",
+    "number": "253/198",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Écarlate et Violet",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Comparer à Koraidon et à la version illustration spéciale.",
+    "identity_status": "candidate",
+    "set_code": "SVI",
+    "local_id": "253",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv01-253"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/SVI"
+      }
+    ]
+  },
+  {
+    "id": "sv03.5-205",
+    "lang": "fr",
+    "name": "Mew ex",
+    "number": "205/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Mew iconique ; version booster à distinguer de la promo métal.",
+    "identity_status": "candidate",
+    "set_code": "MEW",
+    "local_id": "205",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-205"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/MEW"
+      }
+    ]
+  },
+  {
+    "id": "sv04.5-245",
+    "lang": "fr",
+    "name": "Koraidon ex",
+    "number": "245/91",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Destinées de Paldea",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Gold chromatique ; comparer avec les autres raretés.",
+    "identity_status": "candidate",
+    "set_code": "PAF",
+    "local_id": "245",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04.5-245"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAF"
+      }
+    ]
+  },
+  {
+    "id": "sv04.5-243",
+    "lang": "fr",
+    "name": "Miraidon ex",
+    "number": "243/91",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Destinées de Paldea",
+    "category": "Gold et raretés",
+    "artist": null,
+    "rarity": "Gold",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Gold chromatique ; mesurer l'écart de demande.",
+    "identity_status": "candidate",
+    "set_code": "PAF",
+    "local_id": "243",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04.5-243"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAF"
+      }
+    ]
+  },
+  {
+    "id": "sv04-199",
+    "lang": "fr",
+    "name": "Groudon",
+    "number": "199/182",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Faille Paradoxe",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 10,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Compagnon visuel à étudier avec la promo Kyogre.",
+    "identity_status": "candidate",
+    "set_code": "PAR",
+    "local_id": "199",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04-199"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAR"
+      }
+    ]
+  },
+  {
+    "id": "sv04-197",
+    "lang": "fr",
+    "name": "Motisma",
+    "number": "197/182",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Faille Paradoxe",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Déjà discutée : illustration de personnalité, piste accessible.",
+    "identity_status": "candidate",
+    "set_code": "PAR",
+    "local_id": "197",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04-197"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAR"
+      }
+    ]
+  },
+  {
+    "id": "sv04-208",
+    "lang": "fr",
+    "name": "Steelix",
+    "number": "208/182",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Faille Paradoxe",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Piste de Pokémon iconique à budget potentiellement inférieur.",
+    "identity_status": "candidate",
+    "set_code": "PAR",
+    "local_id": "208",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04-208"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAR"
+      }
+    ]
+  },
+  {
+    "id": "sv03.5-168",
+    "lang": "fr",
+    "name": "Salamèche",
+    "number": "168/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Trio évolutif de Kanto.",
+    "identity_status": "candidate",
+    "set_code": "MEW",
+    "local_id": "168",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-168"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/MEW"
+      }
+    ]
+  },
+  {
+    "id": "sv03.5-169",
+    "lang": "fr",
+    "name": "Reptincel",
+    "number": "169/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Trio évolutif de Kanto.",
+    "identity_status": "candidate",
+    "set_code": "MEW",
+    "local_id": "169",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-169"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/MEW"
+      }
+    ]
+  },
+  {
+    "id": "sv03.5-170",
+    "lang": "fr",
+    "name": "Carapuce",
+    "number": "170/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Starter iconique.",
+    "identity_status": "candidate",
+    "set_code": "MEW",
+    "local_id": "170",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-170"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/MEW"
+      }
+    ]
+  },
+  {
+    "id": "sv03.5-173",
+    "lang": "fr",
+    "name": "Pikachu",
+    "number": "173/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Personnage iconique et demande à mesurer.",
+    "identity_status": "candidate",
+    "set_code": "MEW",
+    "local_id": "173",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-173"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/MEW"
+      }
+    ]
+  },
+  {
+    "id": "sv03.5-175",
+    "lang": "fr",
+    "name": "Psykokwak",
+    "number": "175/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Déjà évoquée ; illustration humoristique.",
+    "identity_status": "candidate",
+    "set_code": "MEW",
+    "local_id": "175",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-175"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/MEW"
+      }
+    ]
+  },
+  {
+    "id": "sv03.5-181",
+    "lang": "fr",
+    "name": "Draco",
+    "number": "181/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Lignée de Dracolosse ; piste à comparer.",
+    "identity_status": "candidate",
+    "set_code": "MEW",
+    "local_id": "181",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-181"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/MEW"
+      }
+    ]
+  },
+  {
+    "id": "sv03-220",
+    "lang": "fr",
+    "name": "Embrylex",
+    "number": "220/197",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Flammes Obsidiennes",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Déjà discutée ; illustration distinctive.",
+    "identity_status": "candidate",
+    "set_code": "OBF",
+    "local_id": "220",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03-220"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/OBF"
+      }
+    ]
+  },
+  {
+    "id": "sv04.5-110",
+    "lang": "fr",
+    "name": "Reptincel",
+    "number": "110/91",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Destinées de Paldea",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Chromatique",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Déjà discutée ; petite shiny à comparer aux autres starters.",
+    "identity_status": "candidate",
+    "set_code": "PAF",
+    "local_id": "110",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04.5-110"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAF"
+      }
+    ]
+  },
+  {
+    "id": "sv04.5-232",
+    "lang": "fr",
+    "name": "Mew ex",
+    "number": "232/91",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Destinées de Paldea",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 10,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Bubble Mew ; référence de comparaison, pas forcément une opportunité bon marché.",
+    "identity_status": "candidate",
+    "set_code": "PAF",
+    "local_id": "232",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04.5-232"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAF"
+      }
+    ]
+  },
+  {
+    "id": "sv04.5-233",
+    "lang": "fr",
+    "name": "Gardevoir ex",
+    "number": "233/91",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Destinées de Paldea",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Déjà évoquée ; forte identité narrative.",
+    "identity_status": "candidate",
+    "set_code": "PAF",
+    "local_id": "233",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04.5-233"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PAF"
+      }
+    ]
+  },
+  {
+    "id": "sv08-203",
+    "lang": "fr",
+    "name": "Latios",
+    "number": "203/191",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Étincelles Déferlantes",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Duo à rapprocher de Latias ex.",
+    "identity_status": "candidate",
+    "set_code": "SSP",
+    "local_id": "203",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv08-203"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/SSP"
+      }
+    ]
+  },
+  {
+    "id": "sv08-239",
+    "lang": "fr",
+    "name": "Latias ex",
+    "number": "239/191",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Étincelles Déferlantes",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Duo de Hoenn.",
+    "identity_status": "candidate",
+    "set_code": "SSP",
+    "local_id": "239",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv08-239"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/SSP"
+      }
+    ]
+  },
+  {
+    "id": "sv08-197",
+    "lang": "fr",
+    "name": "Malvalame",
+    "number": "197/191",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Étincelles Déferlantes",
+    "category": "Illustrations modernes",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Référence déjà évoquée dans les estimations.",
+    "identity_status": "candidate",
+    "set_code": "SSP",
+    "local_id": "197",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv08-197"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/SSP"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG10",
+    "lang": "fr",
+    "name": "Mew",
+    "number": "GG10/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Galarian Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Illustration iconique à comparer au Bubble Mew.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG10",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG10"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG12",
+    "lang": "fr",
+    "name": "Deoxys",
+    "number": "GG12/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Galarian Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 8,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Fabuleux de Hoenn ; version simple.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG12",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG12"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG20",
+    "lang": "fr",
+    "name": "Latias",
+    "number": "GG20/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Galarian Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Axe de collection autour du duo de Hoenn.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG20",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG20"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG36",
+    "lang": "fr",
+    "name": "Entei V",
+    "number": "GG36/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Galarian Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Trio légendaire de Johto.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG36",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG36"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG38",
+    "lang": "fr",
+    "name": "Suicune V",
+    "number": "GG38/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Galarian Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Trio légendaire de Johto.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG38",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG38"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG41",
+    "lang": "fr",
+    "name": "Raikou V",
+    "number": "GG41/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Galarian Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Trio légendaire de Johto.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG41",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG41"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh12.5-GG44",
+    "lang": "fr",
+    "name": "Mewtwo VSTAR",
+    "number": "GG44/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Galarian Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 10,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Illustration du combat avec Dracaufeu.",
+    "identity_status": "candidate",
+    "set_code": "CRZ",
+    "local_id": "GG44",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-GG44"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/CRZ"
+      }
+    ]
+  },
+  {
+    "id": "swsh11-TG05",
+    "lang": "fr",
+    "name": "Pikachu",
+    "number": "TG05/TG30",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Origine Perdue",
+    "category": "Galeries & alternatives",
+    "artist": null,
+    "rarity": "Trainer Gallery",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Référence déjà négociée ; comparer raw et gradée.",
+    "identity_status": "candidate",
+    "set_code": "LOR",
+    "local_id": "TG05",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh11-TG05"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/LOR"
+      }
+    ]
+  },
+  {
+    "id": "smp-SM210",
+    "lang": "fr",
+    "name": "Sulfura, Électhor et Artikodin-GX",
+    "number": "SM210",
+    "variant": "standard",
+    "year": 2019,
+    "set": "Promos Soleil et Lune",
+    "category": "Promos & distributions",
+    "artist": null,
+    "rarity": "Promo ETB",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 10,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Trio légendaire en vitrail ; benchmark historique des promos ETB.",
+    "identity_status": "candidate",
+    "set_code": "PRSM",
+    "local_id": "SM210",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/smp-SM210"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRSM"
+      }
+    ]
+  },
+  {
+    "id": "swshp-SWSH262",
+    "lang": "fr",
+    "name": "Dracaufeu VSTAR",
+    "number": "SWSH262",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Promos & distributions",
+    "artist": null,
+    "rarity": "Promo UPC",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Cotation à rechercher"
+    },
+    "scores": {
+      "print": null,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "À rechercher par langue et variante"
+    },
+    "history": "Combat avec Mewtwo, miroir de la GG44.",
+    "identity_status": "candidate",
+    "set_code": "PRSWSH",
+    "local_id": "SWSH262",
+    "sources": [
+      {
+        "label": "TCGdex — identité et scan",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH262"
+      },
+      {
+        "label": "PokéCardex — extension",
+        "url": "https://www.pokecardex.com/series/PRSWSH"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 """Synchronise exact card identities; never guess a variant."""
-import io, json, re, sys
+import io, json, re, sys, unicodedata
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
@@ -14,18 +14,25 @@ def get(url):
     if len(raw)>12_000_000: raise ValueError('File too large')
     return raw
 results = {}
+old = json.loads((OUT/'manifest.json').read_text(encoding='utf-8')) if (OUT/'manifest.json').exists() else {}
+def normalize(s):
+    n = ''.join(ch for ch in unicodedata.normalize('NFKD',s).casefold() if ch.isalnum())
+    return n.replace('mega','m').replace('originel','originel')
 failed = False
 for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
     cid, lang, variant = (card[k] for k in ('id','lang','variant'))
     key = f'{lang}-{cid}-{variant}'
     if not re.fullmatch(r'[a-zA-Z0-9_-]+',key): raise ValueError(key)
     target = OUT / f'{key}.webp'
+    if target.exists() and old.get(key,{}).get('status','').startswith('downloaded'):
+        results[key]=old[key]
+        continue
     urls = []
     if variant == 'standard':
         try:
             data = json.loads(get(f'https://api.tcgdex.net/v2/{lang}/cards/{cid}'))
-            if data.get('id') != cid or data.get('name') != card['name']:
-                raise ValueError('Identity mismatch')
+            if data.get('id') != cid or normalize(data.get('name','')) != normalize(card['name']):
+                raise ValueError('Identity mismatch: '+str(data.get('id'))+' '+str(data.get('name')))
             if data.get('image'):
                 urls.append((data['image']+'/high.webp','tcgdex'))
                 urls.append((data['image']+'/low.webp','tcgdex'))
