@@ -417,5 +417,456 @@
     "status": "downloaded_manual_source",
     "visual_check": "not_inspected",
     "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-037-standard": {
+    "file": "images/fr-mep-037-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/d/d5/Carte_Promo_ME_037.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-038-standard": {
+    "file": "images/fr-mep-038-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/4/42/Carte_Promo_ME_038.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-039-standard": {
+    "file": "images/fr-mep-039-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/4/4b/Carte_Promo_ME_039.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-040-standard": {
+    "file": "images/fr-mep-040-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/6/69/Carte_Promo_ME_040.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-041-standard": {
+    "file": "images/fr-mep-041-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/a7/Carte_Promo_ME_041.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-042-standard": {
+    "file": "images/fr-mep-042-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/7/71/Carte_Promo_ME_042.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-043-standard": {
+    "file": "images/fr-mep-043-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/f7/Carte_Promo_ME_043.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-044-standard": {
+    "file": "images/fr-mep-044-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/a5/Carte_Promo_ME_044.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-045-standard": {
+    "file": "images/fr-mep-045-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/d/df/Carte_Promo_ME_045.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-046-standard": {
+    "file": "images/fr-mep-046-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/0/0c/Carte_Promo_ME_046.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-047-standard": {
+    "file": "images/fr-mep-047-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/f7/Carte_Promo_ME_047.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-048-standard": {
+    "file": "images/fr-mep-048-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/8/81/Carte_Promo_ME_048.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-049-standard": {
+    "file": "images/fr-mep-049-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/fb/Carte_Promo_ME_049.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-050-standard": {
+    "file": "images/fr-mep-050-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/6/60/Carte_Promo_ME_050.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-051-standard": {
+    "file": "images/fr-mep-051-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/5f/Carte_Promo_ME_051.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-052-standard": {
+    "file": "images/fr-mep-052-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/3/3c/Carte_Promo_ME_052.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-053-standard": {
+    "file": "images/fr-mep-053-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/0/0e/Carte_Promo_ME_053.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-054-standard": {
+    "file": "images/fr-mep-054-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/4/45/Carte_Promo_ME_054.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-055-standard": {
+    "file": "images/fr-mep-055-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/8/8f/Carte_Promo_ME_055.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-056-standard": {
+    "file": "images/fr-mep-056-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/7/7e/Carte_Promo_ME_056.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-057-standard": {
+    "file": "images/fr-mep-057-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/fb/Carte_Promo_ME_057.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-058-standard": {
+    "file": "images/fr-mep-058-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/9/91/Carte_Promo_ME_058.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-059-standard": {
+    "file": "images/fr-mep-059-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/9/96/Carte_Promo_ME_059.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-060-standard": {
+    "file": "images/fr-mep-060-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/e/e9/Carte_Promo_ME_060.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-061-standard": {
+    "file": "images/fr-mep-061-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/c/ce/Carte_Promo_ME_061.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-062-standard": {
+    "file": "images/fr-mep-062-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/23/Carte_Promo_ME_062.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-063-standard": {
+    "file": "images/fr-mep-063-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/b/b1/Carte_Promo_ME_063.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-sm3.5-56-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swshp-SWSH230-standard": {
+    "file": "images/fr-swshp-SWSH230-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/swsh/swshp/SWSH230/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "not_inspected",
+    "identity_check": "api_id_and_name"
+  },
+  "fr-swsh10.5-018-standard": {
+    "file": "images/fr-swsh10.5-018-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh10.5/018/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "not_inspected",
+    "identity_check": "api_id_and_name"
+  },
+  "fr-svp-159-standard": {
+    "file": "images/fr-svp-159-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/sv/svp/159/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "not_inspected",
+    "identity_check": "api_id_and_name"
+  },
+  "fr-mep-010-standard": {
+    "file": "images/fr-mep-010-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/54/Carte_Promo_ME_010.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-swshp-SWSH283-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-mep-088-standard": {
+    "file": "images/fr-mep-088-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/24/Carte_Promo_ME_088.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-022-standard": {
+    "file": "images/fr-mep-022-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/a1/Carte_Promo_ME_022.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-mep-070-standard": {
+    "file": "images/fr-mep-070-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/4/4d/Carte_Promo_ME_070.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-swsh4.5-021-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-cel25-15-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-2024sv-14-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sm3.5-57-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-swsh4-119-standard": {
+    "file": "images/fr-swsh4-119-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/22/Carte_%C3%89p%C3%A9e_et_Bouclier_Voltage_%C3%89clatant_119.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-cel25-8-standard": {
+    "status": "missing_or_unverified",
+    "cached_file_exists": false,
+    "candidates": []
+  },
+  "fr-sv04.5-174-standard": {
+    "file": "images/fr-sv04.5-174-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/b/b4/Carte_%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_174.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-base3-19-standard": {
+    "file": "images/fr-base3-19-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/fc/Carte_Fossile_19.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-basep-38-standard": {
+    "file": "images/fr-basep-38-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/55/Carte_Promo_Wizards_38.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-xy12-11-standard": {
+    "file": "images/fr-xy12-11-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/2a/Carte_XY_%C3%89volutions_11.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-sv03-227-standard": {
+    "file": "images/fr-sv03-227-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/d/d7/Carte_%C3%89carlate_et_Violet_Flammes_Obsidiennes_227.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me03-122-standard": {
+    "file": "images/fr-me03-122-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/ff/Carte_M%C3%A9ga-%C3%89volution_%C3%89quilibre_Parfait_122.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me03-123-standard": {
+    "file": "images/fr-me03-123-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/e/e6/Carte_M%C3%A9ga-%C3%89volution_%C3%89quilibre_Parfait_123.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me04-090-standard": {
+    "file": "images/fr-me04-090-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/d/dc/Carte_M%C3%A9ga-%C3%89volution_Chaos_Ascendant_090.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me05-088-standard": {
+    "file": "images/fr-me05-088-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/5e/Carte_M%C3%A9ga-%C3%89volution_Nuit_Noire_088.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me02-106-standard": {
+    "file": "images/fr-me02-106-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/8/84/Carte_M%C3%A9ga-%C3%89volution_Flammes_Fantasmagoriques_106.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-sv10.5b-158-standard": {
+    "file": "images/fr-sv10.5b-158-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/a/a7/Carte_%C3%89carlate_et_Violet_Foudre_Noire_158.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me01-179-standard": {
+    "file": "images/fr-me01-179-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/e/ee/Carte_M%C3%A9ga-%C3%89volution_179.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-swsh12-199-standard": {
+    "file": "images/fr-swsh12-199-standard.webp",
+    "source": "tcgdex",
+    "url": "https://assets.tcgdex.net/fr/swsh/swsh12/199/high.webp",
+    "status": "downloaded_identity_matched",
+    "visual_check": "not_inspected",
+    "identity_check": "api_id_and_name"
+  },
+  "fr-sv09-167-standard": {
+    "file": "images/fr-sv09-167-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/9/9a/Carte_%C3%89carlate_et_Violet_Aventures_Ensemble_167.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me04-118-standard": {
+    "file": "images/fr-me04-118-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/2/2d/Carte_M%C3%A9ga-%C3%89volution_Chaos_Ascendant_118.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me02-126-standard": {
+    "file": "images/fr-me02-126-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/b/bc/Carte_M%C3%A9ga-%C3%89volution_Flammes_Fantasmagoriques_126.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
+  },
+  "fr-me02-109-standard": {
+    "file": "images/fr-me02-109-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/5/5e/Carte_M%C3%A9ga-%C3%89volution_Flammes_Fantasmagoriques_109.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "not_inspected",
+    "identity_check": "exact_card_page_and_filename"
   }
 }
