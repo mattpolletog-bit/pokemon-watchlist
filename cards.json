@@ -3207,6 +3207,19 @@
       "liquidity": 4,
       "potential": 4,
       "risk": "moyen"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 7,
+      "date": "2026-10-30",
+      "origin": "UPC Dracaufeu",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
     }
   },
   {
@@ -18766,6 +18779,19 @@
       "liquidity": 4,
       "potential": 4,
       "risk": "moyen"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 22,
+      "date": "2026-11-01",
+      "origin": "Ancien bloc SWSH",
+      "low": 6.1,
+      "high": 6.1,
+      "targetLow": 6,
+      "targetHigh": 6,
+      "interest": 5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
     }
   },
   {
@@ -19166,6 +19192,19 @@
       "liquidity": 4,
       "potential": 4,
       "risk": "moyen"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 6,
+      "date": "2026-10-30",
+      "origin": "UPC Dracaufeu",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
     }
   },
   {
@@ -19223,6 +19262,19 @@
       "liquidity": 4,
       "potential": 4,
       "risk": "moyen"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 7,
+      "date": "2026-10-30",
+      "origin": "UPC Dracaufeu",
+      "low": 33,
+      "high": 37,
+      "targetLow": 25,
+      "targetHigh": 28,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
     }
   },
   {
@@ -19452,6 +19504,19 @@
       "liquidity": 4,
       "potential": 4,
       "risk": "moyen"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 6,
+      "date": "2026-10-30",
+      "origin": "UPC 151",
+      "low": 100,
+      "high": 115,
+      "targetLow": 80,
+      "targetHigh": 90,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
     }
   },
   {
@@ -21570,6 +21635,19 @@
       "liquidity": 3,
       "potential": 3,
       "risk": "moyen"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 5,
+      "date": "2026-10-30",
+      "origin": "UPC 151",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
     }
   },
   {
@@ -23002,6 +23080,3105 @@
       "liquidity": 3,
       "potential": 3,
       "risk": "élevé"
+    }
+  },
+  {
+    "id": "svp-164",
+    "lang": "fr",
+    "name": "Lokhlass-ex",
+    "number": "SVP 164",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 6,
+      "date": "2026-10-30",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 2 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "164",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Lokhlass-ex_(Promo_EV_164)"
+      }
+    ],
+    "wiki": {
+      "page": "Lokhlass-ex (Promo EV 164)",
+      "file": "Fichier:Carte Promo EV 164.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 2,
+      "date": "2026-10-30",
+      "origin": "UPC Terapagos ex",
+      "low": 6,
+      "high": 6,
+      "targetLow": 3,
+      "targetHigh": 4,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-163",
+    "lang": "fr",
+    "name": "Pyrobut-ex",
+    "number": "SVP 163",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 2 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "163",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Pyrobut-ex_(Promo_EV_163)"
+      }
+    ],
+    "wiki": {
+      "page": "Pyrobut-ex (Promo EV 163)",
+      "file": "Fichier:Carte Promo EV 163.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 2,
+      "date": "2026-10-30",
+      "origin": "UPC Terapagos ex",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "svp-165",
+    "lang": "fr",
+    "name": "Terapagos-ex",
+    "number": "SVP 165",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 3,
+      "date": "2026-10-30",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 3 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "165",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Terapagos-ex_(Promo_EV_165)"
+      }
+    ],
+    "wiki": {
+      "page": "Terapagos-ex (Promo EV 165)",
+      "file": "Fichier:Carte Promo EV 165.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 3,
+      "date": "2026-10-30",
+      "origin": "UPC Terapagos ex",
+      "low": 3,
+      "high": 3,
+      "targetLow": 2,
+      "targetHigh": 2,
+      "interest": 3,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
+    }
+  },
+  {
+    "id": "pdf-amphinobi-upc",
+    "lang": "fr",
+    "name": "Amphinobi-ex",
+    "number": "À confirmer",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Extension à confirmer",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 3 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "upc",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 3,
+      "date": "2026-10-30",
+      "origin": "UPC Amphinobi",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "sv06-106",
+    "lang": "fr",
+    "name": "Amphinobi-ex",
+    "number": "106/167",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Mascarade Crépusculaire",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Réimpression UPC",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 4,
+      "date": "2026-10-30",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 4 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "106",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 4,
+      "date": "2026-10-30",
+      "origin": "Réimpression UPC Amphinobi",
+      "low": 4,
+      "high": 4,
+      "targetLow": 3,
+      "targetHigh": 3,
+      "interest": 3,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
+    }
+  },
+  {
+    "id": "pdf-mega-dracaufeu-upc",
+    "lang": "fr",
+    "name": "Méga-Dracaufeu X-ex",
+    "number": "À confirmer",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Extension à confirmer",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 4 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "upc",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 4,
+      "date": "2026-10-30",
+      "origin": "UPC Méga-Dracaufeu X",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-024",
+    "lang": "fr",
+    "name": "Plumeline-ex",
+    "number": "MEP 024",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 25,
+      "date": "2026-10-30",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 5 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "024",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Plumeline-ex_(Promo_ME_024)"
+      }
+    ],
+    "wiki": {
+      "page": "Plumeline-ex (Promo ME 024)",
+      "file": "Fichier:Carte Promo ME 024.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 5,
+      "date": "2026-10-30",
+      "origin": "UPC Méga-Dracaufeu X",
+      "low": 25,
+      "high": 25,
+      "targetLow": 15,
+      "targetHigh": 18,
+      "interest": 3,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
+    }
+  },
+  {
+    "id": "swshp-SWSH145",
+    "lang": "fr",
+    "name": "Pikachu V",
+    "number": "SWSH145",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 90,
+      "date": "2026-10-30",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 8 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "SWSH145",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Pikachu_V_(Promo_SWSH_145)"
+      }
+    ],
+    "wiki": {
+      "page": "Pikachu V (Promo SWSH 145)",
+      "file": "Fichier:Carte Promo SWSH 145.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 8,
+      "date": "2026-10-30",
+      "origin": "UPC Célébrations",
+      "low": 90,
+      "high": 105,
+      "targetLow": 75,
+      "targetHigh": 80,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
+    }
+  },
+  {
+    "id": "swshp-SWSH146",
+    "lang": "fr",
+    "name": "Poké Ball",
+    "number": "SWSH146",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 8 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "SWSH146",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Pok%C3%A9_Ball_(Promo_SWSH_146)"
+      }
+    ],
+    "wiki": {
+      "page": "Poké Ball (Promo SWSH 146)",
+      "file": "Fichier:Carte Promo SWSH 146.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 8,
+      "date": "2026-10-30",
+      "origin": "UPC Célébrations",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-107",
+    "lang": "fr",
+    "name": "Pikachu-ex",
+    "number": "MEP 107",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 9 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "107",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Pikachu-ex_(Promo_ME_107)"
+      }
+    ],
+    "wiki": {
+      "page": "Pikachu-ex (Promo ME 107)",
+      "file": "Fichier:Carte Promo ME 107.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 9,
+      "date": "2026-10-30",
+      "origin": "UPC 30 ans Journée",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "pdf-mentali-30",
+    "lang": "fr",
+    "name": "Mentali-ex",
+    "number": "À confirmer",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Extension à confirmer",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 9 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "30",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 9,
+      "date": "2026-10-30",
+      "origin": "UPC 30 ans Journée",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-109",
+    "lang": "fr",
+    "name": "Pikachu-ex",
+    "number": "MEP 109",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 10 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "109",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Pikachu-ex_(Promo_ME_109)"
+      }
+    ],
+    "wiki": {
+      "page": "Pikachu-ex (Promo ME 109)",
+      "file": "Fichier:Carte Promo ME 109.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 10,
+      "date": "2026-10-30",
+      "origin": "UPC 30 ans Soirée",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "pdf-noctali-30",
+    "lang": "fr",
+    "name": "Noctali-ex",
+    "number": "À confirmer",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Extension à confirmer",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 10 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "30",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 10,
+      "date": "2026-10-30",
+      "origin": "UPC 30 ans Soirée",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "svp-131",
+    "lang": "fr",
+    "name": "Hyporoi-ex",
+    "number": "SVP 131",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 50,
+      "date": "2026-10-30",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 11 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "131",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Hyporoi-ex_(Promo_EV_131)"
+      }
+    ],
+    "wiki": {
+      "page": "Hyporoi-ex (Promo EV 131)",
+      "file": "Fichier:Carte Promo EV 131.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 11,
+      "date": "2026-10-30",
+      "origin": "Collection Illustration spéciale Fable Nébuleuse",
+      "low": 50,
+      "high": 60,
+      "targetLow": 35,
+      "targetHigh": 40,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
+    }
+  },
+  {
+    "id": "pdf-amphinobi-fable",
+    "lang": "fr",
+    "name": "Amphinobi-ex",
+    "number": "À confirmer",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Extension à confirmer",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 11 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "fable",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 11,
+      "date": "2026-10-30",
+      "origin": "Collection Illustration spéciale Fable Nébuleuse",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "svp-161",
+    "lang": "fr",
+    "name": "Dracaufeu-ex",
+    "number": "SVP 161",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 12,
+      "date": "2026-10-30",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 12 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "161",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Dracaufeu-ex_(Promo_EV_161)"
+      }
+    ],
+    "wiki": {
+      "page": "Dracaufeu-ex (Promo EV 161)",
+      "file": "Fichier:Carte Promo EV 161.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 12,
+      "date": "2026-10-30",
+      "origin": "Collection Super-Premium Dracaufeu-ex",
+      "low": 12,
+      "high": 12,
+      "targetLow": 8,
+      "targetHigh": 10,
+      "interest": 4.5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": ""
+    }
+  },
+  {
+    "id": "pdf-evoli-premium",
+    "lang": "fr",
+    "name": "Évoli-ex",
+    "number": "À confirmer",
+    "variant": "standard",
+    "year": null,
+    "set": "Extension à confirmer",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 12 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "premium",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 12,
+      "date": "2026-10-30",
+      "origin": "Collection premium",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-004",
+    "lang": "fr",
+    "name": "Pikachu",
+    "number": "004/015",
+    "variant": "holo",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo holo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 13 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "004",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 13,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-005",
+    "lang": "fr",
+    "name": "Mimiqui",
+    "number": "005/015",
+    "variant": "holo",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo holo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 13 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "005",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 13,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-008",
+    "lang": "fr",
+    "name": "Tyranocif",
+    "number": "008/015",
+    "variant": "holo",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo holo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 13 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "008",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 13,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4.5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-012",
+    "lang": "fr",
+    "name": "Jirachi",
+    "number": "012/015",
+    "variant": "holo",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo holo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 13 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "012",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 13,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4.5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-006",
+    "lang": "fr",
+    "name": "Lucario",
+    "number": "006/015",
+    "variant": "holo",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo holo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 13 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "006",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 13,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-002",
+    "lang": "fr",
+    "name": "Lugulabre",
+    "number": "002/015",
+    "variant": "holo",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo holo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 14 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "002",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 14,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 3.5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-003",
+    "lang": "fr",
+    "name": "Superdofin",
+    "number": "003/015",
+    "variant": "holo",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo holo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 14 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "003",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 14,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 3,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-013",
+    "lang": "fr",
+    "name": "Évoli",
+    "number": "013/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 14 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "013",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 14,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-014",
+    "lang": "fr",
+    "name": "Ronflex",
+    "number": "014/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 14 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "014",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 14,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-009",
+    "lang": "fr",
+    "name": "Absol",
+    "number": "009/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 14 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "009",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 14,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 3.5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-001",
+    "lang": "fr",
+    "name": "Archéduc",
+    "number": "001/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 15 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "001",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 15,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-007",
+    "lang": "fr",
+    "name": "Brutalibré",
+    "number": "007/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 15 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "007",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 15,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-010",
+    "lang": "fr",
+    "name": "Zoroark",
+    "number": "010/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 15 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "010",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 15,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 3,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-011",
+    "lang": "fr",
+    "name": "Métalosse",
+    "number": "011/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 15 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "011",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 15,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 3,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "m26-015",
+    "lang": "fr",
+    "name": "Moumouton",
+    "number": "015/015",
+    "variant": "standard",
+    "year": 2026,
+    "set": "McDonald's 2026",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 15 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "015",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 15,
+      "date": "2026-10-30",
+      "origin": "McDonald's 2026",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-105",
+    "lang": "fr",
+    "name": "Mew",
+    "number": "MEP 105",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 16 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "105",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Mew_(Promo_ME_105)"
+      }
+    ],
+    "wiki": {
+      "page": "Mew (Promo ME 105)",
+      "file": "Fichier:Carte Promo ME 105.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 16,
+      "date": "2026-10-30",
+      "origin": "Figure Collection 30 ans",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-104",
+    "lang": "fr",
+    "name": "Mewtwo",
+    "number": "MEP 104",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 16 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "104",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Mewtwo_(Promo_ME_104)"
+      }
+    ],
+    "wiki": {
+      "page": "Mewtwo (Promo ME 104)",
+      "file": "Fichier:Carte Promo ME 104.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 16,
+      "date": "2026-10-30",
+      "origin": "Figure Collection 30 ans",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 5,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-101",
+    "lang": "fr",
+    "name": "Nidorina",
+    "number": "MEP 101",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 16 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "101",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Nidorina_(Promo_ME_101)"
+      }
+    ],
+    "wiki": {
+      "page": "Nidorina (Promo ME 101)",
+      "file": "Fichier:Carte Promo ME 101.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 16,
+      "date": "2026-10-30",
+      "origin": "ETB 30 ans",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-106",
+    "lang": "fr",
+    "name": "Métamorph",
+    "number": "MEP 106",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 16 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "106",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/M%C3%A9tamorph_(Promo_ME_106)"
+      }
+    ],
+    "wiki": {
+      "page": "Métamorph (Promo ME 106)",
+      "file": "Fichier:Carte Promo ME 106.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 16,
+      "date": "2026-10-30",
+      "origin": "Premium Collection 30 ans",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": null,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-099",
+    "lang": "fr",
+    "name": "Amphinobi-ex",
+    "number": "MEP 099",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 17 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "099",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Amphinobi-ex_(Promo_ME_099)"
+      }
+    ],
+    "wiki": {
+      "page": "Amphinobi-ex (Promo ME 099)",
+      "file": "Fichier:Carte Promo ME 099.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 17,
+      "date": "2026-10-30",
+      "origin": "Promo 30 ans",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "pdf-mimiqui-097",
+    "lang": "fr",
+    "name": "Mimiqui",
+    "number": "097/217",
+    "variant": "stamp-à-confirmer",
+    "year": 2026,
+    "set": "Extension à confirmer",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 17 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "097",
+    "sources": [],
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 17,
+      "date": "2026-10-30",
+      "origin": "Team Rocket / distribution",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "mep-103",
+    "lang": "fr",
+    "name": "Zeraora",
+    "number": "MEP 103",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Watchlist promos",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": null,
+      "date": null,
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 17 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "103",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Zeraora_(Promo_ME_103)"
+      }
+    ],
+    "wiki": {
+      "page": "Zeraora (Promo ME 103)",
+      "file": "Fichier:Carte Promo ME 103.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 17,
+      "date": "2026-10-30",
+      "origin": "Promo 30 ans",
+      "low": null,
+      "high": null,
+      "targetLow": null,
+      "targetHigh": null,
+      "interest": 4,
+      "scope": "Repère historique du PDF ; périmètre à confirmer",
+      "note": "Pas de prix lisible ou lancement volatil dans le document"
+    }
+  },
+  {
+    "id": "svp-004",
+    "lang": "fr",
+    "name": "Mimiqui-ex",
+    "number": "SVP 004",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 0.7,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 18 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "004",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Mimiqui-ex_(Promo_EV_004)"
+      }
+    ],
+    "wiki": {
+      "page": "Mimiqui-ex (Promo EV 004)",
+      "file": "Fichier:Carte Promo EV 004.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 18,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 0.7,
+      "high": 0.9,
+      "targetLow": 1,
+      "targetHigh": 1,
+      "interest": 4,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-043",
+    "lang": "fr",
+    "name": "Évoli",
+    "number": "SVP 043",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 2,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 18 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "043",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/%C3%89voli_(Promo_EV_043)"
+      }
+    ],
+    "wiki": {
+      "page": "Évoli (Promo EV 043)",
+      "file": "Fichier:Carte Promo EV 043.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 18,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 2,
+      "high": 2.2,
+      "targetLow": 2.5,
+      "targetHigh": 2.5,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-054",
+    "lang": "fr",
+    "name": "Amphinobi-ex",
+    "number": "SVP 054",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 2.7,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 18 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "054",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Amphinobi-ex_(Promo_EV_054)"
+      }
+    ],
+    "wiki": {
+      "page": "Amphinobi-ex (Promo EV 054)",
+      "file": "Fichier:Carte Promo EV 054.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 18,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 2.7,
+      "high": 4.5,
+      "targetLow": 4,
+      "targetHigh": 4,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-122",
+    "lang": "fr",
+    "name": "Ronflex",
+    "number": "SVP 122",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 3,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 18 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "122",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Ronflex_(Promo_EV_122)"
+      }
+    ],
+    "wiki": {
+      "page": "Ronflex (Promo EV 122)",
+      "file": "Fichier:Carte Promo EV 122.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 18,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 3,
+      "high": 5,
+      "targetLow": 4,
+      "targetHigh": 4,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-139",
+    "lang": "fr",
+    "name": "Latias",
+    "number": "SVP 139",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 1,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 19 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "139",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Latias_(Promo_EV_139)"
+      }
+    ],
+    "wiki": {
+      "page": "Latias (Promo EV 139)",
+      "file": "Fichier:Carte Promo EV 139.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 19,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 1,
+      "high": 3,
+      "targetLow": 2,
+      "targetHigh": 2,
+      "interest": 4,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-178",
+    "lang": "fr",
+    "name": "Kyogre-ex",
+    "number": "SVP 178",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 1,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 19 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "178",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Kyogre-ex_(Promo_EV_178)"
+      }
+    ],
+    "wiki": {
+      "page": "Kyogre-ex (Promo EV 178)",
+      "file": "Fichier:Carte Promo EV 178.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 19,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 1,
+      "high": 1,
+      "targetLow": 1.5,
+      "targetHigh": 1.5,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-204",
+    "lang": "fr",
+    "name": "Carchacrok-ex de Cynthia",
+    "number": "SVP 204",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 3.2,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 19 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "204",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Carchacrok-ex_de_Cynthia_(Promo_EV_204)"
+      }
+    ],
+    "wiki": {
+      "page": "Carchacrok-ex de Cynthia (Promo EV 204)",
+      "file": "Fichier:Carte Promo EV 204.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 19,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 3.2,
+      "high": 3.6,
+      "targetLow": 4,
+      "targetHigh": 4,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-205",
+    "lang": "fr",
+    "name": "Mewtwo-ex de la Team Rocket",
+    "number": "SVP 205",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 1.3,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 19 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "205",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Mewtwo-ex_de_la_Team_Rocket_(Promo_EV_205)"
+      }
+    ],
+    "wiki": {
+      "page": "Mewtwo-ex de la Team Rocket (Promo EV 205)",
+      "file": "Fichier:Carte Promo EV 205.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 19,
+      "date": "2026-11-01",
+      "origin": "Under the radar",
+      "low": 1.3,
+      "high": 1.6,
+      "targetLow": 2,
+      "targetHigh": 2,
+      "interest": 5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-167",
+    "lang": "fr",
+    "name": "Pyroli",
+    "number": "SVP 167",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 0.6,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 20 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "167",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Pyroli_(Promo_EV_167)"
+      }
+    ],
+    "wiki": {
+      "page": "Pyroli (Promo EV 167)",
+      "file": "Fichier:Carte Promo EV 167.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 20,
+      "date": "2026-11-01",
+      "origin": "Set Évolitions",
+      "low": 0.6,
+      "high": 0.9,
+      "targetLow": 1,
+      "targetHigh": 1,
+      "interest": 4,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-168",
+    "lang": "fr",
+    "name": "Aquali",
+    "number": "SVP 168",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 0.5,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 20 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "168",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Aquali_(Promo_EV_168)"
+      }
+    ],
+    "wiki": {
+      "page": "Aquali (Promo EV 168)",
+      "file": "Fichier:Carte Promo EV 168.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 20,
+      "date": "2026-11-01",
+      "origin": "Set Évolitions",
+      "low": 0.5,
+      "high": 0.9,
+      "targetLow": 1,
+      "targetHigh": 1,
+      "interest": 4,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-169",
+    "lang": "fr",
+    "name": "Voltali",
+    "number": "SVP 169",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 0.5,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 20 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "169",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Voltali_(Promo_EV_169)"
+      }
+    ],
+    "wiki": {
+      "page": "Voltali (Promo EV 169)",
+      "file": "Fichier:Carte Promo EV 169.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 20,
+      "date": "2026-11-01",
+      "origin": "Set Évolitions",
+      "low": 0.5,
+      "high": 1.1,
+      "targetLow": 1,
+      "targetHigh": 1,
+      "interest": 4,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-170",
+    "lang": "fr",
+    "name": "Phyllali",
+    "number": "SVP 170",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 1.2,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 20 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "170",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Phyllali_(Promo_EV_170)"
+      }
+    ],
+    "wiki": {
+      "page": "Phyllali (Promo EV 170)",
+      "file": "Fichier:Carte Promo EV 170.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 20,
+      "date": "2026-11-01",
+      "origin": "Set Évolitions",
+      "low": 1.2,
+      "high": 1.4,
+      "targetLow": 1.5,
+      "targetHigh": 1.5,
+      "interest": 4,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-171",
+    "lang": "fr",
+    "name": "Givrali",
+    "number": "SVP 171",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 1,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 21 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "171",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Givrali_(Promo_EV_171)"
+      }
+    ],
+    "wiki": {
+      "page": "Givrali (Promo EV 171)",
+      "file": "Fichier:Carte Promo EV 171.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 21,
+      "date": "2026-11-01",
+      "origin": "Set Évolitions",
+      "low": 1,
+      "high": 1.3,
+      "targetLow": 1.5,
+      "targetHigh": 1.5,
+      "interest": 4,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "svp-172",
+    "lang": "fr",
+    "name": "Nymphali",
+    "number": "SVP 172",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Écarlate et Violet",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 2,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 21 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "172",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Nymphali_(Promo_EV_172)"
+      }
+    ],
+    "wiki": {
+      "page": "Nymphali (Promo EV 172)",
+      "file": "Fichier:Carte Promo EV 172.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 21,
+      "date": "2026-11-01",
+      "origin": "Set Évolitions",
+      "low": 2,
+      "high": 3.7,
+      "targetLow": 2.5,
+      "targetHigh": 2.5,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "swshp-SWSH109",
+    "lang": "fr",
+    "name": "Tyranocif V",
+    "number": "SWSH109",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Promos Épée et Bouclier",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 1.3,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 21 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "SWSH109",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Tyranocif_V_(Promo_SWSH_109)"
+      }
+    ],
+    "wiki": {
+      "page": "Tyranocif V (Promo SWSH 109)",
+      "file": "Fichier:Carte Promo SWSH 109.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 21,
+      "date": "2026-11-01",
+      "origin": "Ancien bloc SWSH",
+      "low": 1.3,
+      "high": 1.3,
+      "targetLow": 1.5,
+      "targetHigh": 1.5,
+      "interest": 5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "swshp-SWSH212",
+    "lang": "fr",
+    "name": "Évoli",
+    "number": "SWSH212",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 2,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 21 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "SWSH212",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/%C3%89voli_(Promo_SWSH_212)"
+      }
+    ],
+    "wiki": {
+      "page": "Évoli (Promo SWSH 212)",
+      "file": "Fichier:Carte Promo SWSH 212.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 21,
+      "date": "2026-11-01",
+      "origin": "Ancien bloc SWSH",
+      "low": 2,
+      "high": 3,
+      "targetLow": 3,
+      "targetHigh": 3,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "swshp-SWSH234",
+    "lang": "fr",
+    "name": "Pikachu",
+    "number": "SWSH234",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 4.8,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 22 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "SWSH234",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Pikachu_(Promo_SWSH_234)"
+      }
+    ],
+    "wiki": {
+      "page": "Pikachu (Promo SWSH 234)",
+      "file": "Fichier:Carte Promo SWSH 234.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 22,
+      "date": "2026-11-01",
+      "origin": "Ancien bloc SWSH",
+      "low": 4.8,
+      "high": 5,
+      "targetLow": 5,
+      "targetHigh": 5,
+      "interest": 5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "swshp-SWSH236",
+    "lang": "fr",
+    "name": "Dracolosse VSTAR",
+    "number": "SWSH236",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 5,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 22 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "SWSH236",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Dracolosse_VSTAR_(Promo_SWSH_236)"
+      }
+    ],
+    "wiki": {
+      "page": "Dracolosse VSTAR (Promo SWSH 236)",
+      "file": "Fichier:Carte Promo SWSH 236.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 22,
+      "date": "2026-11-01",
+      "origin": "Ancien bloc SWSH",
+      "low": 5,
+      "high": 5,
+      "targetLow": 5,
+      "targetHigh": 5,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
+    }
+  },
+  {
+    "id": "swshp-SWSH266",
+    "lang": "fr",
+    "name": "Deoxys V",
+    "number": "SWSH266",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Under the radar",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 2,
+      "date": "2026-11-01",
+      "type": "Repère bas historique PDF, pas une offre FR NM vérifiée"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Source PDF, page 22 ; identité et variante à contrôler.",
+    "identity_status": "candidate",
+    "local_id": "SWSH266",
+    "sources": [
+      {
+        "label": "Poképédia — fiche candidate",
+        "url": "https://www.pokepedia.fr/Deoxys_V_(Promo_SWSH_266)"
+      }
+    ],
+    "wiki": {
+      "page": "Deoxys V (Promo SWSH 266)",
+      "file": "Fichier:Carte Promo SWSH 266.png"
+    },
+    "market_pdf": {
+      "source": "Promo Watchlist V4 Under the Radar",
+      "page": 22,
+      "date": "2026-11-01",
+      "origin": "Ancien bloc SWSH",
+      "low": 2,
+      "high": 3,
+      "targetLow": 3,
+      "targetHigh": 3,
+      "interest": 4.5,
+      "scope": "Repère historique Europe / FR selon PDF, état non audité",
+      "note": ""
     }
   }
 ]
