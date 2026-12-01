@@ -1,0 +1,102 @@
+[
+  {
+    "id": "mep-031",
+    "lang": "fr",
+    "name": "Zekrom de N",
+    "number": "MEP 031",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Héros Transcendants",
+    "artist": "Bun Toujo",
+    "rarity": "Promo ETB",
+    "price": {
+      "eur": 8.9,
+      "date": "2026-11-24",
+      "type": "Offre FR NM, relevé V1 non revérifié"
+    },
+    "scores": {
+      "print": 8,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "EN",
+      "grade9": 10742,
+      "grade10": 2057,
+      "total": null,
+      "status": "Relevé V1 non revérifié"
+    },
+    "history": "Un exemplaire standard par ETB. Variante Pokémon Center distincte. Tirage exact non publié. Notes provisoires.",
+    "fallbacks": [
+      "https://cdn.pokedexia.com/cards/me/promos-mega-evolution/cards/MEP-031-v2-low.webp",
+      "https://pokecardex-scans.b-cdn.net/sets/MEP/FR/031.jpg?class=hd"
+    ],
+    "sources": [
+      {
+        "label": "Pokedexia",
+        "url": "https://pokedexia.com/fr/cartes-pokemon/extensions/promos-mega-evolution/zekrom-de-n-mep-031"
+      },
+      {
+        "label": "PSA",
+        "url": "https://www.psacard.com/cert/151722354/psa"
+      },
+      {
+        "label": "Pokémon — produit",
+        "url": "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-evolution-ascended-heroes-elite-trainer-box"
+      }
+    ]
+  },
+  {
+    "id": "mep-117",
+    "lang": "fr",
+    "name": "Kyogre",
+    "number": "MEP 117",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Règne Delta",
+    "artist": "Nurikabe",
+    "rarity": "Promo ETB",
+    "price": {
+      "eur": 14,
+      "date": "2026-11-27",
+      "type": "Offre FR NM, relevé V1 non revérifié"
+    },
+    "scores": {
+      "print": 8,
+      "art": 9,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": null,
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Illustration rapprochée du Groudon 199/182, du même artiste. Distribution standard dans les ETB, variante tamponnée distincte. Tirage exact non publié. Notes provisoires.",
+    "fallbacks": [
+      "https://pokecardex-scans.b-cdn.net/sets/MEP/FR/117.jpg?class=hd",
+      "https://cdn.pokedexia.com/cards/me/MEP/cards/mep-117-mwbmuvnt-low.webp?v=1794372165605"
+    ],
+    "sources": [
+      {
+        "label": "Pokedexia",
+        "url": "https://pokedexia.com/fr/cartes-pokemon/extensions/promos-mega-evolution/kyogre-mep-117"
+      },
+      {
+        "label": "PokéCardex",
+        "url": "https://www.pokecardex.com/carte/26785"
+      },
+      {
+        "label": "Pokémon — produit",
+        "url": "https://www.pokemon.com/us/news/pokemon-tcg-mega-evolution-delta-reign-product-showcase"
+      },
+      {
+        "label": "Discussion Reddit",
+        "url": "https://www.reddit.com/r/PokemonTCG/comments/1xeufjd/is_there_a_matching_kyogre_to_this_groudon_199182/"
+      }
+    ]
+  }
+]

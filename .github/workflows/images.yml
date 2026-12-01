@@ -1,0 +1,35 @@
+name: Synchroniser les scans
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - cards.json
+      - scripts/sync_images.py
+      - .github/workflows/images.yml
+permissions:
+  contents: write
+concurrency:
+  group: pokemon-scan-sync
+  cancel-in-progress: false
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow
+      - id: sync
+        continue-on-error: true
+        run: python scripts/sync_images.py
+      - name: Enregistrer les scans et le rapport
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add images/
+          git diff --cached --quiet || git commit -m 'Synchroniser les scans Pokémon'
+          git push
+      - if: steps.sync.outcome == 'failure'
+        run: exit 1
