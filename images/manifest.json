@@ -1,18 +1,16 @@
 {
   "fr-mep-031-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": [
-      "https://cdn.pokedexia.com/cards/me/promos-mega-evolution/cards/MEP-031-v2-low.webp",
-      "https://pokecardex-scans.b-cdn.net/sets/MEP/FR/031.jpg?class=hd"
-    ]
+    "file": "images/fr-mep-031-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/c/cf/Carte_Promo_ME_031.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "pending"
   },
   "fr-mep-117-standard": {
-    "status": "missing_or_unverified",
-    "cached_file_exists": false,
-    "candidates": [
-      "https://pokecardex-scans.b-cdn.net/sets/MEP/FR/117.jpg?class=hd",
-      "https://cdn.pokedexia.com/cards/me/MEP/cards/mep-117-mwbmuvnt-low.webp?v=1794372165605"
-    ]
+    "file": "images/fr-mep-117-standard.webp",
+    "source": "pokepedia_exact_file",
+    "url": "https://www.pokepedia.fr/images/f/fc/Carte_Promo_ME_117.png",
+    "status": "downloaded_manual_source",
+    "visual_check": "pending"
   }
 }
