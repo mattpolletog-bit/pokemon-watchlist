@@ -70,6 +70,23 @@
       ],
       "quantity": 1,
       "state": "Near Mint (hypothèse)"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 15,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 2.49,
+      "avg30": 7.24,
+      "avg7": 7.21,
+      "trend": 7.11,
+      "instant": 5,
+      "good": 7,
+      "max": 8,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
     }
   },
   {
@@ -941,9 +958,9 @@
     "artist": null,
     "rarity": "Gold",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 127.37,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -980,7 +997,25 @@
     "wiki": {
       "page": "Palkia Originel-VSTAR (Zénith Suprême GG67)",
       "file": "Fichier:Carte Zénith Suprême GG67.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 127.37,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 69,
+      "avg30": 127.37,
+      "avg7": 132.5,
+      "trend": 134.57,
+      "instant": 85,
+      "good": 100,
+      "max": 115,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG67"
   },
   {
     "id": "swsh12.5-GG68",
@@ -994,9 +1029,9 @@
     "artist": null,
     "rarity": "Gold",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 132.48,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1033,7 +1068,25 @@
     "wiki": {
       "page": "Dialga Originel-VSTAR (Zénith Suprême GG68)",
       "file": "Fichier:Carte Zénith Suprême GG68.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 132.48,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 35,
+      "avg30": 132.48,
+      "avg7": 107.71,
+      "trend": 111.76,
+      "instant": 75,
+      "good": 90,
+      "max": 100,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG68"
   },
   {
     "id": "swsh12.5-GG69",
@@ -1047,9 +1100,9 @@
     "artist": null,
     "rarity": "Gold",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 287.77,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1086,7 +1139,25 @@
     "wiki": {
       "page": "Giratina-VSTAR (Zénith Suprême GG69)",
       "file": "Fichier:Carte Zénith Suprême GG69.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 287.77,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 160,
+      "avg30": 287.77,
+      "avg7": 369.77,
+      "trend": 315.5,
+      "instant": 200,
+      "good": 235,
+      "max": 260,
+      "liquidity": 4,
+      "potential": 3,
+      "risk": "élevé"
+    },
+    "api_id": "swsh12.5gg-GG69"
   },
   {
     "id": "swsh12.5-GG70",
@@ -1100,9 +1171,9 @@
     "artist": null,
     "rarity": "Gold",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 191.83,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1139,7 +1210,25 @@
     "wiki": {
       "page": "Arceus-VSTAR (Zénith Suprême GG70)",
       "file": "Fichier:Carte Zénith Suprême GG70.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 191.83,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 99.9,
+      "avg30": 191.83,
+      "avg7": 214.38,
+      "trend": 183.04,
+      "instant": 125,
+      "good": 150,
+      "max": 165,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG70"
   },
   {
     "id": "swsh11-212",
@@ -1641,9 +1730,9 @@
     "artist": null,
     "rarity": "Illustration Rare",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 83.14,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1680,6 +1769,23 @@
     "wiki": {
       "page": "Salamèche (Écarlate et Violet 151 168)",
       "file": "Fichier:Carte Écarlate et Violet 151 168.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 83.14,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 43.94,
+      "avg30": 83.14,
+      "avg7": 82.94,
+      "trend": 80.71,
+      "instant": 55,
+      "good": 65,
+      "max": 70,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
     }
   },
   {
@@ -1694,9 +1800,9 @@
     "artist": null,
     "rarity": "Illustration Rare",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 58,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1733,6 +1839,23 @@
     "wiki": {
       "page": "Reptincel (Écarlate et Violet 151 169)",
       "file": "Fichier:Carte Écarlate et Violet 151 169.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 58,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 25.99,
+      "avg30": 58,
+      "avg7": 57.58,
+      "trend": 56.45,
+      "instant": 35,
+      "good": 45,
+      "max": 50,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
     }
   },
   {
@@ -1747,9 +1870,9 @@
     "artist": null,
     "rarity": "Illustration Rare",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 75.77,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1786,6 +1909,23 @@
     "wiki": {
       "page": "Carapuce (Écarlate et Violet 151 170)",
       "file": "Fichier:Carte Écarlate et Violet 151 170.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 75.77,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 34.98,
+      "avg30": 75.77,
+      "avg7": 69.05,
+      "trend": 70.28,
+      "instant": 45,
+      "good": 55,
+      "max": 60,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
     }
   },
   {
@@ -1800,9 +1940,9 @@
     "artist": null,
     "rarity": "Illustration Rare",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 72.33,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1839,6 +1979,23 @@
     "wiki": {
       "page": "Pikachu (Écarlate et Violet 151 173)",
       "file": "Fichier:Carte Écarlate et Violet 151 173.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 72.33,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 34.99,
+      "avg30": 72.33,
+      "avg7": 65.8,
+      "trend": 67.59,
+      "instant": 45,
+      "good": 55,
+      "max": 60,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
     }
   },
   {
@@ -1853,9 +2010,9 @@
     "artist": null,
     "rarity": "Illustration Rare",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 53.03,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1892,6 +2049,23 @@
     "wiki": {
       "page": "Psykokwak (Écarlate et Violet 151 175)",
       "file": "Fichier:Carte Écarlate et Violet 151 175.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 53.03,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 35,
+      "avg30": 53.03,
+      "avg7": 48.95,
+      "trend": 46.9,
+      "instant": 30,
+      "good": 35,
+      "max": 40,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
     }
   },
   {
@@ -1906,9 +2080,9 @@
     "artist": null,
     "rarity": "Illustration Rare",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 51.63,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1945,6 +2119,23 @@
     "wiki": {
       "page": "Draco (Écarlate et Violet 151 181)",
       "file": "Fichier:Carte Écarlate et Violet 151 181.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 51.63,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 18,
+      "avg30": 51.63,
+      "avg7": 44.93,
+      "trend": 44.85,
+      "instant": 30,
+      "good": 35,
+      "max": 40,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
     }
   },
   {
@@ -1959,9 +2150,9 @@
     "artist": null,
     "rarity": "Illustration Rare",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 3.4,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -1994,6 +2185,23 @@
     "wiki": {
       "page": "Embrylex (Écarlate et Violet Flammes Obsidiennes 203)",
       "file": "Fichier:Carte Écarlate et Violet Flammes Obsidiennes 203.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 3.4,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1,
+      "avg30": 3.4,
+      "avg7": 3.29,
+      "trend": 3.41,
+      "instant": 2,
+      "good": 2.5,
+      "max": 3,
+      "liquidity": 3,
+      "potential": 2,
+      "risk": "élevé"
     }
   },
   {
@@ -2326,9 +2534,9 @@
     "artist": null,
     "rarity": "Galarian Gallery",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 91.28,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2365,7 +2573,25 @@
     "wiki": {
       "page": "Mew (Zénith Suprême GG10)",
       "file": "Fichier:Carte Zénith Suprême GG10.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 91.28,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 40,
+      "avg30": 91.28,
+      "avg7": 118.1,
+      "trend": 97.55,
+      "instant": 60,
+      "good": 70,
+      "max": 80,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "élevé"
+    },
+    "api_id": "swsh12.5gg-GG10"
   },
   {
     "id": "swsh12.5-GG12",
@@ -2379,9 +2605,9 @@
     "artist": null,
     "rarity": "Galarian Gallery",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 18.02,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2418,7 +2644,25 @@
     "wiki": {
       "page": "Deoxys (Zénith Suprême GG12)",
       "file": "Fichier:Carte Zénith Suprême GG12.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 18.02,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 8,
+      "avg30": 18.02,
+      "avg7": 14.78,
+      "trend": 14.59,
+      "instant": 10,
+      "good": 11,
+      "max": 13,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG12"
   },
   {
     "id": "swsh12.5-GG20",
@@ -2485,9 +2729,9 @@
     "artist": null,
     "rarity": "Galarian Gallery",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 83.9,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2524,7 +2768,25 @@
     "wiki": {
       "page": "Entei-V (Zénith Suprême GG36)",
       "file": "Fichier:Carte Zénith Suprême GG36.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 83.9,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 30,
+      "avg30": 53.88,
+      "avg7": 57.26,
+      "trend": 60.57,
+      "instant": 45,
+      "good": 55,
+      "max": 60,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG36"
   },
   {
     "id": "swsh12.5-GG38",
@@ -2538,9 +2800,9 @@
     "artist": null,
     "rarity": "Galarian Gallery",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 99.9,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2577,7 +2839,25 @@
     "wiki": {
       "page": "Suicune-V (Zénith Suprême GG38)",
       "file": "Fichier:Carte Zénith Suprême GG38.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 99.9,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 44.98,
+      "avg30": 80.13,
+      "avg7": 101.16,
+      "trend": 86.4,
+      "instant": 60,
+      "good": 75,
+      "max": 85,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG38"
   },
   {
     "id": "swsh12.5-GG41",
@@ -2591,9 +2871,9 @@
     "artist": null,
     "rarity": "Galarian Gallery",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 80,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2630,7 +2910,25 @@
     "wiki": {
       "page": "Raikou-V (Zénith Suprême GG41)",
       "file": "Fichier:Carte Zénith Suprême GG41.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 80,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 28,
+      "avg30": 62.4,
+      "avg7": 74.7,
+      "trend": 79.28,
+      "instant": 50,
+      "good": 60,
+      "max": 70,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG41"
   },
   {
     "id": "swsh12.5-GG44",
@@ -2644,9 +2942,9 @@
     "artist": null,
     "rarity": "Galarian Gallery",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 245,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2683,7 +2981,25 @@
     "wiki": {
       "page": "Mewtwo-VSTAR (Zénith Suprême GG44)",
       "file": "Fichier:Carte Zénith Suprême GG44.png"
-    }
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 245,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 89.9,
+      "avg30": 211.9,
+      "avg7": 207.92,
+      "trend": 190.19,
+      "instant": 130,
+      "good": 155,
+      "max": 175,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG44"
   },
   {
     "id": "swsh11-TG05",
@@ -2765,9 +3081,9 @@
     "artist": null,
     "rarity": "Promo ETB",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 81.12,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2804,6 +3120,23 @@
     "wiki": {
       "page": "Sulfura, Électhor et Artikodin-GX (Promo SM 210)",
       "file": "Fichier:Carte Promo SM 210.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 81.12,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 64.99,
+      "avg30": 117.65,
+      "avg7": 131.29,
+      "trend": 125.9,
+      "instant": 55,
+      "good": 65,
+      "max": 75,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
     }
   },
   {
@@ -2818,9 +3151,9 @@
     "artist": null,
     "rarity": "Promo UPC",
     "price": {
-      "eur": null,
-      "date": null,
-      "type": "Cotation à rechercher"
+      "eur": 180,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
     },
     "scores": {
       "print": null,
@@ -2857,6 +3190,23 @@
     "wiki": {
       "page": "Dracaufeu-VSTAR (Promo SWSH 262)",
       "file": "Fichier:Carte Promo SWSH 262.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 180,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 46.25,
+      "avg30": 71.63,
+      "avg7": 88.84,
+      "trend": 69.35,
+      "instant": 100,
+      "good": 120,
+      "max": 135,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
     }
   },
   {
@@ -4669,6 +5019,23 @@
       ],
       "quantity": 2,
       "state": "Near Mint (hypothèse)"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 21.5,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 1.16,
+      "avg30": 11.12,
+      "avg7": 12.12,
+      "trend": 12.53,
+      "instant": 8,
+      "good": 12,
+      "max": 15,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
     }
   },
   {
@@ -4906,6 +5273,23 @@
     "wiki": {
       "page": "Électhor de Galar (Promo SWSH 283)",
       "file": "Fichier:Carte Promo SWSH 283.png"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 2.88,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1.4,
+      "avg30": 2.88,
+      "avg7": 2.98,
+      "trend": 2.77,
+      "instant": 1.5,
+      "good": 2,
+      "max": 2.5,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
     }
   },
   {
@@ -5418,6 +5802,23 @@
       ],
       "quantity": 1,
       "state": "Near Mint (hypothèse)"
+    },
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 13.1,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 4.99,
+      "avg30": 13.1,
+      "avg7": 13.72,
+      "trend": 13.83,
+      "instant": 9,
+      "good": 10,
+      "max": 12,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
     }
   },
   {
@@ -18137,6 +18538,4470 @@
       ],
       "quantity": 1,
       "state": "Near Mint (hypothèse)"
+    }
+  },
+  {
+    "id": "swshp-SWSH204",
+    "lang": "fr",
+    "name": "Arceus V",
+    "number": "SWSH204",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 15,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH204",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH204"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 15,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 5,
+      "avg30": 19.4,
+      "avg7": 18.27,
+      "trend": 18.21,
+      "instant": 10,
+      "good": 12,
+      "max": 14,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "smp-SM82",
+    "lang": "fr",
+    "name": "Lugia Brillant",
+    "number": "SM82",
+    "variant": "standard",
+    "year": 2017,
+    "set": "Promos Soleil et Lune",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 30.99,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SM82",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/smp-SM82"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 30.99,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 20,
+      "avg30": 51.33,
+      "avg7": 59,
+      "trend": 64.3,
+      "instant": 20,
+      "good": 25,
+      "max": 30,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "smp-SM70",
+    "lang": "fr",
+    "name": "Ho-Oh Brillant",
+    "number": "SM70",
+    "variant": "standard",
+    "year": 2017,
+    "set": "Promos Soleil et Lune",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 42.5,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SM70",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/smp-SM70"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 42.5,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 15,
+      "avg30": 44.41,
+      "avg7": 27.46,
+      "trend": 27.03,
+      "instant": 25,
+      "good": 30,
+      "max": 35,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swshp-SWSH229",
+    "lang": "fr",
+    "name": "Mewtwo V",
+    "number": "SWSH229",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 9.73,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH229",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH229"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 9.73,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 1.98,
+      "avg30": 6.4,
+      "avg7": 6,
+      "trend": 6.52,
+      "instant": 4,
+      "good": 6,
+      "max": 8,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-174",
+    "lang": "fr",
+    "name": "Nidoking",
+    "number": "174/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 25.9,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "174",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-174"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 25.9,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 7.99,
+      "avg30": 21.95,
+      "avg7": 20.94,
+      "trend": 20.85,
+      "instant": 17,
+      "good": 20,
+      "max": 23,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-176",
+    "lang": "fr",
+    "name": "Têtarte",
+    "number": "176/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 44.5,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "176",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-176"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "S",
+      "reference": 44.5,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 19.9,
+      "avg30": 46.01,
+      "avg7": 42.99,
+      "trend": 30.97,
+      "instant": 28,
+      "good": 34,
+      "max": 38,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-201",
+    "lang": "fr",
+    "name": "Alakazam-ex",
+    "number": "201/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 80.11,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "201",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-201"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 80.11,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 45,
+      "avg30": 80.11,
+      "avg7": 94.52,
+      "trend": 75.36,
+      "instant": 50,
+      "good": 60,
+      "max": 65,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh6-185",
+    "lang": "fr",
+    "name": "Boréas V",
+    "number": "185/198",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Règne de Glace",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 33.1,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "185",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh6-185"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 33.1,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 15,
+      "avg30": 33.1,
+      "avg7": 28.93,
+      "trend": 29.39,
+      "instant": 20,
+      "good": 24,
+      "max": 27,
+      "liquidity": 3,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh10-161",
+    "lang": "fr",
+    "name": "Dardargnan V",
+    "number": "161/189",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Astres Radieux",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 57.52,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "161",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh10-161"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 57.52,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 15,
+      "avg30": 57.52,
+      "avg7": 48.61,
+      "trend": 47.07,
+      "instant": 30,
+      "good": 35,
+      "max": 40,
+      "liquidity": 3,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG50",
+    "lang": "fr",
+    "name": "Darkrai VSTAR",
+    "number": "GG50/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 161.9,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG50",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG50"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 161.9,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 44.9,
+      "avg30": 97.77,
+      "avg7": 101.53,
+      "trend": 102.49,
+      "instant": 85,
+      "good": 105,
+      "max": 115,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG50"
+  },
+  {
+    "id": "swshp-SWSH260",
+    "lang": "fr",
+    "name": "Dracaufeu V",
+    "number": "SWSH260",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 114.99,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH260",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH260"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 114.99,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 33,
+      "avg30": 51.77,
+      "avg7": 51.55,
+      "trend": 62.5,
+      "instant": 70,
+      "good": 85,
+      "max": 95,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swshp-SWSH261",
+    "lang": "fr",
+    "name": "Dracaufeu VMAX",
+    "number": "SWSH261",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 57.9,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH261",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH261"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 57.9,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 24.9,
+      "avg30": 37.71,
+      "avg7": 33.38,
+      "trend": 38.45,
+      "instant": 35,
+      "good": 45,
+      "max": 50,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-198",
+    "lang": "fr",
+    "name": "Florizarre-ex",
+    "number": "198/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 121,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "198",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-198"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 121,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 70,
+      "avg30": 118.52,
+      "avg7": 116.17,
+      "trend": 105.4,
+      "instant": 85,
+      "good": 100,
+      "max": 110,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG40",
+    "lang": "fr",
+    "name": "Givrali VSTAR",
+    "number": "GG40/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 110,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG40",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG40"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 110,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 25,
+      "avg30": 75.39,
+      "avg7": 84.93,
+      "trend": 73.48,
+      "instant": 60,
+      "good": 75,
+      "max": 85,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG40"
+  },
+  {
+    "id": "smp-SM240",
+    "lang": "fr",
+    "name": "Mentali et Deoxys GX",
+    "number": "SM240",
+    "variant": "standard",
+    "year": 2020,
+    "set": "Promos Soleil et Lune",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 95,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SM240",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/smp-SM240"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 95,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 39,
+      "avg30": 151.27,
+      "avg7": 135.94,
+      "trend": 185.85,
+      "instant": 65,
+      "good": 80,
+      "max": 95,
+      "liquidity": 3,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "svp-053",
+    "lang": "fr",
+    "name": "Mew-ex",
+    "number": "SVP 053",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 143,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "053",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/svp-053"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 143,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 42.34,
+      "avg30": 89.74,
+      "avg7": 88.94,
+      "trend": 80.49,
+      "instant": 85,
+      "good": 105,
+      "max": 115,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03-202",
+    "lang": "fr",
+    "name": "Mélo",
+    "number": "202/197",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Flammes Obsidiennes",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 24.99,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "202",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03-202"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 24.99,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 6.7,
+      "avg30": 26.17,
+      "avg7": 30.84,
+      "trend": 31.11,
+      "instant": 12,
+      "good": 15,
+      "max": 18,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv06-186",
+    "lang": "fr",
+    "name": "Nigirigon",
+    "number": "186/167",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Mascarade Crépusculaire",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 9.5,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "186",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv06-186"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 9.5,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 8.84,
+      "avg30": 11.68,
+      "avg7": 11.48,
+      "trend": 11.65,
+      "instant": 6,
+      "good": 8,
+      "max": 9,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG35",
+    "lang": "fr",
+    "name": "Phyllali VSTAR",
+    "number": "GG35/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 94.3,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG35",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG35"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 94.3,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 44.94,
+      "avg30": 77.81,
+      "avg7": 80.39,
+      "trend": 81.71,
+      "instant": 55,
+      "good": 65,
+      "max": 75,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG35"
+  },
+  {
+    "id": "sv02-211",
+    "lang": "fr",
+    "name": "Raichu",
+    "number": "211/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 65.28,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "211",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-211"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 65.28,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 23.49,
+      "avg30": 65.28,
+      "avg7": 58.91,
+      "trend": 103.89,
+      "instant": 45,
+      "good": 50,
+      "max": 60,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swsh4-138",
+    "lang": "fr",
+    "name": "Rayquaza",
+    "number": "138/185",
+    "variant": "standard",
+    "year": 2020,
+    "set": "Voltage Éclatant",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 36.37,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "138",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh4-138"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 36.37,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 14.9,
+      "avg30": 36.37,
+      "avg7": 46.45,
+      "trend": 41.76,
+      "instant": 25,
+      "good": 29,
+      "max": 30,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "svp-051",
+    "lang": "fr",
+    "name": "Ronflex",
+    "number": "SVP 051",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 29.52,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "051",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/svp-051"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 29.52,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 5,
+      "avg30": 21.27,
+      "avg7": 21.27,
+      "trend": 21.32,
+      "instant": 15,
+      "good": 20,
+      "max": 24,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-178",
+    "lang": "fr",
+    "name": "Saquedeneu",
+    "number": "178/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 25,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "178",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-178"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 25,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 6,
+      "avg30": 16.08,
+      "avg7": 16.18,
+      "trend": 15.99,
+      "instant": 12,
+      "good": 16,
+      "max": 19,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-200",
+    "lang": "fr",
+    "name": "Tortank-ex",
+    "number": "200/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 140,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "200",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-200"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 140,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 69.99,
+      "avg30": 148.59,
+      "avg7": 165.73,
+      "trend": 152.69,
+      "instant": 100,
+      "good": 115,
+      "max": 130,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv02-222",
+    "lang": "fr",
+    "name": "Tyranocif",
+    "number": "222/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 67.59,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "222",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-222"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 67.59,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 19.9,
+      "avg30": 67.59,
+      "avg7": 130.97,
+      "trend": 141.39,
+      "instant": 45,
+      "good": 55,
+      "max": 60,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swsh12.5-GG48",
+    "lang": "fr",
+    "name": "Zacian V",
+    "number": "GG48/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 26.64,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG48",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG48"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 26.64,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 11,
+      "avg30": 26.64,
+      "avg7": 27.31,
+      "trend": 26.97,
+      "instant": 18,
+      "good": 21,
+      "max": 24,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG48"
+  },
+  {
+    "id": "sv03.5-202",
+    "lang": "fr",
+    "name": "Électhor-ex",
+    "number": "202/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 129.04,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "202",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-202"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "A",
+      "reference": 129.04,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 45,
+      "avg30": 120.16,
+      "avg7": 123.32,
+      "trend": 123.32,
+      "instant": 75,
+      "good": 90,
+      "max": 100,
+      "liquidity": 4,
+      "potential": 4,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-180",
+    "lang": "fr",
+    "name": "Amonita",
+    "number": "180/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 15.25,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "180",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-180"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 15.25,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 7.32,
+      "avg30": 15.25,
+      "avg7": 15.21,
+      "trend": 14.73,
+      "instant": 10,
+      "good": 12,
+      "max": 13,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swshp-SWSH144",
+    "lang": "fr",
+    "name": "Amphinobi ☆",
+    "number": "SWSH144",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 32.43,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH144",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH144"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 32.43,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 12,
+      "avg30": 32.43,
+      "avg7": 51.26,
+      "trend": 43,
+      "instant": 22,
+      "good": 26,
+      "max": 29,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swshp-SWSH282",
+    "lang": "fr",
+    "name": "Artikodin de Galar",
+    "number": "SWSH282",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 4.52,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH282",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH282"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 4.52,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 3,
+      "avg30": 4.52,
+      "avg7": 4.24,
+      "trend": 4.21,
+      "instant": 2.5,
+      "good": 3,
+      "max": 3.5,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-166",
+    "lang": "fr",
+    "name": "Bulbizarre",
+    "number": "166/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 66.15,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "166",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-166"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 66.15,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 36.98,
+      "avg30": 66.15,
+      "avg7": 59.9,
+      "trend": 65.39,
+      "instant": 45,
+      "good": 50,
+      "max": 60,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-171",
+    "lang": "fr",
+    "name": "Carabaffe",
+    "number": "171/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 55.63,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "171",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-171"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 55.63,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 28,
+      "avg30": 55.63,
+      "avg7": 53.71,
+      "trend": 55.25,
+      "instant": 35,
+      "good": 45,
+      "max": 50,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG25",
+    "lang": "fr",
+    "name": "Castorno",
+    "number": "GG25/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 3.6,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG25",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG25"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 3.6,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1.3,
+      "avg30": 3.6,
+      "avg7": 3.75,
+      "trend": 3.75,
+      "instant": 2.5,
+      "good": 2.5,
+      "max": 3,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG25"
+  },
+  {
+    "id": "sv03.5-172",
+    "lang": "fr",
+    "name": "Chenipan",
+    "number": "172/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 22.16,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "172",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-172"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 22.16,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 8,
+      "avg30": 22.16,
+      "avg7": 21.94,
+      "trend": 21.32,
+      "instant": 14,
+      "good": 17,
+      "max": 19,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG46",
+    "lang": "fr",
+    "name": "Deoxys VSTAR",
+    "number": "GG46/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 53.15,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG46",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG46"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 53.15,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 29.9,
+      "avg30": 53.15,
+      "avg7": 54.02,
+      "trend": 57.18,
+      "instant": 35,
+      "good": 40,
+      "max": 45,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG46"
+  },
+  {
+    "id": "swsh12.5-GG13",
+    "lang": "fr",
+    "name": "Diancie",
+    "number": "GG13/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 4.2,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG13",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG13"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 4.2,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1.5,
+      "avg30": 4.2,
+      "avg7": 4.84,
+      "trend": 4.62,
+      "instant": 2.5,
+      "good": 3,
+      "max": 3.5,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG13"
+  },
+  {
+    "id": "swsh12.5-020",
+    "lang": "fr",
+    "name": "Dracaufeu Radieux",
+    "number": "020/159",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 12.81,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "020",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5-020"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 12.81,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 2.5,
+      "avg30": 12.81,
+      "avg7": 13.44,
+      "trend": 12.79,
+      "instant": 8.5,
+      "good": 10,
+      "max": 11,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swshp-SWSH050",
+    "lang": "fr",
+    "name": "Dracaufeu V",
+    "number": "SWSH050",
+    "variant": "standard",
+    "year": 2020,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 17.73,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH050",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH050"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 17.73,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 5,
+      "avg30": 17.73,
+      "avg7": 18.37,
+      "trend": 16.29,
+      "instant": 11,
+      "good": 13,
+      "max": 14,
+      "liquidity": 3,
+      "potential": 2,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv02-208",
+    "lang": "fr",
+    "name": "Frigodo",
+    "number": "208/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 11.94,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "208",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-208"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 11.94,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 5,
+      "avg30": 11.94,
+      "avg7": 11.08,
+      "trend": 9.81,
+      "instant": 6.5,
+      "good": 8,
+      "max": 9,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv02-210",
+    "lang": "fr",
+    "name": "Glaivodo",
+    "number": "210/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 16.75,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "210",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-210"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 16.75,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 3,
+      "avg30": 16.75,
+      "avg7": 14.79,
+      "trend": 16.96,
+      "instant": 11,
+      "good": 13,
+      "max": 15,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-167",
+    "lang": "fr",
+    "name": "Herbizarre",
+    "number": "167/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 47.03,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "167",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-167"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 47.03,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 25,
+      "avg30": 47.03,
+      "avg7": 43.78,
+      "trend": 45.31,
+      "instant": 30,
+      "good": 35,
+      "max": 40,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG05",
+    "lang": "fr",
+    "name": "Lokhlass",
+    "number": "GG05/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 22.47,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG05",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG05"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 22.47,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 9.99,
+      "avg30": 22.47,
+      "avg7": 24.17,
+      "trend": 23.83,
+      "instant": 15,
+      "good": 18,
+      "max": 20,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG05"
+  },
+  {
+    "id": "swshp-SWSH291",
+    "lang": "fr",
+    "name": "Lucario VSTAR",
+    "number": "SWSH291",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 16.03,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH291",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH291"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 16.03,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 4.4,
+      "avg30": 16.03,
+      "avg7": 16.92,
+      "trend": 17.42,
+      "instant": 11,
+      "good": 13,
+      "max": 14,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG39",
+    "lang": "fr",
+    "name": "Luminéon V",
+    "number": "GG39/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 24.22,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG39",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG39"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 24.22,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 10,
+      "avg30": 24.22,
+      "avg7": 27.38,
+      "trend": 28.01,
+      "instant": 16,
+      "good": 19,
+      "max": 22,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG39"
+  },
+  {
+    "id": "sv03.5-179",
+    "lang": "fr",
+    "name": "M. Mime",
+    "number": "179/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 15.48,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "179",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-179"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 15.48,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 8.9,
+      "avg30": 15.48,
+      "avg7": 14.46,
+      "trend": 14.99,
+      "instant": 10,
+      "good": 12,
+      "max": 13,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv03.5-177",
+    "lang": "fr",
+    "name": "Machopeur",
+    "number": "177/165",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Pokémon 151",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 23.19,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "177",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv03.5-177"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 23.19,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 12,
+      "avg30": 23.19,
+      "avg7": 23.69,
+      "trend": 22.13,
+      "instant": 15,
+      "good": 18,
+      "max": 20,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG18",
+    "lang": "fr",
+    "name": "Magnézone",
+    "number": "GG18/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 4.72,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG18",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG18"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 4.72,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1.9,
+      "avg30": 4.72,
+      "avg7": 4.86,
+      "trend": 5.2,
+      "instant": 3,
+      "good": 3.5,
+      "max": 4,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG18"
+  },
+  {
+    "id": "swsh12.5-GG06",
+    "lang": "fr",
+    "name": "Manaphy",
+    "number": "GG06/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 7.3,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG06",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG06"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 7.3,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 3.3,
+      "avg30": 7.3,
+      "avg7": 7.66,
+      "trend": 7.53,
+      "instant": 5,
+      "good": 5.5,
+      "max": 6.5,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG06"
+  },
+  {
+    "id": "sv02-204",
+    "lang": "fr",
+    "name": "Marill",
+    "number": "204/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 28.62,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "204",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-204"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 28.62,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 9.99,
+      "avg30": 28.62,
+      "avg7": 27.76,
+      "trend": 27.24,
+      "instant": 19,
+      "good": 22,
+      "max": 25,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swshp-SWSH174",
+    "lang": "fr",
+    "name": "Mentali",
+    "number": "SWSH174",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 10.88,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH174",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH174"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 10.88,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1,
+      "avg30": 10.88,
+      "avg7": 9.54,
+      "trend": 13.02,
+      "instant": 7.5,
+      "good": 8.5,
+      "max": 10,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh7-180",
+    "lang": "fr",
+    "name": "Mentali V",
+    "number": "180/203",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Évolution Céleste",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 155.56,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "180",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh7-180"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 155.56,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 59.95,
+      "avg30": 155.56,
+      "avg7": 183.24,
+      "trend": 173.41,
+      "instant": 105,
+      "good": 125,
+      "max": 140,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh8-251",
+    "lang": "fr",
+    "name": "Mew V",
+    "number": "251/264",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Poing de Fusion",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 107.51,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "251",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh8-251"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 107.51,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 40,
+      "avg30": 107.51,
+      "avg7": 93.01,
+      "trend": 129.61,
+      "instant": 75,
+      "good": 85,
+      "max": 95,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "svp-052",
+    "lang": "fr",
+    "name": "Mewtwo",
+    "number": "SVP 052",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 62.53,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "052",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/svp-052"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 62.53,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 29,
+      "avg30": 62.53,
+      "avg7": 47.62,
+      "trend": 45.27,
+      "instant": 30,
+      "good": 35,
+      "max": 40,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG22",
+    "lang": "fr",
+    "name": "Métamorph",
+    "number": "GG22/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 11.45,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG22",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG22"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 11.45,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 3.95,
+      "avg30": 11.45,
+      "avg7": 11.2,
+      "trend": 11.12,
+      "instant": 7.5,
+      "good": 9,
+      "max": 10,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG22"
+  },
+  {
+    "id": "swshp-SWSH129",
+    "lang": "fr",
+    "name": "Noctali",
+    "number": "SWSH129",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 11.2,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH129",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH129"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 11.2,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 3.49,
+      "avg30": 11.2,
+      "avg7": 14.99,
+      "trend": 13.08,
+      "instant": 7.5,
+      "good": 9,
+      "max": 10,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "svp-088",
+    "lang": "fr",
+    "name": "Pikachu",
+    "number": "SVP 088",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 25.87,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "088",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/svp-088"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 25.87,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 12.99,
+      "avg30": 25.87,
+      "avg7": 27.7,
+      "trend": 27.3,
+      "instant": 18,
+      "good": 21,
+      "max": 23,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG30",
+    "lang": "fr",
+    "name": "Pikachu",
+    "number": "GG30/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 50.97,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG30",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG30"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 50.97,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 27,
+      "avg30": 50.97,
+      "avg7": 46.79,
+      "trend": 45.77,
+      "instant": 30,
+      "good": 35,
+      "max": 40,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG30"
+  },
+  {
+    "id": "swsh11-180",
+    "lang": "fr",
+    "name": "Ptéra V",
+    "number": "180/196",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Origine Perdue",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 189.38,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "180",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh11-180"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 189.38,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 80,
+      "avg30": 189.38,
+      "avg7": 260.75,
+      "trend": 264.71,
+      "instant": 130,
+      "good": 155,
+      "max": 170,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG55",
+    "lang": "fr",
+    "name": "Regigigas VSTAR",
+    "number": "GG55/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 26.95,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG55",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG55"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 26.95,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 17.55,
+      "avg30": 26.95,
+      "avg7": 24.8,
+      "trend": 29.59,
+      "instant": 18,
+      "good": 22,
+      "max": 24,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG55"
+  },
+  {
+    "id": "swsh12.5-GG26",
+    "lang": "fr",
+    "name": "Riolu",
+    "number": "GG26/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 10.27,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG26",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG26"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 10.27,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 4,
+      "avg30": 10.27,
+      "avg7": 9.67,
+      "trend": 9.43,
+      "instant": 6.5,
+      "good": 7.5,
+      "max": 8.5,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG26"
+  },
+  {
+    "id": "swsh12.5-GG17",
+    "lang": "fr",
+    "name": "Roublenard",
+    "number": "GG17/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 2.83,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG17",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG17"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 2.83,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1.2,
+      "avg30": 2.83,
+      "avg7": 2.61,
+      "trend": 2.8,
+      "instant": 1.5,
+      "good": 2,
+      "max": 2.5,
+      "liquidity": 2,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG17"
+  },
+  {
+    "id": "sv02-219",
+    "lang": "fr",
+    "name": "Simularbre",
+    "number": "219/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 17.07,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "219",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-219"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 17.07,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 4.77,
+      "avg30": 17.07,
+      "avg7": 16.07,
+      "trend": 16.15,
+      "instant": 11,
+      "good": 13,
+      "max": 14,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swshp-SWSH284",
+    "lang": "fr",
+    "name": "Sulfura de Galar",
+    "number": "SWSH284",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 14.25,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH284",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH284"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 14.25,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 5,
+      "avg30": 14.25,
+      "avg7": 11.38,
+      "trend": 12.34,
+      "instant": 8.5,
+      "good": 10,
+      "max": 11,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh6-203",
+    "lang": "fr",
+    "name": "Sylveroy Cavalier du Froid VMAX",
+    "number": "203/198",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Règne de Glace",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 49.66,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "203",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh6-203"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 49.66,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 10,
+      "avg30": 49.66,
+      "avg7": 56.26,
+      "trend": 52.07,
+      "instant": 30,
+      "good": 40,
+      "max": 45,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh5-155",
+    "lang": "fr",
+    "name": "Tyranocif V",
+    "number": "155/163",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Styles de combat",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 180.39,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "155",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh5-155"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 180.39,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 59.99,
+      "avg30": 180.39,
+      "avg7": 190.92,
+      "trend": 168.19,
+      "instant": 115,
+      "good": 135,
+      "max": 150,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "swsh12.5-GG54",
+    "lang": "fr",
+    "name": "Zamazenta V",
+    "number": "GG54/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 25.92,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG54",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG54"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 25.92,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 15.81,
+      "avg30": 25.92,
+      "avg7": 22.14,
+      "trend": 26.4,
+      "instant": 18,
+      "good": 21,
+      "max": 23,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG54"
+  },
+  {
+    "id": "swsh12.5-GG56",
+    "lang": "fr",
+    "name": "Zoroark de Hisui VSTAR",
+    "number": "GG56/GG70",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Zénith Suprême",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 49.72,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "GG56",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12.5gg-GG56"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 49.72,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 30,
+      "avg30": 49.72,
+      "avg7": 69.72,
+      "trend": 52.67,
+      "instant": 30,
+      "good": 40,
+      "max": 45,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "moyen"
+    },
+    "api_id": "swsh12.5gg-GG56"
+  },
+  {
+    "id": "swshp-SWSH087",
+    "lang": "fr",
+    "name": "Évoli VMAX",
+    "number": "SWSH087",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 4.93,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH087",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH087"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "B",
+      "reference": 4.93,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1.7,
+      "avg30": 4.93,
+      "avg7": 5.63,
+      "trend": 5.09,
+      "instant": 3,
+      "good": 4,
+      "max": 4.5,
+      "liquidity": 3,
+      "potential": 2,
+      "risk": "moyen"
+    }
+  },
+  {
+    "id": "sv02-214",
+    "lang": "fr",
+    "name": "Bacabouh",
+    "number": "214/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 7.09,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "214",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-214"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 7.09,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 3.49,
+      "avg30": 7.09,
+      "avg7": 6.74,
+      "trend": 7.02,
+      "instant": 4.5,
+      "good": 5.5,
+      "max": 6,
+      "liquidity": 2,
+      "potential": 3,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swsh6-201",
+    "lang": "fr",
+    "name": "Braségali VMAX",
+    "number": "201/198",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Règne de Glace",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 284.16,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "201",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh6-201"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 284.16,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 80,
+      "avg30": 284.16,
+      "avg7": 373,
+      "trend": 278.19,
+      "instant": 190,
+      "good": 225,
+      "max": 255,
+      "liquidity": 4,
+      "potential": 3,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swsh7-192",
+    "lang": "fr",
+    "name": "Dracolosse V",
+    "number": "192/203",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Évolution Céleste",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 406.72,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "192",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh7-192"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 406.72,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 130,
+      "avg30": 406.72,
+      "avg7": 359.99,
+      "trend": 363.12,
+      "instant": 250,
+      "good": 295,
+      "max": 330,
+      "liquidity": 4,
+      "potential": 3,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swsh12-186",
+    "lang": "fr",
+    "name": "Lugia V",
+    "number": "186/195",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Tempête Argentée",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 463.47,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "186",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh12-186"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 463.47,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 180,
+      "avg30": 463.47,
+      "avg7": 538.63,
+      "trend": 490.92,
+      "instant": 320,
+      "good": 380,
+      "max": 425,
+      "liquidity": 4,
+      "potential": 3,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "sv02-203",
+    "lang": "fr",
+    "name": "Magicarpe",
+    "number": "203/193",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Évolutions à Paldea",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 386.63,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "203",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv02-203"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 386.63,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 99.9,
+      "avg30": 386.63,
+      "avg7": 184.86,
+      "trend": 173.12,
+      "instant": 120,
+      "good": 140,
+      "max": 155,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swshp-SWSH223",
+    "lang": "fr",
+    "name": "Mewtwo V",
+    "number": "SWSH223",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 12.99,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SWSH223",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swshp-SWSH223"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 12.99,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 1.99,
+      "avg30": 9.07,
+      "avg7": 8.03,
+      "trend": 7.9,
+      "instant": 5.5,
+      "good": 6,
+      "max": 7,
+      "liquidity": 2,
+      "potential": 2,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "smp-SM241",
+    "lang": "fr",
+    "name": "Noctali et Darkrai GX",
+    "number": "SM241",
+    "variant": "standard",
+    "year": 2020,
+    "set": "Promos Soleil et Lune",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 167.1,
+      "date": "2026-10-24",
+      "type": "FR brut déclaré, états et dates hétérogènes · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "SM241",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/smp-SM241"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 167.1,
+      "scope": "FR brut déclaré, états et dates hétérogènes",
+      "floorEU": 65,
+      "avg30": 255.62,
+      "avg7": 254.12,
+      "trend": 233.19,
+      "instant": 110,
+      "good": 135,
+      "max": 150,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "sv04-203",
+    "lang": "fr",
+    "name": "Rampe-Ailes",
+    "number": "203/182",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Faille Paradoxe",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 3.68,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "203",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/sv04-203"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 3.68,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 1.8,
+      "avg30": 3.68,
+      "avg7": 3.27,
+      "trend": 3.64,
+      "instant": 2.5,
+      "good": 2.5,
+      "max": 3,
+      "liquidity": 2,
+      "potential": 2,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swsh6-177",
+    "lang": "fr",
+    "name": "Sulfura de Galar V",
+    "number": "177/198",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Règne de Glace",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 207.67,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "177",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh6-177"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 207.67,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 70,
+      "avg30": 207.67,
+      "avg7": 176.3,
+      "trend": 133.71,
+      "instant": 90,
+      "good": 105,
+      "max": 120,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "élevé"
+    }
+  },
+  {
+    "id": "swsh4-102",
+    "lang": "fr",
+    "name": "Zamazenta",
+    "number": "102/185",
+    "variant": "standard",
+    "year": 2020,
+    "set": "Voltage Éclatant",
+    "category": "Watchlist PGW",
+    "artist": null,
+    "rarity": "À préciser",
+    "preference": "À découvrir",
+    "price": {
+      "eur": 6.5,
+      "date": "2026-10-24",
+      "type": "EU moyenne 30 j, langues et états mêlés · historique PGW"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Import Watchlist PGW du 24/10/2026 ; prix et seuils historiques.",
+    "identity_status": "candidate",
+    "local_id": "102",
+    "sources": [
+      {
+        "label": "TCGdex — référence candidate",
+        "url": "https://api.tcgdex.net/v2/fr/cards/swsh4-102"
+      }
+    ],
+    "market_pgw": {
+      "source": "Watchlist PGW HTML",
+      "date": "2026-10-24",
+      "priority": "C",
+      "reference": 6.5,
+      "scope": "EU moyenne 30 j, langues et états mêlés",
+      "floorEU": 2.15,
+      "avg30": 6.5,
+      "avg7": 6.51,
+      "trend": 6.51,
+      "instant": 4.5,
+      "good": 5,
+      "max": 5.5,
+      "liquidity": 3,
+      "potential": 3,
+      "risk": "élevé"
     }
   }
 ]
