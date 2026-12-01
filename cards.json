@@ -2955,5 +2955,2957 @@
         "url": "https://pokoya.app/carte/regne-delta/117-kecleon"
       }
     ]
+  },
+  {
+    "id": "mep-037",
+    "lang": "fr",
+    "name": "Bulbizarre",
+    "number": "MEP 037",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 20.62,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "037",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Bulbizarre_(Promo_ME_037)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Bulbizarre (Promo ME 037)",
+      "file": "Fichier:Carte Promo ME 037.png"
+    }
+  },
+  {
+    "id": "mep-038",
+    "lang": "fr",
+    "name": "Salamèche",
+    "number": "MEP 038",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 23.55,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "038",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Salam%C3%A8che_(Promo_ME_038)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Salamèche (Promo ME 038)",
+      "file": "Fichier:Carte Promo ME 038.png"
+    }
+  },
+  {
+    "id": "mep-039",
+    "lang": "fr",
+    "name": "Carapuce",
+    "number": "MEP 039",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 19.8,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "039",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Carapuce_(Promo_ME_039)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Carapuce (Promo ME 039)",
+      "file": "Fichier:Carte Promo ME 039.png"
+    }
+  },
+  {
+    "id": "mep-040",
+    "lang": "fr",
+    "name": "Tortipouss",
+    "number": "MEP 040",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.41,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "040",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Tortipouss_(Promo_ME_040)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Tortipouss (Promo ME 040)",
+      "file": "Fichier:Carte Promo ME 040.png"
+    }
+  },
+  {
+    "id": "mep-041",
+    "lang": "fr",
+    "name": "Ouisticram",
+    "number": "MEP 041",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.39,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "041",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Ouisticram_(Promo_ME_041)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Ouisticram (Promo ME 041)",
+      "file": "Fichier:Carte Promo ME 041.png"
+    }
+  },
+  {
+    "id": "mep-042",
+    "lang": "fr",
+    "name": "Tiplouf",
+    "number": "MEP 042",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 6.47,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "042",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Tiplouf_(Promo_ME_042)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Tiplouf (Promo ME 042)",
+      "file": "Fichier:Carte Promo ME 042.png"
+    }
+  },
+  {
+    "id": "mep-043",
+    "lang": "fr",
+    "name": "Brindibou",
+    "number": "MEP 043",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 3.96,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "043",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Brindibou_(Promo_ME_043)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Brindibou (Promo ME 043)",
+      "file": "Fichier:Carte Promo ME 043.png"
+    }
+  },
+  {
+    "id": "mep-044",
+    "lang": "fr",
+    "name": "Flamiaou",
+    "number": "MEP 044",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 3.42,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "044",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Flamiaou_(Promo_ME_044)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Flamiaou (Promo ME 044)",
+      "file": "Fichier:Carte Promo ME 044.png"
+    }
+  },
+  {
+    "id": "mep-045",
+    "lang": "fr",
+    "name": "Otaquin",
+    "number": "MEP 045",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 3.31,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 1 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "045",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Otaquin_(Promo_ME_045)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Otaquin (Promo ME 045)",
+      "file": "Fichier:Carte Promo ME 045.png"
+    }
+  },
+  {
+    "id": "mep-046",
+    "lang": "fr",
+    "name": "Germignon",
+    "number": "MEP 046",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 8.22,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "046",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Germignon_(Promo_ME_046)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Germignon (Promo ME 046)",
+      "file": "Fichier:Carte Promo ME 046.png"
+    }
+  },
+  {
+    "id": "mep-047",
+    "lang": "fr",
+    "name": "Héricendre",
+    "number": "MEP 047",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 9.72,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "047",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/H%C3%A9ricendre_(Promo_ME_047)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Héricendre (Promo ME 047)",
+      "file": "Fichier:Carte Promo ME 047.png"
+    }
+  },
+  {
+    "id": "mep-048",
+    "lang": "fr",
+    "name": "Kaiminus",
+    "number": "MEP 048",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 11.4,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "048",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Kaiminus_(Promo_ME_048)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Kaiminus (Promo ME 048)",
+      "file": "Fichier:Carte Promo ME 048.png"
+    }
+  },
+  {
+    "id": "mep-049",
+    "lang": "fr",
+    "name": "Vipélierre",
+    "number": "MEP 049",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 5.24,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "049",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Vip%C3%A9lierre_(Promo_ME_049)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Vipélierre (Promo ME 049)",
+      "file": "Fichier:Carte Promo ME 049.png"
+    }
+  },
+  {
+    "id": "mep-050",
+    "lang": "fr",
+    "name": "Gruikui",
+    "number": "MEP 050",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.79,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "050",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Gruikui_(Promo_ME_050)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Gruikui (Promo ME 050)",
+      "file": "Fichier:Carte Promo ME 050.png"
+    }
+  },
+  {
+    "id": "mep-051",
+    "lang": "fr",
+    "name": "Moustillon",
+    "number": "MEP 051",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 5.57,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "051",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Moustillon_(Promo_ME_051)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Moustillon (Promo ME 051)",
+      "file": "Fichier:Carte Promo ME 051.png"
+    }
+  },
+  {
+    "id": "mep-052",
+    "lang": "fr",
+    "name": "Ouistempo",
+    "number": "MEP 052",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.61,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "052",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Ouistempo_(Promo_ME_052)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Ouistempo (Promo ME 052)",
+      "file": "Fichier:Carte Promo ME 052.png"
+    }
+  },
+  {
+    "id": "mep-053",
+    "lang": "fr",
+    "name": "Flambino",
+    "number": "MEP 053",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.35,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "053",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Flambino_(Promo_ME_053)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Flambino (Promo ME 053)",
+      "file": "Fichier:Carte Promo ME 053.png"
+    }
+  },
+  {
+    "id": "mep-054",
+    "lang": "fr",
+    "name": "Larméléon",
+    "number": "MEP 054",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.28,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 2 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "054",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Larm%C3%A9l%C3%A9on_(Promo_ME_054)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Larméléon (Promo ME 054)",
+      "file": "Fichier:Carte Promo ME 054.png"
+    }
+  },
+  {
+    "id": "mep-055",
+    "lang": "fr",
+    "name": "Arcko",
+    "number": "MEP 055",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 10.11,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "055",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Arcko_(Promo_ME_055)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Arcko (Promo ME 055)",
+      "file": "Fichier:Carte Promo ME 055.png"
+    }
+  },
+  {
+    "id": "mep-056",
+    "lang": "fr",
+    "name": "Poussifeu",
+    "number": "MEP 056",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 9.18,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "056",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Poussifeu_(Promo_ME_056)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Poussifeu (Promo ME 056)",
+      "file": "Fichier:Carte Promo ME 056.png"
+    }
+  },
+  {
+    "id": "mep-057",
+    "lang": "fr",
+    "name": "Gobou",
+    "number": "MEP 057",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 15.61,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "057",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Gobou_(Promo_ME_057)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Gobou (Promo ME 057)",
+      "file": "Fichier:Carte Promo ME 057.png"
+    }
+  },
+  {
+    "id": "mep-058",
+    "lang": "fr",
+    "name": "Marisson",
+    "number": "MEP 058",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.95,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "058",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Marisson_(Promo_ME_058)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Marisson (Promo ME 058)",
+      "file": "Fichier:Carte Promo ME 058.png"
+    }
+  },
+  {
+    "id": "mep-059",
+    "lang": "fr",
+    "name": "Feunnec",
+    "number": "MEP 059",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 5.96,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "059",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Feunnec_(Promo_ME_059)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Feunnec (Promo ME 059)",
+      "file": "Fichier:Carte Promo ME 059.png"
+    }
+  },
+  {
+    "id": "mep-060",
+    "lang": "fr",
+    "name": "Grenousse",
+    "number": "MEP 060",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 6.37,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "060",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Grenousse_(Promo_ME_060)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Grenousse (Promo ME 060)",
+      "file": "Fichier:Carte Promo ME 060.png"
+    }
+  },
+  {
+    "id": "mep-061",
+    "lang": "fr",
+    "name": "Poussacha",
+    "number": "MEP 061",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 7.13,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "061",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Poussacha_(Promo_ME_061)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Poussacha (Promo ME 061)",
+      "file": "Fichier:Carte Promo ME 061.png"
+    }
+  },
+  {
+    "id": "mep-062",
+    "lang": "fr",
+    "name": "Chochodile",
+    "number": "MEP 062",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 6.37,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "062",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Chochodile_(Promo_ME_062)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Chochodile (Promo ME 062)",
+      "file": "Fichier:Carte Promo ME 062.png"
+    }
+  },
+  {
+    "id": "mep-063",
+    "lang": "fr",
+    "name": "Coiffeton",
+    "number": "MEP 063",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Premiers Partenaires · 30 ans",
+    "artist": null,
+    "rarity": "Promo Premiers Partenaires",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4.97,
+      "date": "2026-12-01",
+      "type": "Cote Project151, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "30 ans : collection Premiers Partenaires, série 3 ; cote indicative à confirmer en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "063",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://project151.fr/cartes-pokemon/mep"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Coiffeton_(Promo_ME_063)"
+      },
+      {
+        "label": "Collection Premiers Partenaires",
+        "url": "https://www.pokepedia.fr/Collection_Illustration_Premiers_Partenaires_S%C3%A9rie_1"
+      }
+    ],
+    "wiki": {
+      "page": "Coiffeton (Promo ME 063)",
+      "file": "Fichier:Carte Promo ME 063.png"
+    }
+  },
+  {
+    "id": "sm3.5-56",
+    "lang": "fr",
+    "name": "Rayquaza Brillant",
+    "number": "56/73",
+    "variant": "standard",
+    "year": 2017,
+    "set": "Légendes Brillantes",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Ultra Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 125.5,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Référence dictée phonétiquement. PikaRadar FR 113,09 €, MapTCG FR 125,50 € ; tendance européenne 175,11 € au 29/11.",
+    "identity_status": "candidate",
+    "local_id": "56",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://maptcg.com/set/legendes-brillantes"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Rayquaza_Brillant_(Soleil_et_Lune_L%C3%A9gendes_Brillantes_56)"
+      },
+      {
+        "label": "PikaRadar FR",
+        "url": "https://pikaradar.com/cotes/fr/legendes-brillantes"
+      }
+    ],
+    "wiki": {
+      "page": "Rayquaza Brillant (Soleil et Lune Légendes Brillantes 56)",
+      "file": "Fichier:Carte Soleil et Lune Légendes Brillantes 56.png"
+    }
+  },
+  {
+    "id": "swshp-SWSH230",
+    "lang": "fr",
+    "name": "Évoli Radieux",
+    "number": "SWSH230",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo radieuse",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 22.79,
+      "date": "2026-12-01",
+      "type": "Médiane de 6 ventes sur 90 jours, relevée le 25/09 ; état à confirmer"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Tendance européenne 21,39 € au 29/11.",
+    "identity_status": "candidate",
+    "local_id": "230",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://folio.fyi/fr-FR/licences/pokemon/fr/epee-bouclier-promos/evoli-radieux-SWSH230"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/%C3%89voli_Radieux_(Promo_SWSH_230)"
+      }
+    ],
+    "wiki": {
+      "page": "Évoli Radieux (Promo SWSH 230)",
+      "file": "Fichier:Carte Promo SWSH 230.png"
+    }
+  },
+  {
+    "id": "swsh10.5-018",
+    "lang": "fr",
+    "name": "Tortank Radieux",
+    "number": "018/078",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Pokémon GO",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Rare Radieuse",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 8.9,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "018",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/cartes-tortank/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Tortank_Radieux_(%C3%89p%C3%A9e_et_Bouclier_Pok%C3%A9mon_GO_018)"
+      }
+    ],
+    "wiki": {
+      "page": "Tortank Radieux (Épée et Bouclier Pokémon GO 018)",
+      "file": "Fichier:Carte Épée et Bouclier Pokémon GO 018.png"
+    }
+  },
+  {
+    "id": "svp-159",
+    "lang": "fr",
+    "name": "Magnéton",
+    "number": "SVP 159",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Promos Écarlate et Violet",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 17,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "159",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/cartes-magneton/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Magn%C3%A9ton_(Promo_EV_159)"
+      }
+    ],
+    "wiki": {
+      "page": "Magnéton (Promo EV 159)",
+      "file": "Fichier:Carte Promo EV 159.png"
+    }
+  },
+  {
+    "id": "mep-010",
+    "lang": "fr",
+    "name": "Riolu",
+    "number": "MEP 010",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Promos Méga-Évolution",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 9.99,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "010",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/cartes-riolu/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Riolu_(Promo_ME_010)"
+      }
+    ],
+    "wiki": {
+      "page": "Riolu (Promo ME 010)",
+      "file": "Fichier:Carte Promo ME 010.png"
+    }
+  },
+  {
+    "id": "swshp-SWSH283",
+    "lang": "fr",
+    "name": "Électhor de Galar",
+    "number": "SWSH283",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Promos Épée et Bouclier",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 1.99,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "283",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/cartes-electhor/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/%C3%89lecthor_de_Galar_(Promo_SWSH_283)"
+      }
+    ],
+    "wiki": {
+      "page": "Électhor de Galar (Promo SWSH 283)",
+      "file": "Fichier:Carte Promo SWSH 283.png"
+    }
+  },
+  {
+    "id": "mep-088",
+    "lang": "fr",
+    "name": "Zarude",
+    "number": "MEP 088",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 2.86,
+      "date": "2026-12-01",
+      "type": "Cote Lastsold, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Sources de cotation divergentes ; à vérifier en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "088",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://lastsold.fr/fr/sets/mep-black-star-promos"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Zarude_(Promo_ME_088)"
+      }
+    ],
+    "wiki": {
+      "page": "Zarude (Promo ME 088)",
+      "file": "Fichier:Carte Promo ME 088.png"
+    }
+  },
+  {
+    "id": "mep-022",
+    "lang": "fr",
+    "name": "Charbambin",
+    "number": "MEP 022",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 2.66,
+      "date": "2026-12-01",
+      "type": "Cote Lastsold, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Sources de cotation divergentes ; à vérifier en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "022",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://lastsold.fr/fr/sets/mep-black-star-promos"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Charbambin_(Promo_ME_022)"
+      }
+    ],
+    "wiki": {
+      "page": "Charbambin (Promo ME 022)",
+      "file": "Fichier:Carte Promo ME 022.png"
+    }
+  },
+  {
+    "id": "mep-070",
+    "lang": "fr",
+    "name": "Ptyranidur",
+    "number": "MEP 070",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Promos Méga-Évolution",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 2.95,
+      "date": "2026-12-01",
+      "type": "Cote Lastsold, langue/état non isolés ; consultée 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Sources de cotation divergentes ; à vérifier en FR NM.",
+    "identity_status": "candidate",
+    "local_id": "070",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://lastsold.fr/fr/sets/mep-black-star-promos"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Ptyranidur_(Promo_ME_070)"
+      }
+    ],
+    "wiki": {
+      "page": "Ptyranidur (Promo ME 070)",
+      "file": "Fichier:Carte Promo ME 070.png"
+    }
+  },
+  {
+    "id": "swsh4.5-021",
+    "lang": "fr",
+    "name": "Kyogre",
+    "number": "021/072",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Destinées Radieuses",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Amazing Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 5,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Correction du numéro dicté 023/072 : Kyogre Amazing est 021/072.",
+    "identity_status": "candidate",
+    "local_id": "021",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/cartes-kyogre/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Kyogre_(%C3%89p%C3%A9e_et_Bouclier_Destin%C3%A9es_Radieuses_021)"
+      }
+    ],
+    "wiki": {
+      "page": "Kyogre (Épée et Bouclier Destinées Radieuses 021)",
+      "file": "Fichier:Carte Épée et Bouclier Destinées Radieuses 021.png"
+    }
+  },
+  {
+    "id": "cel25-15",
+    "lang": "fr",
+    "name": "Électhor de Rocket",
+    "number": "15/132",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Célébrations",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Collection Classique 25 ans",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 8.4,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Réédition 25 ans, pas l'original Gym Challenge.",
+    "identity_status": "candidate",
+    "local_id": "15",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/celebrations/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/%C3%89lecthor_de_Rocket_(C%C3%A9l%C3%A9brations_15)"
+      }
+    ],
+    "wiki": {
+      "page": "Électhor de Rocket (Célébrations 15)",
+      "file": "Fichier:Carte Célébrations 15.png"
+    }
+  },
+  {
+    "id": "2024sv-14",
+    "lang": "fr",
+    "name": "Rayquaza",
+    "number": "014/015",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Collection McDonald's 2024",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Promo McDonald's",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 2.6,
+      "date": "2026-12-01",
+      "type": "Moyenne 7 ventes eBay FR sur 6 mois ; relevé source ancien"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Variante holographique à préciser.",
+    "identity_status": "candidate",
+    "local_id": "014",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.upcards.fr/cartes/rayquaza-18433"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Rayquaza_(McDonald's_2024_014)"
+      }
+    ],
+    "wiki": {
+      "page": "Rayquaza (McDonald's 2024 014)",
+      "file": "Fichier:Carte McDonald's 2024 014.png"
+    }
+  },
+  {
+    "id": "sm3.5-57",
+    "lang": "fr",
+    "name": "Arceus Brillant",
+    "number": "57/73",
+    "variant": "standard",
+    "year": 2017,
+    "set": "Légendes Brillantes",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Ultra Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 28.99,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "PikaRadar FR : 23,63 €.",
+    "identity_status": "candidate",
+    "local_id": "57",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://maptcg.com/set/legendes-brillantes"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Arceus_Brillant_(Soleil_et_Lune_L%C3%A9gendes_Brillantes_57)"
+      }
+    ],
+    "wiki": {
+      "page": "Arceus Brillant (Soleil et Lune Légendes Brillantes 57)",
+      "file": "Fichier:Carte Soleil et Lune Légendes Brillantes 57.png"
+    }
+  },
+  {
+    "id": "swsh4-119",
+    "lang": "fr",
+    "name": "Jirachi",
+    "number": "119/185",
+    "variant": "standard",
+    "year": 2020,
+    "set": "Voltage Éclatant",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Amazing Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 14,
+      "date": "2026-12-01",
+      "type": "Premier prix FR NM relevé par la source ; date précisée dans les détails"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Le numéro dicté correspond à Jirachi, non Giratina. FR NM 10/11/2026 ; identification à confirmer par l'utilisateur.",
+    "identity_status": "candidate",
+    "local_id": "119",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://tcgcrew.com/sets/voltage-eclatant/119-185-jirachi"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Jirachi_(%C3%89p%C3%A9e_et_Bouclier_Voltage_%C3%89clatant_119)"
+      }
+    ],
+    "wiki": {
+      "page": "Jirachi (Épée et Bouclier Voltage Éclatant 119)",
+      "file": "Fichier:Carte Épée et Bouclier Voltage Éclatant 119.png"
+    }
+  },
+  {
+    "id": "cel25-8",
+    "lang": "fr",
+    "name": "Léviator obscur",
+    "number": "8/82",
+    "variant": "standard",
+    "year": 2021,
+    "set": "Célébrations",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Collection Classique 25 ans",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 6.9,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Réédition 25 ans, pas l'original Team Rocket.",
+    "identity_status": "candidate",
+    "local_id": "8",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/celebrations/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/L%C3%A9viator_obscur_(C%C3%A9l%C3%A9brations_8)"
+      }
+    ],
+    "wiki": {
+      "page": "Léviator obscur (Célébrations 8)",
+      "file": "Fichier:Carte Célébrations 8.png"
+    }
+  },
+  {
+    "id": "sv04.5-174",
+    "lang": "fr",
+    "name": "Lucario",
+    "number": "174/091",
+    "variant": "standard",
+    "year": 2024,
+    "set": "Destinées de Paldea",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Rare chromatique",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 16.37,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Interprétation du numéro 174/095 ; correspondance probable, à confirmer.",
+    "identity_status": "candidate",
+    "local_id": "174",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/appel-des-legendes/lucario-014-095/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Lucario_(%C3%89carlate_et_Violet_Destin%C3%A9es_de_Paldea_174)"
+      }
+    ],
+    "wiki": {
+      "page": "Lucario (Écarlate et Violet Destinées de Paldea 174)",
+      "file": "Fichier:Carte Écarlate et Violet Destinées de Paldea 174.png"
+    }
+  },
+  {
+    "id": "base3-19",
+    "lang": "fr",
+    "name": "Dracolosse",
+    "number": "19/62",
+    "variant": "standard",
+    "year": 2000,
+    "set": "Fossile",
+    "category": "Vintage",
+    "artist": null,
+    "rarity": "Rare non holographique",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 109.9,
+      "date": "2026-12-01",
+      "type": "Repère FR, édition et état non confirmés ; forte dispersion"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Édition 1/2 et état indispensables ; vente eBay FR édition 2 NM 151 € le 04/10, autre vente FR 70 € le 27/05.",
+    "identity_status": "candidate",
+    "local_id": "19",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://maptcg.com/set/fossile"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Dracolosse_(Fossile_19)"
+      },
+      {
+        "label": "Ventes eBay",
+        "url": "https://collectvalue.fr/trading-cards/pokemon/base/fossile-base3/dracolosse-19"
+      }
+    ],
+    "wiki": {
+      "page": "Dracolosse (Fossile 19)",
+      "file": "Fichier:Carte Fossile 19.png"
+    }
+  },
+  {
+    "id": "basep-38",
+    "lang": "fr",
+    "name": "Zarbi J",
+    "number": "38",
+    "variant": "standard",
+    "year": 2001,
+    "set": "Promo Wizards",
+    "category": "Vintage",
+    "artist": null,
+    "rarity": "Promo",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 6.38,
+      "date": "2026-12-01",
+      "type": "Cote française Pokoya, état à confirmer"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Vérifier langue effective et distribution ; prix divergents.",
+    "identity_status": "candidate",
+    "local_id": "38",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://pokoya.app/carte/wpr/38-zarbi-j"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Zarbi_J_(Promo_Wizards_38)"
+      }
+    ],
+    "wiki": {
+      "page": "Zarbi J (Promo Wizards 38)",
+      "file": "Fichier:Carte Promo Wizards 38.png"
+    }
+  },
+  {
+    "id": "xy12-11",
+    "lang": "fr",
+    "name": "Dracaufeu",
+    "number": "11/108",
+    "variant": "standard",
+    "year": 2016,
+    "set": "Évolutions",
+    "category": "Vintage",
+    "artist": null,
+    "rarity": "Rare holographique",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 107,
+      "date": "2026-12-01",
+      "type": "Premier prix FR NM relevé par la source ; date précisée dans les détails"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Holo standard FR NM, relevé 10/11/2026 ; Prisme TCG 93,09 € le 30/11. Ne pas confondre avec reverse ou stamp Staff.",
+    "identity_status": "candidate",
+    "local_id": "11",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://tcgcrew.com/sets/evolutions/11-108-dracaufeu"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Dracaufeu_(XY_%C3%89volutions_11)"
+      },
+      {
+        "label": "Prisme TCG",
+        "url": "https://prismetcg.fr/cartes/dracaufeu-xy12-11"
+      }
+    ],
+    "wiki": {
+      "page": "Dracaufeu (XY Évolutions 11)",
+      "file": "Fichier:Carte XY Évolutions 11.png"
+    }
+  },
+  {
+    "id": "sv03-227",
+    "lang": "fr",
+    "name": "Popi",
+    "number": "227/197",
+    "variant": "standard",
+    "year": 2023,
+    "set": "Flammes Obsidiennes",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 2,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "227",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.kaitori.manakodex.com/fr/sets/flammes-obsidiennes/227-popi"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Popi_(%C3%89carlate_et_Violet_Flammes_Obsidiennes_227)"
+      }
+    ],
+    "wiki": {
+      "page": "Popi (Écarlate et Violet Flammes Obsidiennes 227)",
+      "file": "Fichier:Carte Écarlate et Violet Flammes Obsidiennes 227.png"
+    }
+  },
+  {
+    "id": "me03-122",
+    "lang": "fr",
+    "name": "Violine",
+    "number": "122/088",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Équilibre Parfait",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 25,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Upcards : moyenne 39 € sur 4 ventes FR.",
+    "identity_status": "candidate",
+    "local_id": "122",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/equilibre-parfait/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Violine_(M%C3%A9ga-%C3%89volution_%C3%89quilibre_Parfait_122)"
+      }
+    ],
+    "wiki": {
+      "page": "Violine (Méga-Évolution Équilibre Parfait 122)",
+      "file": "Fichier:Carte Méga-Évolution Équilibre Parfait 122.png"
+    }
+  },
+  {
+    "id": "me03-123",
+    "lang": "fr",
+    "name": "Encouragement d'Écho",
+    "number": "123/088",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Équilibre Parfait",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 37.95,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Upcards : moyenne 45 € sur 5 ventes FR.",
+    "identity_status": "candidate",
+    "local_id": "123",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/equilibre-parfait/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Encouragement_d'%C3%89cho_(M%C3%A9ga-%C3%89volution_%C3%89quilibre_Parfait_123)"
+      }
+    ],
+    "wiki": {
+      "page": "Encouragement d'Écho (Méga-Évolution Équilibre Parfait 123)",
+      "file": "Fichier:Carte Méga-Évolution Équilibre Parfait 123.png"
+    }
+  },
+  {
+    "id": "me04-090",
+    "lang": "fr",
+    "name": "Pharamp",
+    "number": "090/086",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Chaos Ascendant",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 4,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Upcards : moyenne eBay FR 8,40 € sur 7 ventes ; relevé ancien.",
+    "identity_status": "candidate",
+    "local_id": "090",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.kaitori.manakodex.com/fr/sets/chaos-ascendant/090-pharamp"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Pharamp_(M%C3%A9ga-%C3%89volution_Chaos_Ascendant_090)"
+      }
+    ],
+    "wiki": {
+      "page": "Pharamp (Méga-Évolution Chaos Ascendant 090)",
+      "file": "Fichier:Carte Méga-Évolution Chaos Ascendant 090.png"
+    }
+  },
+  {
+    "id": "me05-088",
+    "lang": "fr",
+    "name": "Oratoria",
+    "number": "088/084",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Nuit Noire",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 2.27,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "088",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://cardonaut.com/fr/pokemon/cartes/oratoria--PKM_PBL_FR_88-84_v0"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Oratoria_(M%C3%A9ga-%C3%89volution_Nuit_Noire_088)"
+      }
+    ],
+    "wiki": {
+      "page": "Oratoria (Méga-Évolution Nuit Noire 088)",
+      "file": "Fichier:Carte Méga-Évolution Nuit Noire 088.png"
+    }
+  },
+  {
+    "id": "me02-106",
+    "lang": "fr",
+    "name": "Miaouss",
+    "number": "106/094",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Flammes Fantasmagoriques",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 17.5,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "106",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/valeur-set-complet/flammes-fantasmagoriques/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Miaouss_(M%C3%A9ga-%C3%89volution_Flammes_Fantasmagoriques_106)"
+      }
+    ],
+    "wiki": {
+      "page": "Miaouss (Méga-Évolution Flammes Fantasmagoriques 106)",
+      "file": "Fichier:Carte Méga-Évolution Flammes Fantasmagoriques 106.png"
+    }
+  },
+  {
+    "id": "sv10.5b-158",
+    "lang": "fr",
+    "name": "Zekrom-ex",
+    "number": "158/086",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Foudre Noire",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Ultra Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 3,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "158",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/foudre-noire/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Zekrom-ex_(%C3%89carlate_et_Violet_Foudre_Noire_158)"
+      }
+    ],
+    "wiki": {
+      "page": "Zekrom-ex (Écarlate et Violet Foudre Noire 158)",
+      "file": "Fichier:Carte Écarlate et Violet Foudre Noire 158.png"
+    }
+  },
+  {
+    "id": "me01-179",
+    "lang": "fr",
+    "name": "Méga-Lucario-ex",
+    "number": "179/132",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Méga-Évolution",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 155,
+      "date": "2026-12-01",
+      "type": "Repère Poke.cash ; langue/état à confirmer"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "Vente eBay FR raw 172,04 € le 22/10 selon CollectValue.",
+    "identity_status": "candidate",
+    "local_id": "179",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://poke.cash/fr/explore/cards/me01-179/mega-lucario-ex-mega-evolution"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/M%C3%A9ga-Lucario-ex_(M%C3%A9ga-%C3%89volution_179)"
+      }
+    ],
+    "wiki": {
+      "page": "Méga-Lucario-ex (Méga-Évolution 179)",
+      "file": "Fichier:Carte Méga-Évolution 179.png"
+    }
+  },
+  {
+    "id": "swsh12-199",
+    "lang": "fr",
+    "name": "Zarbi VSTAR",
+    "number": "199/195",
+    "variant": "standard",
+    "year": 2022,
+    "set": "Tempête Argentée",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Rare secrète",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 12.9,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "199",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/cartes-zarbi/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Zarbi_VSTAR_(%C3%89p%C3%A9e_et_Bouclier_Temp%C3%AAte_Argent%C3%A9e_199)"
+      }
+    ],
+    "wiki": {
+      "page": "Zarbi VSTAR (Épée et Bouclier Tempête Argentée 199)",
+      "file": "Fichier:Carte Épée et Bouclier Tempête Argentée 199.png"
+    }
+  },
+  {
+    "id": "sv09-167",
+    "lang": "fr",
+    "name": "Reshiram de N",
+    "number": "167/159",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Aventures Ensemble",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 28,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "167",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/aventures-ensemble/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Reshiram_de_N_(%C3%89carlate_et_Violet_Aventures_Ensemble_167)"
+      }
+    ],
+    "wiki": {
+      "page": "Reshiram de N (Écarlate et Violet Aventures Ensemble 167)",
+      "file": "Fichier:Carte Écarlate et Violet Aventures Ensemble 167.png"
+    }
+  },
+  {
+    "id": "me04-118",
+    "lang": "fr",
+    "name": "Méga-Kravarech-ex",
+    "number": "118/086",
+    "variant": "standard",
+    "year": 2026,
+    "set": "Chaos Ascendant",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 26,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "118",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/chaos-ascendant/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/M%C3%A9ga-Kravarech-ex_(M%C3%A9ga-%C3%89volution_Chaos_Ascendant_118)"
+      }
+    ],
+    "wiki": {
+      "page": "Méga-Kravarech-ex (Méga-Évolution Chaos Ascendant 118)",
+      "file": "Fichier:Carte Méga-Évolution Chaos Ascendant 118.png"
+    }
+  },
+  {
+    "id": "me02-126",
+    "lang": "fr",
+    "name": "Motisma-ex",
+    "number": "126/094",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Flammes Fantasmagoriques",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Illustration spéciale rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 16,
+      "date": "2026-12-01",
+      "type": "Repère français, état exact à confirmer ; consulté 01/12"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "",
+    "identity_status": "candidate",
+    "local_id": "126",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/valeur-set-complet/flammes-fantasmagoriques/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/Motisma-ex_(M%C3%A9ga-%C3%89volution_Flammes_Fantasmagoriques_126)"
+      }
+    ],
+    "wiki": {
+      "page": "Motisma-ex (Méga-Évolution Flammes Fantasmagoriques 126)",
+      "file": "Fichier:Carte Méga-Évolution Flammes Fantasmagoriques 126.png"
+    }
+  },
+  {
+    "id": "me02-109",
+    "lang": "fr",
+    "name": "Méga-Dracaufeu X-ex",
+    "number": "109/094",
+    "variant": "standard",
+    "year": 2025,
+    "set": "Flammes Fantasmagoriques",
+    "category": "Sélection personnelle",
+    "artist": null,
+    "rarity": "Ultra Rare",
+    "preference": "Achat recherché",
+    "price": {
+      "eur": 31.68,
+      "date": "2026-12-01",
+      "type": "Premier prix FR NM relevé par la source ; date précisée dans les détails"
+    },
+    "scores": {
+      "print": null,
+      "art": null,
+      "demand": null,
+      "grading": null
+    },
+    "psa": {
+      "language": "FR",
+      "grade9": null,
+      "grade10": null,
+      "total": null,
+      "status": "Non vérifié"
+    },
+    "history": "FR NM 01/10 ; ventes eBay FR 25,52 € et 27 € début novembre.",
+    "identity_status": "candidate",
+    "local_id": "109",
+    "sources": [
+      {
+        "label": "Cotation — source",
+        "url": "https://www.collectionniste.fr/pokemon/flammes-fantasmagoriques/mega-dracaufeu-x-ex-109-094/"
+      },
+      {
+        "label": "Poképédia — identité et scan",
+        "url": "https://www.pokepedia.fr/M%C3%A9ga-Dracaufeu_X-ex_(M%C3%A9ga-%C3%89volution_Flammes_Fantasmagoriques_109)"
+      }
+    ],
+    "wiki": {
+      "page": "Méga-Dracaufeu X-ex (Méga-Évolution Flammes Fantasmagoriques 109)",
+      "file": "Fichier:Carte Méga-Évolution Flammes Fantasmagoriques 109.png"
+    }
   }
 ]
