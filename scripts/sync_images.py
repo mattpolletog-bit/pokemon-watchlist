@@ -22,7 +22,7 @@ failed = False
 for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
     cid, lang, variant = (card[k] for k in ('id','lang','variant'))
     key = f'{lang}-{cid}-{variant}'
-    if not re.fullmatch(r'[a-zA-Z0-9_-]+',key): raise ValueError(key)
+    if not re.fullmatch(r'[a-zA-Z0-9_.-]+',key): raise ValueError(key)
     target = OUT / f'{key}.webp'
     if target.exists() and old.get(key,{}).get('status','').startswith('downloaded'):
         results[key]=old[key]
@@ -70,7 +70,7 @@ for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
         print('Manual review required:',key)
 (OUT/'manifest.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 # Native GitHub preview: README renders images without a web host.
-lines = ['# Pokémon Watchlist', '', 'Catalogue personnel · scores provisoires · tirages exacts non publiés.', '', '## Catalogue', '', '| Carte | Illustration | Cotation indicative | Scores (impression / beauté / demande / PSA 10) |', '|---|---|---|---|']
+lines = ['# Pokémon Watchlist', '', 'Catalogue personnel · scores provisoires · tirages exacts non publiés.', '', '## Catalogue', '', '| Carte | Illustration | Préférence | Cotation indicative | Scores (impression / beauté / demande / PSA 10) |', '|---|---|---|---|---|']
 for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
     key = '-'.join(card[k] for k in ('lang','id','variant'))
     item = results[key]
@@ -81,7 +81,8 @@ for card in json.loads((ROOT/'cards.json').read_text(encoding='utf-8')):
     p = card.get('price',{})
     price = str(p.get('eur'))+' € ('+str(p.get('date'))+', non revérifié)' if p.get('eur') is not None else 'À vérifier'
     scores = ' / '.join(str(card.get('scores',{}).get(k) if card.get('scores',{}).get(k) is not None else '—') for k in ('print','art','demand','grading'))
-    lines.append(f'| **{label}** | {picture} | {price} | {scores} |')
+    preference = card.get('preference','À découvrir')
+    lines.append(f'| **{label}** | {picture} | {preference} | {price} | {scores} |')
 lines += ['', '## Fichiers', '', '- [Guide du projet](GUIDE.md)', '- [Données](cards.json)', '- [Rapport des scans](images/manifest.json)', '- [Interface HTML](index.html) (code sur GitHub ; aperçu HTML via serveur local ou Pages).', '', 'Les illustrations appartiennent à leurs ayants droit.']
 (ROOT/'README.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
 sys.exit(1 if failed else 0)

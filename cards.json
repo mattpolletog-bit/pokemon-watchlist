@@ -54,7 +54,8 @@
       "page": "Zekrom de N (Promo ME 031)",
       "file": "Fichier:Carte Promo ME 031.png"
     },
-    "category": "Promos & distributions"
+    "category": "Promos & distributions",
+    "preference": "À découvrir"
   },
   {
     "id": "mep-117",
@@ -115,7 +116,8 @@
       "page": "Kyogre (Promo ME 117)",
       "file": "Fichier:Carte Promo ME 117.png"
     },
-    "category": "Promos & distributions"
+    "category": "Promos & distributions",
+    "preference": "À découvrir"
   },
   {
     "id": "xy5-54",
@@ -159,7 +161,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "xy5-85",
@@ -203,7 +206,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "xy5-148",
@@ -247,7 +251,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "xy5-150",
@@ -291,7 +296,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "xy5-149",
@@ -335,7 +341,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
       }
-    ]
+    ],
+    "preference": "Si bonne affaire"
   },
   {
     "id": "xy5-151",
@@ -379,7 +386,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRC"
       }
-    ]
+    ],
+    "preference": "Si bonne affaire"
   },
   {
     "id": "xy6-75",
@@ -423,7 +431,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "xy6-61",
@@ -467,7 +476,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "xy6-104",
@@ -511,7 +521,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "xy6-105",
@@ -555,13 +566,14 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/ROS"
       }
-    ]
+    ],
+    "preference": "Si bonne affaire"
   },
   {
-    "id": "bw8-134",
+    "id": "bw8-132",
     "lang": "fr",
     "name": "Artikodin-EX",
-    "number": "134/135",
+    "number": "132/135",
     "variant": "standard",
     "year": 2013,
     "set": "Tempête Plasma",
@@ -589,23 +601,24 @@
     "history": "Oiseau légendaire ; rechercher les exemplaires bien conservés.",
     "identity_status": "candidate",
     "set_code": "PLS",
-    "local_id": "134",
+    "local_id": "132",
     "sources": [
       {
         "label": "TCGdex — identité et scan",
-        "url": "https://api.tcgdex.net/v2/fr/cards/bw8-134"
+        "url": "https://api.tcgdex.net/v2/fr/cards/bw8-132"
       },
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PLS"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
-    "id": "bw8-135",
+    "id": "bw8-134",
     "lang": "fr",
     "name": "Lugia-EX",
-    "number": "135/135",
+    "number": "134/135",
     "variant": "standard",
     "year": 2013,
     "set": "Tempête Plasma",
@@ -633,23 +646,24 @@
     "history": "Lugia du bloc Noir et Blanc.",
     "identity_status": "candidate",
     "set_code": "PLS",
-    "local_id": "135",
+    "local_id": "134",
     "sources": [
       {
         "label": "TCGdex — identité et scan",
-        "url": "https://api.tcgdex.net/v2/fr/cards/bw8-135"
+        "url": "https://api.tcgdex.net/v2/fr/cards/bw8-134"
       },
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PLS"
       }
-    ]
+    ],
+    "preference": "Coup de cœur"
   },
   {
-    "id": "g1-RC28",
+    "id": "g1-RC29",
     "lang": "fr",
     "name": "Pikachu",
-    "number": "RC28/RC32",
+    "number": "RC29/RC32",
     "variant": "standard",
     "year": 2016,
     "set": "Générations",
@@ -677,23 +691,24 @@
     "history": "Illustration de groupe ; sous-collection anniversaire.",
     "identity_status": "candidate",
     "set_code": "GEN",
-    "local_id": "RC28",
+    "local_id": "RC29",
     "sources": [
       {
         "label": "TCGdex — identité et scan",
-        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC28"
+        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC29"
       },
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/GEN"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
-    "id": "g1-RC29",
+    "id": "g1-RC32",
     "lang": "fr",
     "name": "Nymphali-EX",
-    "number": "RC29/RC32",
+    "number": "RC32/RC32",
     "variant": "standard",
     "year": 2016,
     "set": "Générations",
@@ -721,23 +736,24 @@
     "history": "Style distinctif de la Radiant Collection.",
     "identity_status": "candidate",
     "set_code": "GEN",
-    "local_id": "RC29",
+    "local_id": "RC32",
     "sources": [
       {
         "label": "TCGdex — identité et scan",
-        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC29"
+        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC32"
       },
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/GEN"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
-    "id": "g1-RC32",
+    "id": "g1-RC30",
     "lang": "fr",
     "name": "Gardevoir-EX",
-    "number": "RC32/RC32",
+    "number": "RC30/RC32",
     "variant": "standard",
     "year": 2016,
     "set": "Générations",
@@ -765,17 +781,18 @@
     "history": "EX illustrée de la sous-collection anniversaire.",
     "identity_status": "candidate",
     "set_code": "GEN",
-    "local_id": "RC32",
+    "local_id": "RC30",
     "sources": [
       {
         "label": "TCGdex — identité et scan",
-        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC32"
+        "url": "https://api.tcgdex.net/v2/fr/cards/g1-RC30"
       },
       {
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/GEN"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG67",
@@ -819,7 +836,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG68",
@@ -863,7 +881,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG69",
@@ -907,7 +926,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG70",
@@ -951,7 +971,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh11-212",
@@ -995,7 +1016,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/LOR"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv01-254",
@@ -1039,7 +1061,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SVI"
       }
-    ]
+    ],
+    "preference": "Si bonne affaire"
   },
   {
     "id": "sv01-253",
@@ -1083,7 +1106,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SVI"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv03.5-205",
@@ -1127,7 +1151,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04.5-245",
@@ -1171,7 +1196,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04.5-243",
@@ -1215,7 +1241,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04-199",
@@ -1259,7 +1286,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAR"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04-197",
@@ -1303,7 +1331,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAR"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04-208",
@@ -1347,7 +1376,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAR"
       }
-    ]
+    ],
+    "preference": "Coup de cœur"
   },
   {
     "id": "sv03.5-168",
@@ -1391,7 +1421,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv03.5-169",
@@ -1435,7 +1466,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv03.5-170",
@@ -1479,7 +1511,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv03.5-173",
@@ -1523,7 +1556,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv03.5-175",
@@ -1567,7 +1601,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv03.5-181",
@@ -1611,7 +1646,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/MEW"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv03-220",
@@ -1655,7 +1691,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/OBF"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04.5-110",
@@ -1699,7 +1736,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04.5-232",
@@ -1743,7 +1781,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv04.5-233",
@@ -1787,7 +1826,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PAF"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv08-203",
@@ -1831,7 +1871,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SSP"
       }
-    ]
+    ],
+    "preference": "Coup de cœur"
   },
   {
     "id": "sv08-239",
@@ -1875,7 +1916,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SSP"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "sv08-197",
@@ -1919,7 +1961,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/SSP"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG10",
@@ -1963,7 +2006,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "Coup de cœur"
   },
   {
     "id": "swsh12.5-GG12",
@@ -2007,7 +2051,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG20",
@@ -2051,7 +2096,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG36",
@@ -2095,7 +2141,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG38",
@@ -2139,7 +2186,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG41",
@@ -2183,7 +2231,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh12.5-GG44",
@@ -2227,7 +2276,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/CRZ"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "swsh11-TG05",
@@ -2271,7 +2321,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/LOR"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   },
   {
     "id": "smp-SM210",
@@ -2315,7 +2366,8 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRSM"
       }
-    ]
+    ],
+    "preference": "Achat recherché"
   },
   {
     "id": "swshp-SWSH262",
@@ -2359,6 +2411,7 @@
         "label": "PokéCardex — extension",
         "url": "https://www.pokecardex.com/series/PRSWSH"
       }
-    ]
+    ],
+    "preference": "À découvrir"
   }
 ]
